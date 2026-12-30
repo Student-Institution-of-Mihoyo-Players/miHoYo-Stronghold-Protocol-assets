@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-natasha",
+  "version": "1.0.8",
+  "name": "HSR · Natasha",
+  "class": "script",
+  "mediaDigest": "ee37b33d157ee59bdf662b5dd9c448e124aabf2aa0df3025f7feb758bf3fd3c0",
+  "formal": {
+    "count": 9,
+    "bytes": 3660296,
+    "files": {
+      "assets/art/natasha/avatar.png": {
+        "sha256": "e8c05ff7ebc8e2b8085e9b7513b5d6066471918ff7a77357f5fbaf34033ddd94",
+        "bytes": 106875
+      },
+      "assets/art/natasha/illust.png": {
+        "sha256": "bfcf4402a7c065e2c7df371e713831ffc64e6a8c3dd9806bc22cec1dd9fee806",
+        "bytes": 1227830
+      },
+      "assets/art/natasha/portrait.png": {
+        "sha256": "dd2b71c418981a568dc75cf468cdc91d87fd0fc7936d0336fbb39639389eac70",
+        "bytes": 365517
+      },
+      "assets/art/natasha/skill.png": {
+        "sha256": "3a04e5bd4aa684f871229a28dac86bd65fee590dc7cfbe85ed2f7e0d9df3a199",
+        "bytes": 16529
+      },
+      "assets/spine/natasha/1105.atlas": {
+        "sha256": "b6cc1b422801911d1f2f202285a7ce12b568a00b4551fe545613c9e7fe38a269",
+        "bytes": 1947
+      },
+      "assets/spine/natasha/1105.png": {
+        "sha256": "d5164b648f5930d2fbf1b4528e8cf3ddc39b2c570845b786a045791369897890",
+        "bytes": 1519961
+      },
+      "assets/spine/natasha/1105.skel": {
+        "sha256": "674430530b645d83fa5f498320d501d36c6ce43820a7f31d12b4a5101f9e0db0",
+        "bytes": 4441
+      },
+      "fx/candy.png": {
+        "sha256": "621e3b92886ac84dbc7ae5b97fdad24a7d83fd6bc6e40a038987b4d280c8d227",
+        "bytes": 234168
+      },
+      "fx/shell.png": {
+        "sha256": "94c1ec8e772ac3a0b432290a5b7beb4dc5d8205213e6140c964977e3a1a3f3ba",
+        "bytes": 183028
+      }
+    }
+  },
+  "archive": {
+    "count": 2,
+    "bytes": 75655,
+    "files": {
+      "assets/art/natasha/illust.webp": {
+        "sha256": "8e381fa520421f7b412dcf111c2bdf838ce8a748a21afe0ce54510d9f1d7e420",
+        "bytes": 59126
+      },
+      "assets/art/skill.png": {
+        "sha256": "3a04e5bd4aa684f871229a28dac86bd65fee590dc7cfbe85ed2f7e0d9df3a199",
+        "bytes": 16529
+      }
+    }
+  }
+}

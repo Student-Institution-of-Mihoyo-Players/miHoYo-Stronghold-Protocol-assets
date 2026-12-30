@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-kafka",
+  "version": "1.0.0",
+  "name": "HSR · Kafka",
+  "class": "script",
+  "mediaDigest": "7f0a82ac223b509e363e0e55de215b8854098f81985023ce067fa565252a2b4d",
+  "formal": {
+    "count": 7,
+    "bytes": 2137223,
+    "files": {
+      "assets/art/kafka/avatar.png": {
+        "sha256": "17169b5b59051b69a27cba750c7c6e86763f423ef1e26924d9ac1d56ff6abe71",
+        "bytes": 94525
+      },
+      "assets/art/kafka/illust.png": {
+        "sha256": "54f7a32fc4e51ce3afd6570f758c223c4a449c3f08ef76136701edd294482ce8",
+        "bytes": 1140517
+      },
+      "assets/art/kafka/portrait.png": {
+        "sha256": "315081b9137ab1b977c33055c7f41101537e0c6a4e7fb975411f069605c301aa",
+        "bytes": 329441
+      },
+      "assets/art/kafka/skill.png": {
+        "sha256": "fb2873c96d0ee0a95a611569401c762d4eedca104d3f4cc64f3b6ef492f95055",
+        "bytes": 13360
+      },
+      "assets/spine/kafka/kafka.atlas": {
+        "sha256": "4c611cf37fcd6ed51a7624814d1a09fa1e2ffc9c2d5f063a9b11a5e4c097f31d",
+        "bytes": 2593
+      },
+      "assets/spine/kafka/kafka.png": {
+        "sha256": "192a1cf7905e0cf055ebc1f69b8e3843631a0a9d6caa719b7106b218d87396a6",
+        "bytes": 434129
+      },
+      "assets/spine/kafka/kafka.skel": {
+        "sha256": "adfce70561101d2707c249301c376d5bd3d8ddd6fc440c1e1fe63b5c2859a1c1",
+        "bytes": 122658
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

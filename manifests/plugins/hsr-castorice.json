@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-castorice",
+  "version": "1.0.1",
+  "name": "HSR · Castorice",
+  "class": "script",
+  "mediaDigest": "3496b32125af33f77f796033deb1969b81ca74198440cf0572b1a73bd1696fa7",
+  "formal": {
+    "count": 13,
+    "bytes": 3080886,
+    "files": {
+      "assets/art/castorice/avatar.png": {
+        "sha256": "e941f631348b0ba299182fdc475226903db76480e51f0eada4b0efd40d46039e",
+        "bytes": 112917
+      },
+      "assets/art/castorice/illust.png": {
+        "sha256": "813fc482eebf85f32cc0fbaec5e3e80bd0bde08e83cffe13a345aadce717ed74",
+        "bytes": 1712720
+      },
+      "assets/art/castorice/portrait.png": {
+        "sha256": "5f92b145ea56c54f9ca7083ca86abb497cba37c1c2bcb741d6cd338513411b25",
+        "bytes": 366811
+      },
+      "assets/art/castorice/skill.png": {
+        "sha256": "40e9f09c86237737f48759a88da4722d3e3d8ce2554951761febb4f640c849ab",
+        "bytes": 18526
+      },
+      "assets/art/pollux/avatar.png": {
+        "sha256": "c1c2a1bb3b25bd7c157591c3dd71ac40122b3f46611e3f3f5c35cd5e7765d238",
+        "bytes": 136682
+      },
+      "assets/spine/castorice/castorice.atlas": {
+        "sha256": "49e2284b4bead5ce0273800fedde7f66710d6e6a5ac3b87c0b62412aa99f896d",
+        "bytes": 1517
+      },
+      "assets/spine/castorice/castorice.png": {
+        "sha256": "45cc5e6fb84d863abcffc11a4e7576fdbad607ac2352a8f5442c847d1255c666",
+        "bytes": 495489
+      },
+      "assets/spine/castorice/castorice.skel": {
+        "sha256": "348aa6f3508696dcbb79b8b9189053b54d076d50cdd07dd67beb5b0b70654550",
+        "bytes": 83687
+      },
+      "assets/spine/pollux/pollux.atlas": {
+        "sha256": "bd352c08b4f015827f7e07b4193a0c50bd89b2694648ee416996b6244a50b9b9",
+        "bytes": 854
+      },
+      "assets/spine/pollux/pollux.png": {
+        "sha256": "30f311b0f5ae2470fa3ac787f8b0075546e02bf2d38122663a5ebd38a5afbc74",
+        "bytes": 21675
+      },
+      "assets/spine/pollux/pollux.skel": {
+        "sha256": "28b43b2c4734d0cc1cf4912eb988762671ebd0ef89df698cc8f88a591525f303",
+        "bytes": 2323
+      },
+      "fx/nether-breath.png": {
+        "sha256": "7a7a8835fc42d588164f0881c8eab8f41a676e705ee1e7a4edd059f53156641b",
+        "bytes": 126720
+      },
+      "fx/nether-orb.png": {
+        "sha256": "a063dd8422103346d9f4a235247a2430a3ea6368d750918696778462c9d9b9dd",
+        "bytes": 965
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

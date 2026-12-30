@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "formalFileWarnBytes": 4194304,
+  "formalFileMaxBytes": 5242880,
+  "innerZipWarnBytes": 29360128,
+  "innerZipMaxBytes": 33554432,
+  "bundleWarnBytes": 188743680,
+  "bundleMaxBytes": 209715200,
+  "installedTotalWarnBytes": 283115520,
+  "installedTotalMaxBytes": 314572800,
+  "archiveFileWarnBytes": 10485760,
+  "archiveFileMaxBytes": 20971520,
+  "archiveTotalWarnBytes": 419430400,
+  "archiveTotalMaxBytes": 524288000,
+  "manifestMaxBytes": 1048576,
+  "maxPlugins": 512,
+  "maxPluginEntries": 5000
+}

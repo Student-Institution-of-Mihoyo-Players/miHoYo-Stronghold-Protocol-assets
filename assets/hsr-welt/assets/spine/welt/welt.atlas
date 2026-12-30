@@ -1,0 +1,374 @@
+welt.png
+size:2048,2048
+filter:Linear,Linear
+scale:0.48
+CK五官 嘲讽
+bounds:568,435,285,153
+offsets:24,23,333,199
+CK五官 惊讶
+bounds:919,985,288,164
+offsets:24,24,336,212
+rotate:90
+CK五官 无语
+bounds:597,148,285,146
+offsets:24,24,333,194
+rotate:90
+CK五官 笑
+bounds:1076,564,288,145
+offsets:24,24,336,193
+CK五官 闭眼
+bounds:942,1275,280,142
+offsets:24,24,327,190
+rotate:90
+E图层 1343
+bounds:819,992,331,98
+offsets:23,23,376,144
+rotate:90
+E眉毛
+bounds:1407,699,282,30
+offsets:25,24,331,78
+rotate:90
+E眼珠
+bounds:1294,348,214,80
+offsets:23,21,259,123
+rotate:90
+E眼白
+bounds:745,173,260,90
+offsets:23,23,307,137
+rotate:90
+E眼皮
+bounds:1510,13,163,23
+offsets:23,20,209,63
+rotate:90
+E眼角
+bounds:2,12,280,51
+offsets:24,21,327,95
+E眼镜
+bounds:302,33,331,98
+offsets:23,23,376,144
+E睫毛
+bounds:1373,690,291,32
+offsets:22,23,336,79
+rotate:90
+E脸
+bounds:1767,1680,366,273
+offsets:19,20,407,314
+rotate:90
+E高光
+bounds:284,2,187,17
+offsets:23,24,233,63
+F叹气
+bounds:1864,1499,179,172
+rotate:90
+F大汗
+bounds:995,122,118,240
+rotate:90
+F惊叹号
+bounds:1439,647,103,177
+F无语
+bounds:1544,631,200,93
+rotate:90
+F竖线
+bounds:1520,265,92,111
+F问号
+bounds:635,21,125,167
+rotate:90
+HL思考 左
+bounds:1535,1036,201,77
+offsets:21,22,243,121
+rotate:90
+HL拍手 左
+bounds:1691,1402,195,85
+offsets:22,22,238,129
+HL拿手机
+bounds:1639,653,188,83
+offsets:40,40,269,164
+rotate:90
+HL摊手 左
+bounds:1725,1061,187,140
+offsets:22,21,228,182
+rotate:90
+HL撑手 左
+bounds:1875,1255,171,145
+offsets:20,21,210,188
+HL正常 左
+bounds:1875,1157,171,96
+offsets:21,22,213,140
+HL正常 左镜像2
+bounds:1820,376,56,52
+rotate:90
+HL深沉 左
+bounds:1241,171,149,175
+offsets:21,20,190,220
+HL环抱 左
+bounds:1620,843,194,102
+offsets:20,21,234,144
+rotate:90
+HR思考 右
+bounds:1853,803,88,178
+offsets:22,23,131,221
+rotate:90
+HR扶眼镜 右
+bounds:1614,1039,109,198
+offsets:21,20,151,237
+HR拍手 右
+bounds:1655,403,110,102
+offsets:20,21,167,144
+rotate:90
+HR指手 右
+bounds:1853,893,143,154
+offsets:20,22,205,198
+HR摊手 右
+bounds:1281,9,160,137
+offsets:21,20,203,178
+rotate:90
+HR撑手 右
+bounds:1655,515,106,136
+offsets:21,20,148,176
+HR正常 右
+bounds:1763,434,83,113
+offsets:20,20,125,154
+HR正常 右镜像2
+bounds:1759,374,59,58
+HR深沉 右
+bounds:1724,671,125,180
+offsets:21,22,177,226
+HR环抱 右
+bounds:1439,826,201,102
+offsets:22,20,244,162
+rotate:90
+L左后指
+bounds:1553,1402,46,39
+offsets:20,15,88,73
+L左指1
+bounds:1241,348,41,27
+offsets:22,21,84,68
+L左指2
+bounds:1998,921,48,22
+offsets:20,21,89,63
+L拍手 左手掌后
+bounds:1944,1404,57,35
+offsets:19,20,98,77
+M嘲讽  嘴巴
+bounds:937,139,56,14
+offsets:25,24,104,61
+M尬笑 嘴巴
+bounds:2033,867,52,13
+offsets:44,43,139,99
+rotate:90
+M微笑 嘴巴
+bounds:2,2,48,8
+offsets:24,24,96,55
+M惊讶  嘴巴
+bounds:2033,826,39,13
+offsets:24,24,87,61
+rotate:90
+M生气 嘴巴
+bounds:1433,590,89,55
+M说话 嘴巴
+bounds:1998,900,33,19
+offsets:24,24,81,67
+M面无表情 嘴吧
+bounds:1972,520,84,53
+rotate:90
+R右指1
+bounds:1998,1007,48,40
+offsets:22,21,91,83
+R右指2
+bounds:1888,1402,54,37
+offsets:20,18,95,76
+R拍手 右手掌后
+bounds:1998,945,60,43
+offsets:21,20,102,85
+rotate:90
+发1
+bounds:503,590,170,297
+offsets:18,22,207,340
+rotate:90
+发10
+bounds:516,985,301,338
+offsets:0,19,321,376
+发11
+bounds:2,65,298,358
+offsets:16,15,330,388
+发12
+bounds:302,133,296,293
+offsets:17,20,329,331
+rotate:90
+发2
+bounds:1543,833,75,201
+offsets:20,20,116,243
+发3
+bounds:834,762,221,245
+offsets:21,21,264,285
+rotate:90
+发4
+bounds:1969,411,99,77
+offsets:20,18,140,114
+rotate:90
+发5
+bounds:1081,711,270,290
+offsets:21,20,304,328
+rotate:90
+发6
+bounds:802,610,272,150
+offsets:21,22,311,192
+发7
+bounds:1867,1049,106,179
+offsets:19,22,143,221
+rotate:90
+发9
+bounds:1085,983,333,255
+offsets:15,16,366,285
+发后镜像
+bounds:2,943,512,474
+发镜像1
+bounds:1086,1240,203,349
+rotate:90
+发镜像2
+bounds:260,431,138,306
+rotate:90
+发镜像3
+bounds:516,762,221,316
+rotate:90
+发镜像4
+bounds:260,571,370,241
+rotate:90
+发镜像5
+bounds:1466,1681,299,365
+右大臂
+bounds:1571,492,82,137
+offsets:21,19,122,176
+右腿
+bounds:855,385,199,223
+offsets:21,20,236,265
+后脑勺
+bounds:589,1557,495,489
+offsets:10,8,516,510
+围巾
+bounds:995,242,244,133
+offsets:17,18,280,169
+围巾 摆
+bounds:1392,247,155,126
+offsets:20,19,196,166
+rotate:90
+围巾 摆镜像1
+bounds:1614,266,61,110
+围巾 摆镜像2
+bounds:516,1325,60,92
+围巾装饰
+bounds:1535,80,77,98
+offsets:23,21,123,138
+围巾装饰镜像
+bounds:1535,3,75,90
+rotate:90
+围巾镜像
+bounds:1439,1443,232,117
+rotate:90
+头发阴影
+bounds:837,155,228,156
+offsets:20,13,248,192
+rotate:90
+头发阴影镜像
+bounds:1693,1250,180,150
+offsets:119,6,299,156
+尬笑
+bounds:2,1419,585,627
+offsets:43,43,671,713
+左大臂
+bounds:1851,606,83,169
+offsets:21,20,126,210
+rotate:90
+左大臂 修正
+bounds:804,2,131,151
+offsets:14,20,161,190
+左大臂 修正镜像
+bounds:1366,572,65,116
+左腿
+bounds:1056,377,185,236
+offsets:21,20,216,279
+rotate:90
+手机
+bounds:1691,1489,171,189
+水滴
+bounds:2,425,516,256
+rotate:90
+站上臂
+bounds:1848,437,73,119
+offsets:0,2,73,121
+rotate:90
+站内衬
+bounds:1558,1448,131,231
+offsets:0,5,131,236
+站右手
+bounds:1677,334,62,67
+offsets:0,0,62,69
+站围巾
+bounds:1437,1239,202,114
+rotate:90
+站围巾-镜像
+bounds:1420,1029,208,113
+rotate:90
+站外套
+bounds:589,1325,230,351
+rotate:90
+站外套镜像
+bounds:1086,1445,230,351
+rotate:90
+站镜像外套
+bounds:1086,1445,230,351
+rotate:90
+站外套领
+bounds:1392,178,67,132
+rotate:90
+站大腿
+bounds:1463,450,106,138
+站大腿-1
+bounds:1420,21,88,155
+offsets:0,0,97,155
+站大臂
+bounds:1763,549,83,120
+offsets:0,8,83,128
+站小腿
+bounds:937,13,107,180
+offsets:0,0,107,181
+rotate:90
+站小腿-1
+bounds:1119,12,108,160
+rotate:90
+站小臂
+bounds:1571,378,79,112
+站小臂-1
+bounds:1526,180,83,101
+offsets:0,0,83,108
+rotate:90
+站左手
+bounds:1695,196,59,68
+站手
+bounds:1629,189,64,75
+站手镜像
+bounds:1677,266,58,66
+站衣服后摆
+bounds:1848,512,122,92
+offsets:4,6,129,98
+站裆部
+bounds:1376,404,166,85
+offsets:0,0,166,92
+rotate:90
+站裤饰
+bounds:1724,853,184,127
+offsets:0,0,184,128
+rotate:90
+衣服后面
+bounds:1553,1239,161,138
+rotate:90
+身体
+bounds:1086,1677,378,369
+offsets:17,15,414,403
+身体镜像坐
+bounds:1851,691,110,177
+rotate:90
+鬓发
+bounds:1888,1441,56,158
+offsets:25,22,104,204
+rotate:90

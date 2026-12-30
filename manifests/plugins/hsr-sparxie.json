@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-sparxie",
+  "version": "1.0.0",
+  "name": "HSR · Sparxie",
+  "class": "script",
+  "mediaDigest": "06923e3b005387736f7ffad7508d1dd83986b7b4e3f43a3333019e08cbf5fd63",
+  "formal": {
+    "count": 7,
+    "bytes": 2923590,
+    "files": {
+      "assets/art/sparxie/avatar.png": {
+        "sha256": "8ce951895d4406cbe0c6c25664b044e1f946c4233d9bf10eef8a7420249a0d0f",
+        "bytes": 125793
+      },
+      "assets/art/sparxie/illust.png": {
+        "sha256": "4ba43b6dc92f4279be3fa62ee2a207a1d111a323b044b442564a470f488f0864",
+        "bytes": 1473199
+      },
+      "assets/art/sparxie/portrait.png": {
+        "sha256": "b12f363f2b187f009d9413ce1ce857e12ae8cd0abb1076348aadb85d46717342",
+        "bytes": 428472
+      },
+      "assets/art/sparxie/skill.png": {
+        "sha256": "9e5a607f0f78f86dcdc5f46d9f2767d9eb05b6dceee2ddacd195f07274f9f7a8",
+        "bytes": 16335
+      },
+      "assets/spine/sparxie/sparxie.atlas": {
+        "sha256": "8198a2d28566531b3612316065ca57ae58718a5cea255a5e2c88e4bd084c1cd9",
+        "bytes": 3940
+      },
+      "assets/spine/sparxie/sparxie.png": {
+        "sha256": "bb26bd444ed835d5badda2c23f8ca756adbaf576b077f283e8ee33aff26f71c5",
+        "bytes": 693538
+      },
+      "assets/spine/sparxie/sparxie.skel": {
+        "sha256": "2a160600aa1c2eb75e1d9024708d0c20e59ac44a2409abf1524b8bb93298e4d5",
+        "bytes": 182313
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

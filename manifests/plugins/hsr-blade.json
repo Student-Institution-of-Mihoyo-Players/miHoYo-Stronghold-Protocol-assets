@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-blade",
+  "version": "1.0.0",
+  "name": "HSR · Blade",
+  "class": "script",
+  "mediaDigest": "9b253bc2e91101006fcfac0d1edc2b06fe9805267aaa86dff908d2d02f21f43a",
+  "formal": {
+    "count": 7,
+    "bytes": 2467694,
+    "files": {
+      "assets/art/blade/avatar.png": {
+        "sha256": "326b9caa681839dd426ad75eefb99508fc17e1beab06270dbfb6ac1f81700715",
+        "bytes": 96478
+      },
+      "assets/art/blade/illust.png": {
+        "sha256": "a5f358ce95cc9aa1faa82bb3e8cc2ea4ccd00b8eedd267dba77bf08e79a8b9c9",
+        "bytes": 1349001
+      },
+      "assets/art/blade/portrait.png": {
+        "sha256": "f7bf3b7153978a43bea777c9d7d2fd4ea2bee47cc127c6d4bec57aeaf86d54e5",
+        "bytes": 385340
+      },
+      "assets/art/blade/skill.png": {
+        "sha256": "d2009183bda796d8518e1335a3629f2d3fde10b778a57ec9dc85b7fd8f3a0e4c",
+        "bytes": 16597
+      },
+      "assets/spine/blade/blade.atlas": {
+        "sha256": "cf5014a41bc436477ca07b2eadfaac7b37c7e761f4f9509420cc1e93ff57e53d",
+        "bytes": 1891
+      },
+      "assets/spine/blade/blade.png": {
+        "sha256": "f9864e13e436678386b494c5c5a4a13c32a924ede072916ff89e2d8218bb92d9",
+        "bytes": 484543
+      },
+      "assets/spine/blade/blade.skel": {
+        "sha256": "b8b6b7713637f42cf5a926e3d4f754190faaabd1f58a7d171f16e875d1445a7e",
+        "bytes": 133844
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

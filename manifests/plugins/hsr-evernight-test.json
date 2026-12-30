@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-evernight-test",
+  "version": "0.1.2",
+  "name": "HSR · Evernight",
+  "class": "content",
+  "mediaDigest": "c775e8392d5427bbd752210c0bb8282e391a4ed79299dbbbf78c158277d1bef7",
+  "formal": {
+    "count": 38,
+    "bytes": 5579270,
+    "files": {
+      "assets/art/evernight/avatar.png": {
+        "sha256": "b4da087c51b4294c9c2becfe582a63a0e76503eefcb2ee8fe9913849fd38cf93",
+        "bytes": 118114
+      },
+      "assets/art/evernight/illust.png": {
+        "sha256": "e7d21e35558e679d619fd118df6d07ac96d28bba81d156d198b827a58a27d1dd",
+        "bytes": 1369489
+      },
+      "assets/art/evernight/portrait.png": {
+        "sha256": "7d68aefe422b48956d14d29e65ee6259d2aaab78ee4dfdec93d5c142baadcfc7",
+        "bytes": 409746
+      },
+      "assets/art/evernight/skill.png": {
+        "sha256": "d49f734224b5132878b1dcb6840e6769ec9bc5f44434ecdd3d21eeabbafcf09e",
+        "bytes": 17718
+      },
+      "assets/audio/evernight/cluster-attack.ogg": {
+        "sha256": "09ddddbef14063b2ec59ef6499aa2189aad18adb7eb1f04ddc9467f997776088",
+        "bytes": 6799
+      },
+      "assets/audio/evernight/jellyfish-hit.ogg": {
+        "sha256": "3c4ac52688e3b31636310433a6d5915e2ff3c74e358aa7b357df11b2a7d47336",
+        "bytes": 5748
+      },
+      "assets/audio/evernight/jellyfish-shelter.ogg": {
+        "sha256": "3e44d4b32c4249e00f45e130962d719a5d67b3cad73fadd149d0c360e4f85f12",
+        "bytes": 6224
+      },
+      "assets/audio/evernight/umbrella-shot.ogg": {
+        "sha256": "440cc98c62119d11eb6bb3201896c0a0b817f9c1a990b311161afb00547fa9ef",
+        "bytes": 6247
+      },
+      "assets/spine/evernight/1413.png": {
+        "sha256": "1bce8c700785de7a8b9bbfe4495e83f3b01fc5de57c060e62ec32674dbd22982",
+        "bytes": 267625
+      },
+      "assets/spine/evernight/evernight-umbrella.png": {
+        "sha256": "0c125128c5752f4b9806dd88d92635ab4e5d3a214ad636481c86e9b81d94a611",
+        "bytes": 451777
+      },
+      "assets/spine/evernight/evernight.atlas": {
+        "sha256": "8677e1defa825682ad453042e0ad9454fd7b8b5bea6f4de92e233a5b88c87f11",
+        "bytes": 3387
+      },
+      "assets/spine/evernight/evernight.skel": {
+        "sha256": "b2a26e3b189a489d741531624ff85c40cba8ce965be9fe7d3ec5dcd01e34cfb4",
+        "bytes": 141883
+      },
+      "assets/spine/evernight/jellyfish-cluster.atlas": {
+        "sha256": "f4bfe61eff2ca0e111bc1d0278da75db58bb556292b4f7c87b5a33521a455935",
+        "bytes": 97
+      },
+      "assets/spine/evernight/jellyfish-cluster.png": {
+        "sha256": "b9ca52c540804a6667b9f2111fe9dfbcb2e66aba1833e8308326a33ad93e07b4",
+        "bytes": 624689
+      },
+      "assets/spine/evernight/jellyfish-cluster.skel": {
+        "sha256": "7e0526379c42bea76d9e2379e7934ad52138035369a0232feead31b8478bc5ce",
+        "bytes": 299
+      },
+      "fx/jellyfish-projectile.png": {
+        "sha256": "bd915dbcd536963bc3b528137ec4efbdc224c2c8d997b5e363b60f211618c66d",
+        "bytes": 599546
+      },
+      "voice/cn/attack-assist.ogg": {
+        "sha256": "43dafa8ce4c903e9e989a0430106382eb1595931f75c2beb1c66d3451f21a1a6",
+        "bytes": 53072
+      },
+      "voice/cn/attack-basic.ogg": {
+        "sha256": "377976f2a1774cb1beb3f4976340c49a4c2015881a202178e9100a04b705590a",
+        "bytes": 61649
+      },
+      "voice/cn/downed.ogg": {
+        "sha256": "264d66930b6c0c3f7d6a54eab495330a6abe433d07841fe2b8e237c9302bf412",
+        "bytes": 52093
+      },
+      "voice/cn/face-enemy.ogg": {
+        "sha256": "37f746f87df5bdd10b0e5f2f84c38e94510c14a2ba1dc6953a9e68ba691bcd2e",
+        "bytes": 56672
+      },
+      "voice/cn/place.ogg": {
+        "sha256": "97b456a9c4a8840f8d77b5eaceb19753fd8783f867925bed4c033034f6014e5f",
+        "bytes": 32198
+      },
+      "voice/cn/result.ogg": {
+        "sha256": "451cc1c4fe26f4f384db90c95fa7254493867d13c893ffb32abb7cba56c34dc8",
+        "bytes": 72340
+      },
+      "voice/cn/select.ogg": {
+        "sha256": "7b4955de2116d3efb3e868d892b7e47389bfcc99c56670b25692f5c0e1c38d6b",
+        "bytes": 39283
+      },
+      "voice/cn/skill-activate.ogg": {
+        "sha256": "e7374b1a089c42ca1d42f2123f8f004f0a0c84dd59340730ad8e812624477d5f",
+        "bytes": 68781
+      },
+      "voice/cn/skill-enemy-found.ogg": {
+        "sha256": "21d67ae189f64307f193f34028b285f20b72933088e750a9c688d36ba295d626",
+        "bytes": 63958
+      },
+      "voice/cn/skill-unleash.ogg": {
+        "sha256": "3a22ad9d78de765dcbc3b286ee43873375cf2a39e80985b6b8ac92026fd33755",
+        "bytes": 129846
+      },
+      "voice/cn/start.ogg": {
+        "sha256": "809775e6100ff0ea43aaf01908360933e955da81aaa8315e7fff91e46bcb3819",
+        "bytes": 89852
+      },
+      "voice/en/attack-assist.ogg": {
+        "sha256": "fba7ba2b0d9eb1560056b189809864a14f7917ea11723be4f53c20177bfd6ef5",
+        "bytes": 80980
+      },
+      "voice/en/attack-basic.ogg": {
+        "sha256": "f1a5c809cbf45740b9f090e95f8e1c85a6bae62f6a170e194c1f76ea454e0bdf",
+        "bytes": 60894
+      },
+      "voice/en/downed.ogg": {
+        "sha256": "19dc78c28f568419aea27c9152e3897c37a4b4c6026a09d663b0d34493f5d146",
+        "bytes": 42529
+      },
+      "voice/en/face-enemy.ogg": {
+        "sha256": "3e8af6a84615cbc0b28b6b452087316f236ca460cf682295464eafe23694e4f5",
+        "bytes": 78483
+      },
+      "voice/en/place.ogg": {
+        "sha256": "92cdc30d5c32a3340837e599b7795ca1afd8bba51b92f19b0d858e6ff9a4de29",
+        "bytes": 57894
+      },
+      "voice/en/result.ogg": {
+        "sha256": "cec77df2119e46777c1ad63652cbc2a257de2656d29b91d9cc33eef54ebe992b",
+        "bytes": 87634
+      },
+      "voice/en/select.ogg": {
+        "sha256": "64fb2d3a94bc0e278c691aba6d94bdf656da98d5cbf7d832f5544019f4ce6ddd",
+        "bytes": 64531
+      },
+      "voice/en/skill-activate.ogg": {
+        "sha256": "d4d240dfe2c88a89e5277045403dada6933194a9feff4fce8e4953ee80755995",
+        "bytes": 71214
+      },
+      "voice/en/skill-enemy-found.ogg": {
+        "sha256": "ec964545c919bd9a248070100e14b3cbfc2c313d7420447d4525ce77bb77195d",
+        "bytes": 65143
+      },
+      "voice/en/skill-unleash.ogg": {
+        "sha256": "df195e3f504417235d0639c04dc3e81ba9f2097c614b9b801c97dd044f6d96a7",
+        "bytes": 113887
+      },
+      "voice/en/start.ogg": {
+        "sha256": "b1c71f8dacb1928502e7213aa711726f5e8cdd77bc92747281ee263875464d6e",
+        "bytes": 106949
+      }
+    }
+  },
+  "archive": {
+    "count": 2,
+    "bytes": 1501707,
+    "files": {
+      "assets/art/evernight/illustration.png": {
+        "sha256": "5eea29b516dce6956a8707e226f5d4cea1bb144bd6210451b0325a45de4d8a32",
+        "bytes": 1322890
+      },
+      "assets/art/evernight/shop-portrait.png": {
+        "sha256": "6bffd636d0ebb3350961d1e00ef6df586ffde22c302d6bcc3655f799acc273ef",
+        "bytes": 178817
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-silver-wolf-lv999",
+  "version": "1.0.0",
+  "name": "HSR · Silver Wolf LV.999",
+  "class": "script",
+  "mediaDigest": "9aaa1e2d12572c08cbf3395bfd31c35664fca65f54cc15510b01df1000a7df53",
+  "formal": {
+    "count": 7,
+    "bytes": 2497477,
+    "files": {
+      "assets/art/silver-wolf-lv999/avatar.png": {
+        "sha256": "722bab704d0d4f204f784c92cf943452b5a3913e2ba12d9ece091f916351c51c",
+        "bytes": 122598
+      },
+      "assets/art/silver-wolf-lv999/illust.png": {
+        "sha256": "149e269ae5fb425da293f68154fede39d0d40ca72af1834901cea20c0f5e5026",
+        "bytes": 1356973
+      },
+      "assets/art/silver-wolf-lv999/portrait.png": {
+        "sha256": "0f3b1837b2226cdd8d485c636dfbbe21d0c5dfc914e2754ead71172d85962c9f",
+        "bytes": 470951
+      },
+      "assets/art/silver-wolf-lv999/skill.png": {
+        "sha256": "adf892dc5a81bc08b88da2ecae9c7696035373b86348a89d9e2a885e49a4ea36",
+        "bytes": 12416
+      },
+      "assets/spine/silver-wolf-lv999/silver-wolf-lv999.atlas": {
+        "sha256": "d24e4e357b3a6dceb4dad0185bb6961221bcb9d9f5b3f25606017ba07678d841",
+        "bytes": 2171
+      },
+      "assets/spine/silver-wolf-lv999/silver-wolf-lv999.png": {
+        "sha256": "cbc22caf1417eff81815c293432b438d4df050f75a7efc2ea47fba4c8f867b36",
+        "bytes": 410120
+      },
+      "assets/spine/silver-wolf-lv999/silver-wolf-lv999.skel": {
+        "sha256": "08ef75fcfea40d117f249f0568c5b1d25852bc501c9bd3d935a7558f7194f4ff",
+        "bytes": 122248
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

@@ -1,0 +1,61 @@
+pollux.png
+size:512,512
+format:RGBA8888
+filter:Linear,Linear
+repeat:none
+wing_back
+  rotate: false
+  xy: 16, 16
+  size: 180, 210
+  orig: 180, 210
+  offset: 0, 0
+  index: -1
+wing_front
+  rotate: false
+  xy: 210, 16
+  size: 195, 220
+  orig: 195, 220
+  offset: 0, 0
+  index: -1
+torso
+  rotate: false
+  xy: 16, 242
+  size: 176, 146
+  orig: 176, 146
+  offset: 0, 0
+  index: -1
+neck
+  rotate: false
+  xy: 210, 252
+  size: 96, 64
+  orig: 96, 64
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 210, 326
+  size: 152, 108
+  orig: 152, 108
+  offset: 0, 0
+  index: -1
+jaw
+  rotate: false
+  xy: 374, 336
+  size: 112, 52
+  orig: 112, 52
+  offset: 0, 0
+  index: -1
+tail_base
+  rotate: false
+  xy: 320, 248
+  size: 148, 64
+  orig: 148, 64
+  offset: 0, 0
+  index: -1
+tail_tip
+  rotate: false
+  xy: 20, 408
+  size: 168, 78
+  orig: 168, 78
+  offset: 0, 0
+  index: -1

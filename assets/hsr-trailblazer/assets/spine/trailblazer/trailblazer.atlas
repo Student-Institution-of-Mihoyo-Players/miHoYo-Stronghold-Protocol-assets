@@ -1,0 +1,292 @@
+trailblazer.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.63
+B-1
+	bounds: 0, 1471, 721, 577
+BIZI-TANG
+	bounds: 1996, 988, 52, 26
+FA-6-TANG
+	bounds: 1153, 1251, 179, 241
+FA-H-1
+	bounds: 1835, 1434, 162, 172
+	offsets: 5, 0, 167, 183
+	rotate: 90
+FA-H-2
+	bounds: 1334, 1282, 150, 306
+	offsets: 2, 0, 152, 315
+	rotate: 90
+FA-H-3
+	bounds: 1372, 1434, 461, 192
+FA1
+	bounds: 779, 744, 300, 256
+	offsets: 4, 0, 304, 256
+FA2
+	bounds: 723, 1222, 270, 428
+	rotate: 90
+FA3
+	bounds: 485, 491, 292, 456
+FA4
+	bounds: 705, 1002, 218, 418
+	offsets: 55, 0, 273, 418
+	rotate: 90
+FA5
+	bounds: 0, 99, 475, 400
+	offsets: 157, 0, 632, 410
+FA6
+	bounds: 1867, 1712, 171, 336
+	offsets: 8, 0, 226, 343
+FA7
+	bounds: 0, 949, 703, 520
+FA7-tang
+	bounds: 723, 1494, 647, 554
+FA8
+	bounds: 967, 0, 65, 120
+	rotate: 90
+KUA
+	bounds: 1271, 155, 176, 118
+	offsets: 5, 0, 181, 118
+	rotate: 90
+KUA-TANG
+	bounds: 1596, 127, 113, 93
+	offsets: 10, 0, 123, 103
+LIAN
+	bounds: 1372, 1628, 493, 420
+	offsets: 0, 0, 493, 423
+LIAN-TANG
+	bounds: 0, 501, 483, 446
+	offsets: 0, 25, 483, 471
+LIAN-YINYIN
+	bounds: 477, 49, 440, 318
+	rotate: 90
+MEI
+	bounds: 384, 0, 398, 47
+MEI-TANG
+	bounds: 1074, 125, 388, 68
+	rotate: 90
+SHEN-H-DAI1
+	bounds: 1169, 982, 91, 100
+	rotate: 90
+SHEN-H-DAI2
+	bounds: 1160, 1075, 174, 91
+	rotate: 90
+SHEN-MAO-1
+	bounds: 1537, 373, 146, 83
+	rotate: 90
+SHEN-MAO-2
+	bounds: 1198, 66, 88, 67
+	rotate: 90
+SHEN-NC
+	bounds: 1642, 1273, 159, 232
+	rotate: 90
+SHEN-NC-TANG
+	bounds: 1905, 1153, 143, 165
+SHEN-SHI-1
+	bounds: 797, 0, 57, 152
+	rotate: 90
+SHEN-SHI-1-tang
+	bounds: 1850, 642, 71, 105
+	rotate: 90
+SHEN-WT-1
+	bounds: 797, 179, 168, 334
+	offsets: 0, 0, 198, 334
+SHEN-WT-2
+	bounds: 1391, 147, 72, 184
+SHEN-WT-3
+	bounds: 1334, 1170, 110, 304
+	offsets: 11, 0, 121, 304
+	rotate: 90
+SHEN-WT-4
+	bounds: 779, 515, 297, 227
+SHEN-WT-TANG
+	bounds: 1867, 1598, 112, 181
+	offsets: 0, 0, 134, 181
+	rotate: 90
+SHEN-WT1-TAN
+	bounds: 1596, 222, 81, 149
+	offsets: 7, 0, 129, 149
+SHEN-YD-1
+	bounds: 1632, 525, 91, 80
+SHEN-YD-2
+	bounds: 1876, 1320, 172, 112
+SHEN-YD-TANG
+	bounds: 1656, 805, 98, 98
+	offsets: 12, 30, 110, 143
+SHNE-MAO-TANG
+	bounds: 1574, 524, 122, 56
+	offsets: 0, 20, 122, 76
+	rotate: 90
+TE-HAN
+	bounds: 1640, 1134, 137, 263
+	rotate: 90
+Y-SHI-1
+	bounds: 1370, 641, 166, 54
+Y-SHI-TANG
+	bounds: 1867, 913, 101, 127
+	rotate: 90
+YAN-BAI
+	bounds: 1081, 663, 337, 86
+	rotate: 90
+YAN-BAI-TANG
+	bounds: 967, 162, 351, 105
+	rotate: 90
+YAN-JIE-TANG
+	bounds: 0, 15, 382, 82
+YAN-JIE1-TANG
+	bounds: 1271, 1070, 333, 98
+	offsets: 4, 0, 337, 103
+YAN-JIEMAO
+	bounds: 1144, 122, 391, 52
+	offsets: 0, 0, 400, 52
+	rotate: 90
+YAN-JIEMAO1
+	bounds: 1198, 156, 357, 71
+	rotate: 90
+YAN-PI-TANG
+	bounds: 1125, 1028, 192, 33
+	rotate: 90
+YAN-QIU
+	bounds: 1271, 934, 286, 84
+YAN-QIU-TANG
+	bounds: 1606, 1023, 303, 109
+	offsets: 20, 10, 327, 119
+YB-1
+	bounds: 967, 67, 93, 105
+	offsets: 116, 0, 210, 134
+	rotate: 90
+YB-1-TANG
+	bounds: 1267, 68, 86, 85
+YB-2
+	bounds: 1355, 69, 93, 76
+YB-2-TANG
+	bounds: 1957, 649, 91, 64
+YB-3
+	bounds: 1089, 0, 64, 83
+	rotate: 90
+YDB
+	bounds: 1756, 799, 112, 110
+YDB-TANG
+	bounds: 1500, 521, 72, 118
+YS
+	bounds: 1527, 697, 107, 84
+	rotate: 90
+YS-TANG
+	bounds: 1622, 418, 104, 68
+	offsets: 0, 0, 108, 68
+	rotate: 90
+YT
+	bounds: 1271, 333, 129, 186
+YT-TANG
+	bounds: 1169, 810, 247, 122
+YX
+	bounds: 1613, 905, 128, 116
+YX-TANG
+	bounds: 1418, 806, 126, 140
+	rotate: 90
+YZ-1
+	bounds: 1402, 340, 41, 41
+	offsets: 0, 13, 41, 54
+YZ-2
+	bounds: 2009, 1543, 53, 37
+	rotate: 90
+YZ-3
+	bounds: 1570, 1026, 34, 42
+YZ-4
+	bounds: 1876, 1274, 26, 44
+ZB-1
+	bounds: 1850, 715, 107, 81
+	offsets: 0, 10, 231, 91
+ZB-1-TANG
+	bounds: 705, 951, 55, 49
+ZB-2
+	bounds: 1692, 422, 67, 101
+ZB-2-TANG
+	bounds: 1074, 83, 59, 40
+ZB-3
+	bounds: 1538, 648, 81, 47
+ZDB
+	bounds: 1370, 697, 107, 155
+	rotate: 90
+ZDB-1-TANG
+	bounds: 384, 49, 48, 42
+	rotate: 90
+ZDB-2-TANG
+	bounds: 1537, 55, 83, 57
+	offsets: 0, 3, 84, 60
+	rotate: 90
+ZDT-TANG
+	bounds: 1911, 1016, 137, 135
+ZS
+	bounds: 1450, 54, 84, 85
+	rotate: 90
+ZS-TANG
+	bounds: 1632, 607, 93, 88
+	offsets: 0, 0, 102, 88
+ZT
+	bounds: 1169, 687, 121, 199
+	rotate: 90
+ZUI
+	bounds: 1160, 1027, 46, 7
+	offsets: 30, 0, 76, 7
+	rotate: 90
+ZUI-1
+	bounds: 1621, 665, 30, 9
+	offsets: 41, 0, 76, 9
+	rotate: 90
+ZUI-TANG
+	bounds: 0, 0, 32, 13
+ZX
+	bounds: 1364, 521, 134, 118
+ZX-1
+	bounds: 797, 59, 168, 118
+	offsets: 1, 0, 169, 118
+ZX-TANG
+	bounds: 1465, 240, 129, 131
+	offsets: 0, 0, 131, 131
+ZXT-TANG
+	bounds: 1870, 798, 113, 118
+	offsets: 2, 0, 115, 118
+	rotate: 90
+ZZ-1
+	bounds: 428, 52, 37, 45
+	offsets: 0, 11, 37, 56
+ZZ-2
+	bounds: 1334, 1435, 33, 57
+ZZ-3
+	bounds: 1959, 758, 29, 38
+	offsets: 0, 0, 30, 38
+ZZ-4
+	bounds: 1606, 1135, 33, 32
+	rotate: 90
+fa-1-tiao
+	bounds: 1078, 515, 146, 123
+	rotate: 90
+fa-2-tiao
+	bounds: 1743, 911, 122, 110
+	offsets: 8, 0, 130, 110
+heixian-tang
+	bounds: 1169, 939, 42, 41
+yan-pi-tiao
+	bounds: 1271, 1020, 297, 48
+ys-tiao
+	bounds: 1613, 697, 106, 119
+	offsets: 4, 0, 110, 119
+	rotate: 90
+yt-tiao
+	bounds: 1203, 521, 159, 164
+yx-tiao1
+	bounds: 1465, 140, 129, 98
+yx-tiao2
+	bounds: 1402, 383, 136, 133
+	rotate: 90
+zb-tiao1
+	bounds: 1560, 806, 97, 94
+	offsets: 0, 3, 222, 97
+	rotate: 90
+zb-tiao2
+	bounds: 1253, 1177, 77, 72
+	offsets: 4, 0, 81, 72
+zs-tiao
+	bounds: 1734, 699, 98, 114
+	offsets: 0, 0, 98, 118
+	rotate: 90

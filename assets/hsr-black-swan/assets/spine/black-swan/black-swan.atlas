@@ -1,0 +1,1022 @@
+black-swan.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.253
+A发1
+	bounds: 1324, 408, 81, 71
+	offsets: 23, 22, 127, 114
+A发10
+	bounds: 1178, 1220, 76, 137
+	offsets: 22, 22, 118, 180
+	rotate: 90
+A发11
+	bounds: 0, 1603, 328, 445
+	offsets: 21, 20, 369, 486
+A发121
+	bounds: 256, 811, 162, 342
+	offsets: 23, 23, 207, 387
+A发2
+	bounds: 627, 403, 63, 112
+	offsets: 24, 25, 110, 162
+A发3
+	bounds: 1323, 799, 59, 110
+	offsets: 24, 24, 107, 159
+	rotate: 90
+A发4
+	bounds: 1635, 987, 38, 110
+	offsets: 24, 24, 86, 159
+A发5
+	bounds: 426, 517, 236, 209
+	offsets: 21, 20, 277, 250
+A发6
+	bounds: 420, 728, 260, 213
+	offsets: 20, 23, 301, 257
+A发7
+	bounds: 1099, 1494, 166, 202
+	offsets: 24, 24, 214, 250
+	rotate: 90
+A发8
+	bounds: 1329, 612, 55, 120
+	offsets: 24, 24, 103, 167
+A发9
+	bounds: 1715, 505, 40, 86
+	offsets: 24, 24, 88, 134
+	rotate: 90
+A发影子
+	bounds: 727, 992, 172, 80
+	offsets: 23, 23, 218, 127
+A右臂
+	bounds: 1050, 1685, 72, 136
+	offsets: 24, 24, 120, 184
+A头巾前
+	bounds: 330, 1783, 395, 265
+	offsets: 14, 16, 424, 297
+A头巾后
+	bounds: 727, 1823, 389, 225
+	offsets: 75, 169, 484, 394
+A左臂
+	bounds: 1911, 1051, 69, 139
+	offsets: 23, 24, 115, 187
+A左袖子装饰
+	bounds: 329, 1155, 45, 64
+	rotate: 90
+A带子1
+	bounds: 1283, 1117, 44, 136
+	offsets: 25, 25, 99, 185
+	rotate: 90
+A皮带
+	bounds: 1661, 1735, 99, 177
+	offsets: 24, 25, 147, 226
+	rotate: 90
+A腿1
+	bounds: 931, 1047, 56, 174
+	offsets: 24, 24, 104, 221
+	rotate: 90
+A腿2
+	bounds: 1641, 1507, 52, 168
+	offsets: 24, 24, 101, 216
+	rotate: 90
+A裙摆1
+	bounds: 1386, 610, 54, 103
+	offsets: 24, 24, 102, 151
+A身体
+	bounds: 927, 1220, 156, 262
+	offsets: 23, 19, 200, 300
+A金属花
+	bounds: 1317, 1178, 101, 131
+	offsets: 24, 24, 149, 179
+B发1
+	bounds: 1245, 626, 82, 106
+	offsets: 24, 24, 130, 153
+B发10
+	bounds: 1770, 770, 40, 90
+	offsets: 24, 24, 88, 139
+	rotate: 90
+B发11
+	bounds: 329, 1202, 165, 344
+	offsets: 21, 22, 207, 387
+	rotate: 90
+B发12
+	bounds: 0, 1155, 327, 446
+	offsets: 21, 20, 369, 486
+B发2
+	bounds: 1471, 761, 64, 113
+	offsets: 24, 25, 113, 162
+	rotate: 90
+B发3
+	bounds: 1793, 962, 53, 109
+	offsets: 24, 24, 101, 157
+	rotate: 90
+B发4
+	bounds: 1126, 723, 39, 110
+	offsets: 24, 24, 87, 157
+	rotate: 90
+B发5
+	bounds: 243, 155, 239, 198
+	offsets: 21, 21, 281, 240
+	rotate: 90
+B发6
+	bounds: 420, 943, 257, 245
+	offsets: 21, 22, 301, 290
+	rotate: 90
+B发7
+	bounds: 1661, 1643, 90, 175
+	offsets: 24, 24, 138, 223
+	rotate: 90
+B发8
+	bounds: 1323, 860, 94, 106
+	offsets: 23, 24, 141, 154
+B发9
+	bounds: 1595, 834, 55, 120
+	offsets: 24, 24, 103, 167
+B发影子
+	bounds: 1641, 1561, 171, 80
+	offsets: 23, 23, 218, 126
+B右臂
+	bounds: 1238, 258, 67, 136
+	offsets: 24, 24, 114, 184
+B嘴
+	bounds: 443, 155, 23, 5
+	offsets: 25, 25, 72, 55
+B头
+	bounds: 966, 1484, 199, 131
+	offsets: 24, 24, 247, 179
+	rotate: 90
+B头巾
+	bounds: 0, 761, 392, 254
+	offsets: 20, 20, 424, 293
+	rotate: 90
+B头巾后
+	bounds: 0, 370, 389, 225
+	offsets: 20, 169, 484, 394
+	rotate: 90
+B左臂
+	bounds: 1167, 583, 76, 138
+	offsets: 23, 23, 120, 184
+B带子1
+	bounds: 1502, 1504, 55, 140
+	offsets: 20, 24, 99, 185
+B皮带
+	bounds: 1463, 1646, 90, 181
+	offsets: 23, 23, 134, 226
+B眉毛
+	bounds: 1475, 956, 136, 15
+	offsets: 25, 24, 185, 63
+B眼珠
+	bounds: 1471, 730, 116, 29
+	offsets: 25, 25, 166, 79
+B眼白
+	bounds: 1246, 762, 141, 35
+	offsets: 24, 24, 188, 82
+B眼皮
+	bounds: 0, 0, 102, 8
+	offsets: 25, 24, 152, 57
+B眼角
+	bounds: 2018, 1465, 145, 30
+	offsets: 23, 25, 194, 79
+	rotate: 90
+B睫毛
+	bounds: 763, 0, 166, 25
+	offsets: 22, 23, 210, 72
+B腿1
+	bounds: 1048, 504, 57, 181
+	offsets: 23, 23, 104, 228
+B腿2
+	bounds: 1079, 1108, 50, 170
+	offsets: 26, 24, 99, 218
+	rotate: 90
+B裙摆1
+	bounds: 1675, 1014, 56, 110
+	offsets: 23, 24, 102, 151
+	rotate: 90
+B身体
+	bounds: 577, 140, 155, 261
+	offsets: 21, 20, 200, 300
+B金属花
+	bounds: 1187, 396, 105, 121
+	offsets: 24, 24, 153, 169
+FA-1
+	bounds: 1503, 1003, 94, 130
+	rotate: 90
+FA-2
+	bounds: 1385, 491, 53, 117
+FA-3
+	bounds: 1804, 109, 37, 76
+FA-H-1
+	bounds: 1868, 1792, 256, 174
+	rotate: 90
+FA-H-2
+	bounds: 1085, 1269, 91, 213
+FA-H-3
+	bounds: 675, 1203, 171, 250
+	offsets: 32, 0, 203, 250
+	rotate: 90
+FA-H-4
+	bounds: 727, 1685, 136, 321
+	rotate: 90
+FA-H-5
+	bounds: 227, 396, 197, 242
+FA-YING
+	bounds: 1423, 1304, 193, 81
+	rotate: 90
+FA1
+	bounds: 692, 403, 79, 119
+FA2
+	bounds: 1107, 1028, 78, 166
+	rotate: 90
+FA3
+	bounds: 504, 0, 58, 160
+FA4
+	bounds: 426, 403, 112, 199
+	rotate: 90
+FA5
+	bounds: 443, 162, 132, 239
+FA6
+	bounds: 1178, 1298, 124, 194
+FA7
+	bounds: 682, 1484, 282, 199
+LIAN
+	bounds: 564, 9, 197, 129
+LIAN-YINYING
+	bounds: 1246, 799, 167, 75
+	rotate: 90
+LIAN1
+	bounds: 1332, 1630, 197, 129
+	rotate: 90
+LIAN2
+	bounds: 1303, 1499, 197, 129
+MEI
+	bounds: 1283, 1163, 135, 13
+PAI-1
+	bounds: 1617, 0, 42, 64
+PAI-2
+	bounds: 1238, 188, 49, 68
+PAI-3
+	bounds: 1980, 739, 48, 68
+	rotate: 90
+PAI-4
+	bounds: 1943, 505, 48, 68
+	rotate: 90
+PAI-5
+	bounds: 1336, 129, 49, 68
+	rotate: 90
+PAI-6
+	bounds: 1661, 2, 42, 64
+PAI1
+	bounds: 1262, 128, 50, 72
+	offsets: 1, 1, 52, 74
+	rotate: 90
+PAI2
+	bounds: 1745, 109, 57, 76
+	offsets: 1, 1, 59, 78
+PAI3
+	bounds: 1954, 555, 56, 76
+	offsets: 1, 1, 58, 78
+PAI4
+	bounds: 1809, 427, 56, 76
+	offsets: 1, 1, 58, 78
+PAI5
+	bounds: 1705, 4, 57, 76
+	offsets: 1, 1, 59, 78
+	rotate: 90
+PAI6
+	bounds: 1791, 547, 50, 72
+	offsets: 1, 1, 52, 74
+PT_hongyun
+	bounds: 1904, 959, 90, 76
+	offsets: 72, 12, 215, 120
+	rotate: 90
+QIU-ZHUA
+	bounds: 1559, 1507, 150, 80
+	rotate: 90
+QIU1
+	bounds: 1555, 518, 44, 40
+	offsets: 0, 0, 51, 40
+	rotate: 90
+QIU2
+	bounds: 1867, 505, 74, 48
+SHEN
+	bounds: 1124, 1662, 206, 165
+SHEN-BOZI
+	bounds: 1704, 791, 64, 31
+SHEN-DAIZI
+	bounds: 1803, 505, 40, 62
+	rotate: 90
+SHEN-H-1
+	bounds: 1420, 1168, 134, 81
+	rotate: 90
+SHEN-H-2
+	bounds: 1275, 1032, 83, 117
+	rotate: 90
+SHEN-SHI1
+	bounds: 1867, 433, 49, 70
+SHEN-TUN
+	bounds: 1394, 1033, 107, 79
+	offsets: 0, 1, 107, 80
+TE-WH
+	bounds: 1421, 1114, 52, 80
+	rotate: 90
+TOU-H-SHI1
+	bounds: 1425, 255, 55, 98
+	rotate: 90
+TOU-H-SHI2
+	bounds: 1661, 186, 47, 79
+TOU-H-SHI3
+	bounds: 1885, 794, 52, 107
+	rotate: 90
+TOU-H-SHI4-1
+	bounds: 330, 1593, 350, 188
+	offsets: 0, 8, 359, 196
+TOU-SHI1
+	bounds: 1555, 1659, 104, 175
+TOU-SHI2
+	bounds: 1118, 1829, 373, 219
+TOU-SHI3
+	bounds: 329, 1369, 340, 222
+YAN-BAI
+	bounds: 1475, 973, 132, 28
+YAN-GUANG
+	bounds: 104, 0, 92, 8
+YAN-JIE1
+	bounds: 1503, 1099, 160, 22
+YAN-JIE2
+	bounds: 1294, 444, 137, 28
+	rotate: 90
+YAN-PI
+	bounds: 564, 0, 101, 7
+YAN-QIU
+	bounds: 1435, 743, 115, 34
+	rotate: 90
+YAN-YING
+	bounds: 1238, 734, 144, 26
+YB
+	bounds: 1955, 633, 46, 87
+	rotate: 90
+YB-CHA
+	bounds: 1707, 1197, 53, 44
+YB-FAN
+	bounds: 1434, 968, 63, 39
+	offsets: 0, 0, 64, 39
+	rotate: 90
+YB-HUAN
+	bounds: 682, 1712, 69, 43
+	offsets: 0, 0, 82, 43
+	rotate: 90
+YB-PAI
+	bounds: 1503, 1243, 43, 55
+YB-SIKAO
+	bounds: 227, 692, 67, 27
+	rotate: 90
+YB-TAN
+	bounds: 1990, 934, 89, 58
+	rotate: 90
+YB_PT
+	bounds: 1085, 1223, 91, 44
+	offsets: 8, 5, 107, 138
+YDB-1
+	bounds: 998, 128, 53, 50
+	rotate: 90
+YDB-2
+	bounds: 1983, 452, 34, 51
+YDB-3
+	bounds: 395, 1176, 24, 23
+	rotate: 90
+YJY_PT
+	bounds: 2019, 437, 40, 29
+	offsets: 131, 54, 215, 120
+	rotate: 90
+YJZ_PT
+	bounds: 2019, 479, 50, 29
+	offsets: 42, 53, 215, 120
+	rotate: 90
+YS-CHA
+	bounds: 1251, 1129, 29, 30
+	offsets: 0, 0, 31, 30
+	rotate: 90
+YS-FAN
+	bounds: 2013, 531, 35, 26
+	offsets: 0, 0, 35, 27
+YS-HUAN
+	bounds: 1840, 1795, 39, 26
+	rotate: 90
+YS-PAI
+	bounds: 1649, 267, 31, 50
+	offsets: 0, 0, 31, 55
+YS-SHI
+	bounds: 1475, 1003, 28, 19
+	rotate: 90
+YS-SIKAO
+	bounds: 1860, 220, 45, 33
+	rotate: 90
+YT
+	bounds: 1029, 392, 110, 96
+	rotate: 90
+ZB
+	bounds: 1389, 715, 82, 44
+	rotate: 90
+ZB-CHA
+	bounds: 1245, 583, 41, 50
+	rotate: 90
+ZB-HUAN
+	bounds: 1918, 436, 59, 28
+ZB-NAPAI
+	bounds: 1918, 466, 63, 37
+	offsets: 0, 0, 64, 37
+ZB-NAPAI1
+	bounds: 734, 149, 57, 48
+	offsets: 0, 0, 72, 52
+ZB-NAPAI2
+	bounds: 227, 645, 45, 27
+	offsets: 0, 0, 48, 27
+	rotate: 90
+ZB-PAI
+	bounds: 1828, 209, 30, 56
+	offsets: 0, 0, 30, 61
+ZB-QIU
+	bounds: 1901, 555, 77, 51
+	rotate: 90
+ZB-SIKAO
+	bounds: 1807, 307, 47, 78
+ZB-TAN
+	bounds: 1955, 681, 88, 56
+	offsets: 0, 0, 88, 57
+ZB-ZHI
+	bounds: 1715, 547, 72, 74
+	rotate: 90
+ZB_PT
+	bounds: 1539, 0, 64, 76
+	offsets: 30, 46, 107, 138
+	rotate: 90
+ZDB-1
+	bounds: 1986, 861, 44, 62
+	rotate: 90
+ZDB-2
+	bounds: 1251, 1108, 21, 19
+ZDB-NAPAI
+	bounds: 2012, 559, 72, 35
+	rotate: 90
+ZHUA1
+	bounds: 844, 695, 16, 31
+ZHUA2
+	bounds: 1283, 1181, 37, 32
+	rotate: 90
+ZHUA3
+	bounds: 671, 1376, 254, 106
+ZS-CHA
+	bounds: 1294, 411, 28, 31
+ZS-HUAN
+	bounds: 1697, 69, 45, 26
+ZS-NAPAI
+	bounds: 1557, 564, 46, 38
+	rotate: 90
+ZS-NAPAI1-1
+	bounds: 1797, 621, 29, 36
+	rotate: 90
+ZS-NAPAI1-2
+	bounds: 1707, 745, 44, 47
+	rotate: 90
+ZS-NAPAI2
+	bounds: 1770, 1254, 47, 33
+	rotate: 90
+ZS-PAI
+	bounds: 1856, 340, 32, 45
+	offsets: 0, 0, 33, 46
+ZS-QIU
+	bounds: 1303, 1632, 28, 27
+	rotate: 90
+ZT-1
+	bounds: 1885, 848, 57, 99
+	rotate: 90
+ZT-2
+	bounds: 1783, 2, 59, 51
+	rotate: 90
+ZUI1
+	bounds: 420, 704, 22, 4
+	rotate: 90
+ZUI2
+	bounds: 2042, 1206, 21, 6
+	rotate: 90
+ZUI3
+	bounds: 426, 396, 12, 5
+ZUI4
+	bounds: 1050, 158, 23, 6
+	offsets: 0, 4, 23, 10
+	rotate: 90
+in/in_00004
+	bounds: 2010, 1347, 116, 38
+	rotate: 90
+in/in_00007
+	bounds: 2010, 1229, 116, 38
+	rotate: 90
+in/in_00010
+	bounds: 1675, 974, 116, 38
+in/in_00013
+	bounds: 1652, 824, 116, 38
+in/in_00016
+	bounds: 1767, 867, 116, 38
+in/in_00019
+	bounds: 1557, 612, 116, 38
+	rotate: 90
+in/in_00022
+	bounds: 1440, 470, 116, 38
+in/in_00025
+	bounds: 1307, 260, 116, 38
+in/in_00028
+	bounds: 1407, 430, 116, 38
+in/in_00031
+	bounds: 1411, 312, 116, 38
+	rotate: 90
+in/in_00034
+	bounds: 1451, 312, 116, 38
+	rotate: 90
+in/in_00037
+	bounds: 1491, 312, 116, 38
+	rotate: 90
+in/in_00040
+	bounds: 1307, 220, 116, 38
+in/in_00043
+	bounds: 1425, 215, 116, 38
+in/in_00046
+	bounds: 1289, 180, 116, 38
+in/in_00049
+	bounds: 1299, 10, 116, 38
+	rotate: 90
+in/in_00052
+	bounds: 1407, 175, 116, 38
+in/in_00055
+	bounds: 1339, 11, 116, 38
+	rotate: 90
+in/in_00058
+	bounds: 1406, 135, 116, 38
+in/in_00061
+	bounds: 1379, 11, 116, 38
+	rotate: 90
+in/in_00064
+	bounds: 1419, 17, 116, 38
+	rotate: 90
+in/in_00067
+	bounds: 1459, 17, 116, 38
+	rotate: 90
+in/in_00070
+	bounds: 1499, 17, 116, 38
+	rotate: 90
+in/in_00073
+	bounds: 1531, 352, 116, 38
+	rotate: 90
+in/in_00076
+	bounds: 1586, 784, 116, 38
+in/in_00079
+	bounds: 1589, 744, 116, 38
+in/in_00082
+	bounds: 1597, 626, 116, 38
+	rotate: 90
+in/in_00085
+	bounds: 1637, 626, 116, 38
+	rotate: 90
+in/in_00088
+	bounds: 1677, 626, 116, 38
+	rotate: 90
+in/in_00091
+	bounds: 1597, 586, 116, 38
+in/in_00094
+	bounds: 1597, 546, 116, 38
+in/in_00097
+	bounds: 1862, 754, 116, 38
+in/in_00100
+	bounds: 1717, 621, 116, 38
+	rotate: 90
+in/in_00103
+	bounds: 1757, 621, 116, 38
+	rotate: 90
+in/in_00106
+	bounds: 1797, 652, 116, 38
+	rotate: 90
+in/in_00109
+	bounds: 1837, 714, 116, 38
+in/in_00112
+	bounds: 1837, 674, 116, 38
+in/in_00115
+	bounds: 1837, 634, 116, 38
+in/in_00118
+	bounds: 1597, 506, 116, 38
+in/in_00121
+	bounds: 1571, 466, 116, 38
+in/in_00124
+	bounds: 1571, 426, 116, 38
+in/in_00127
+	bounds: 1571, 386, 116, 38
+in/in_00130
+	bounds: 1571, 346, 116, 38
+in/in_00133
+	bounds: 1689, 387, 116, 38
+	rotate: 90
+in/in_00136
+	bounds: 1729, 387, 116, 38
+	rotate: 90
+in/in_00139
+	bounds: 1769, 387, 116, 38
+	rotate: 90
+in/in_00142
+	bounds: 1689, 347, 116, 38
+in/in_00145
+	bounds: 1689, 307, 116, 38
+in/in_00148
+	bounds: 1531, 306, 116, 38
+in/in_00151
+	bounds: 1525, 266, 116, 38
+in/in_00154
+	bounds: 1543, 226, 116, 38
+in/in_00157
+	bounds: 1543, 186, 116, 38
+in/in_00160
+	bounds: 1539, 146, 116, 38
+in/in_00163
+	bounds: 1539, 106, 116, 38
+in/in_00166
+	bounds: 1539, 66, 116, 38
+in/in_00169
+	bounds: 1657, 68, 116, 38
+	rotate: 90
+in/in_00172
+	bounds: 1697, 267, 116, 38
+in/in_00175
+	bounds: 1710, 227, 116, 38
+in/in_00178
+	bounds: 1710, 187, 116, 38
+pt_qipao
+	bounds: 1994, 789, 52, 70
+	offsets: 84, 119, 158, 216
+shi1
+	bounds: 931, 1105, 113, 146
+	rotate: 90
+shi2
+	bounds: 1843, 555, 56, 77
+shi3
+	bounds: 1304, 1311, 117, 186
+shi4
+	bounds: 243, 11, 142, 259
+	rotate: 90
+shi5
+	bounds: 727, 1074, 144, 127
+shi6
+	bounds: 256, 640, 169, 162
+	rotate: 90
+人前特效/前_00012
+	bounds: 1419, 860, 106, 50
+	offsets: 72, 33, 251, 143
+	rotate: 90
+人前特效/前_00015
+	bounds: 1882, 907, 106, 50
+	offsets: 72, 33, 251, 143
+人前特效/前_00017
+	bounds: 1307, 300, 106, 50
+	offsets: 72, 33, 251, 143
+	rotate: 90
+人前特效/前_00019
+	bounds: 773, 403, 119, 50
+	offsets: 64, 33, 251, 143
+	rotate: 90
+人前特效/前_00021
+	bounds: 873, 1075, 126, 56
+	offsets: 62, 27, 251, 143
+	rotate: 90
+人前特效/前_00023
+	bounds: 1471, 889, 122, 65
+	offsets: 63, 26, 251, 143
+人前特效/前_00026
+	bounds: 1171, 0, 126, 64
+	offsets: 60, 27, 251, 143
+	rotate: 90
+人前特效/前_00027
+	bounds: 1127, 392, 125, 58
+	offsets: 64, 28, 251, 143
+	rotate: 90
+人前特效/前_00028
+	bounds: 1167, 519, 125, 62
+	offsets: 62, 24, 251, 143
+人前特效/前_00030
+	bounds: 1237, 2, 124, 60
+	offsets: 65, 26, 251, 143
+	rotate: 90
+人前特效/前_00032
+	bounds: 1324, 481, 129, 59
+	offsets: 59, 27, 251, 143
+	rotate: 90
+人前特效/前_00034
+	bounds: 1309, 968, 123, 62
+	offsets: 64, 27, 251, 143
+人前特效/前_00036
+	bounds: 1471, 827, 122, 60
+	offsets: 65, 25, 251, 143
+人前特效/前_00038
+	bounds: 1359, 300, 106, 50
+	offsets: 72, 33, 251, 143
+	rotate: 90
+人后特效/后_00012
+	bounds: 667, 959, 37, 13
+	offsets: 105, 50, 251, 143
+	rotate: 90
+人后特效/后_00015
+	bounds: 1787, 1017, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00018
+	bounds: 1652, 919, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00021
+	bounds: 1652, 864, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00023
+	bounds: 1767, 907, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00026
+	bounds: 1770, 812, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00029
+	bounds: 1442, 675, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00032
+	bounds: 1442, 620, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00034
+	bounds: 1442, 565, 113, 53
+	offsets: 65, 32, 251, 143
+人后特效/后_00036
+	bounds: 1440, 510, 113, 53
+	offsets: 65, 32, 251, 143
+新建文件夹/1 (#)_00000
+	bounds: 664, 524, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00001
+	bounds: 1840, 1732, 202, 58
+新建文件夹/1 (#)_00002
+	bounds: 1838, 1672, 202, 58
+新建文件夹/1 (#)_00003
+	bounds: 1838, 1612, 202, 58
+新建文件夹/1 (#)_00004
+	bounds: 667, 998, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00005
+	bounds: 734, 199, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00006
+	bounds: 1506, 1300, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00007
+	bounds: 1566, 1303, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00008
+	bounds: 1814, 1552, 202, 58
+新建文件夹/1 (#)_00009
+	bounds: 1626, 1303, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00010
+	bounds: 1686, 1303, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00011
+	bounds: 1746, 1303, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00012
+	bounds: 1811, 1492, 202, 58
+新建文件夹/1 (#)_00013
+	bounds: 1806, 1432, 202, 58
+新建文件夹/1 (#)_00014
+	bounds: 1806, 1372, 202, 58
+新建文件夹/1 (#)_00015
+	bounds: 1806, 1312, 202, 58
+新建文件夹/1 (#)_00016
+	bounds: 1806, 1252, 202, 58
+新建文件夹/1 (#)_00017
+	bounds: 1566, 1243, 202, 58
+新建文件夹/1 (#)_00018
+	bounds: 901, 987, 202, 58
+新建文件夹/1 (#)_00019
+	bounds: 1770, 1192, 202, 58
+新建文件夹/1 (#)_00020
+	bounds: 682, 932, 202, 58
+新建文件夹/1 (#)_00021
+	bounds: 682, 728, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00022
+	bounds: 724, 524, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00023
+	bounds: 742, 728, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00024
+	bounds: 802, 728, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00025
+	bounds: 784, 524, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00026
+	bounds: 886, 927, 202, 58
+新建文件夹/1 (#)_00027
+	bounds: 862, 867, 202, 58
+新建文件夹/1 (#)_00028
+	bounds: 862, 807, 202, 58
+新建文件夹/1 (#)_00029
+	bounds: 862, 747, 202, 58
+新建文件夹/1 (#)_00030
+	bounds: 862, 687, 202, 58
+新建文件夹/1 (#)_00031
+	bounds: 844, 627, 202, 58
+新建文件夹/1 (#)_00032
+	bounds: 844, 567, 202, 58
+新建文件夹/1 (#)_00033
+	bounds: 844, 507, 202, 58
+新建文件夹/1 (#)_00034
+	bounds: 1066, 723, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00035
+	bounds: 825, 447, 202, 58
+新建文件夹/1 (#)_00036
+	bounds: 825, 387, 202, 58
+新建文件夹/1 (#)_00037
+	bounds: 794, 327, 202, 58
+新建文件夹/1 (#)_00038
+	bounds: 794, 267, 202, 58
+新建文件夹/1 (#)_00039
+	bounds: 794, 207, 202, 58
+新建文件夹/1 (#)_00040
+	bounds: 794, 147, 202, 58
+新建文件夹/1 (#)_00041
+	bounds: 998, 183, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00042
+	bounds: 763, 87, 202, 58
+新建文件夹/1 (#)_00043
+	bounds: 763, 27, 202, 58
+新建文件夹/1 (#)_00044
+	bounds: 1107, 519, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00045
+	bounds: 1058, 188, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00046
+	bounds: 1118, 188, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00047
+	bounds: 1178, 188, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00048
+	bounds: 1058, 128, 202, 58
+新建文件夹/1 (#)_00049
+	bounds: 967, 68, 202, 58
+新建文件夹/1 (#)_00050
+	bounds: 967, 8, 202, 58
+新建文件夹/1 (#)_00051
+	bounds: 1503, 1183, 202, 58
+新建文件夹/1 (#)_00052
+	bounds: 1503, 1123, 202, 58
+新建文件夹/1 (#)_00053
+	bounds: 1707, 1132, 202, 58
+新建文件夹/1 (#)_00054
+	bounds: 1707, 1072, 202, 58
+新建文件夹/1 (#)_00055
+	bounds: 1982, 1025, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00056
+	bounds: 1079, 1160, 202, 58
+新建文件夹/1 (#)_00057
+	bounds: 1105, 968, 202, 58
+新建文件夹/1 (#)_00058
+	bounds: 1126, 764, 202, 58
+	rotate: 90
+新建文件夹/1 (#)_00059
+	bounds: 1186, 764, 202, 58
+	rotate: 90
+气泡/气泡_00000
+	bounds: 682, 1685, 38, 25
+气泡/气泡_00001
+	bounds: 1990, 907, 38, 25
+气泡/气泡_00002
+	bounds: 1297, 586, 38, 25
+	rotate: 90
+气泡/气泡_00003
+	bounds: 1649, 319, 38, 25
+气泡/气泡_00004
+	bounds: 1809, 387, 38, 25
+	rotate: 90
+气泡/气泡_00005
+	bounds: 1836, 387, 38, 25
+	rotate: 90
+气泡/气泡_00006
+	bounds: 1815, 267, 38, 25
+	rotate: 90
+气泡/气泡_00007
+	bounds: 1842, 267, 38, 25
+	rotate: 90
+气泡/气泡_00008
+	bounds: 1066, 696, 38, 25
+气泡/气泡_00009
+	bounds: 1979, 425, 38, 25
+气泡/气泡_00010
+	bounds: 1863, 387, 38, 25
+	rotate: 90
+气泡/气泡_00011
+	bounds: 1856, 313, 38, 25
+气泡/气泡_00012
+	bounds: 1869, 273, 38, 25
+	rotate: 90
+气泡/气泡_00013
+	bounds: 1890, 393, 38, 25
+	rotate: 90
+气泡/气泡_00014
+	bounds: 1890, 353, 38, 25
+	rotate: 90
+气泡/气泡_00015
+	bounds: 1829, 69, 38, 25
+	rotate: 90
+气泡/气泡_00016
+	bounds: 1836, 29, 38, 25
+	rotate: 90
+气泡/气泡_00017
+	bounds: 1836, 2, 38, 25
+气泡/气泡_00018
+	bounds: 1090, 928, 38, 25
+	rotate: 90
+气泡/气泡_00019
+	bounds: 1756, 743, 38, 25
+气泡/气泡_00020
+	bounds: 1896, 313, 38, 25
+	rotate: 90
+气泡/气泡_00021
+	bounds: 1896, 273, 38, 25
+	rotate: 90
+气泡/气泡_00022
+	bounds: 1895, 233, 38, 25
+	rotate: 90
+气泡/气泡_00023
+	bounds: 1860, 193, 38, 25
+气泡/气泡_00024
+	bounds: 1900, 193, 38, 25
+	rotate: 90
+气泡/气泡_00025
+	bounds: 1922, 233, 38, 25
+	rotate: 90
+气泡/气泡_00026
+	bounds: 1927, 193, 38, 25
+	rotate: 90
+气泡/气泡_00027
+	bounds: 1843, 166, 38, 25
+气泡/气泡_00028
+	bounds: 1843, 139, 38, 25
+气泡/气泡_00029
+	bounds: 1883, 166, 38, 25
+气泡/气泡_00030
+	bounds: 1843, 112, 38, 25
+气泡/气泡_00031
+	bounds: 1883, 139, 38, 25
+气泡/气泡_00032
+	bounds: 1923, 153, 38, 25
+	rotate: 90
+气泡/气泡_00033
+	bounds: 1883, 112, 38, 25
+气泡/气泡_00034
+	bounds: 1923, 113, 38, 25
+	rotate: 90
+气泡/气泡_00035
+	bounds: 1856, 85, 38, 25
+气泡/气泡_00036
+	bounds: 1896, 85, 38, 25
+气泡/气泡_00037
+	bounds: 1863, 58, 38, 25
+气泡/气泡_00038
+	bounds: 1863, 31, 38, 25
+气泡/气泡_00039
+	bounds: 1903, 45, 38, 25
+	rotate: 90
+气泡/气泡_00040
+	bounds: 1876, 4, 38, 25
+气泡/气泡_00041
+	bounds: 1930, 45, 38, 25
+	rotate: 90
+气泡/气泡_00042
+	bounds: 1916, 18, 38, 25
+气泡/气泡_00043
+	bounds: 1950, 153, 38, 25
+	rotate: 90
+气泡/气泡_00044
+	bounds: 1950, 113, 38, 25
+	rotate: 90
+气泡/气泡_00045
+	bounds: 1936, 86, 38, 25
+气泡/气泡_00046
+	bounds: 1957, 46, 38, 25
+	rotate: 90
+气泡/气泡_00047
+	bounds: 1675, 1083, 38, 25
+	rotate: 90
+气泡/气泡_00048
+	bounds: 1918, 409, 38, 25
+气泡/气泡_00049
+	bounds: 1917, 382, 38, 25
+镜像_YB
+	bounds: 1697, 97, 46, 87
+镜像_ZB
+	bounds: 1745, 63, 82, 44
+镜像头巾1
+	bounds: 0, 10, 358, 241
+	rotate: 90
+镜像头巾2
+	bounds: 1493, 1836, 373, 212

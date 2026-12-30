@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-mydei",
+  "version": "1.0.3",
+  "name": "HSR · Mydei",
+  "class": "content",
+  "mediaDigest": "c26d8fc8088e61b7c2b14ddae574276509203ce147d64f94dd96c7ab2719f012",
+  "formal": {
+    "count": 14,
+    "bytes": 3008368,
+    "files": {
+      "assets/art/mydei/avatar.png": {
+        "sha256": "34b22e5cdc42b433d76600b9ba88a166c4195a413bbfb73240d9a88cd8224061",
+        "bytes": 115649
+      },
+      "assets/art/mydei/illust.png": {
+        "sha256": "9f19bff44d948e6c27f6a9c2eeb7ae9e0cdd0309af324cabb075995ece38c0a1",
+        "bytes": 1532962
+      },
+      "assets/art/mydei/portrait.png": {
+        "sha256": "d00a645f36cc20fd806c3f0d8fcbdbf409be4af5bf0cb98bbfa5a9553441b37c",
+        "bytes": 395574
+      },
+      "assets/art/mydei/skill.png": {
+        "sha256": "8851e96324047aa6dadfb860b76e34bc7312efb67cd0b65f3129792dbdcf10d2",
+        "bytes": 17233
+      },
+      "assets/spine/mydei/1404.atlas": {
+        "sha256": "11cd11ac523eaa2b96ca1817aed1e2393f41e8fa9783637484ea7f76d9e8e735",
+        "bytes": 3996
+      },
+      "assets/spine/mydei/1404.png": {
+        "sha256": "bccac4d21bb1b79f931910698ce55a8fa5ba383611251091c79bec99b74cba49",
+        "bytes": 303404
+      },
+      "assets/spine/mydei/1404.skel": {
+        "sha256": "e55a2a3bdf7c9c7fb17c609912449edb85dda6d4e5165f7722135686db6abfc1",
+        "bytes": 134839
+      },
+      "voice/attack.mp3": {
+        "sha256": "9c8f0fe09814a1c2035ed73505e6ddfd65089624961d6537d2fa77f680487f16",
+        "bytes": 39404
+      },
+      "voice/down.mp3": {
+        "sha256": "751de9a1723b87e27524ac78c5e0327276f6b14cc1945797d58cebed4eb14fd3",
+        "bytes": 81644
+      },
+      "voice/place.ogg": {
+        "sha256": "cf34b679fa1e6de6edbfece06c07087254130cab4135de8512a20c126b5c4689",
+        "bytes": 86595
+      },
+      "voice/select.ogg": {
+        "sha256": "9332dbea94211b1c0f5f782b34ca3742a49ee228893509a0949de61e1928990c",
+        "bytes": 81896
+      },
+      "voice/skill-1.mp3": {
+        "sha256": "c148c511030a1c7ce1718fcab2acbde824a4d0b196a1304a3a9321e11ca6d510",
+        "bytes": 59564
+      },
+      "voice/skill-2.mp3": {
+        "sha256": "2669f08e5ac3e283b033dbb779f717c71cb23bd6ff1f66442dd875f3ef6b5e64",
+        "bytes": 58604
+      },
+      "voice/start.mp3": {
+        "sha256": "c00445fb7a0b830e1157038387eb831a6373542272ad8232135677a5ed89c420",
+        "bytes": 97004
+      }
+    }
+  },
+  "archive": {
+    "count": 1,
+    "bytes": 4102982,
+    "files": {
+      "assets/art/mydei/illustration.png": {
+        "sha256": "5d0387955178c9f85a0a515b767efe42ce52f7b8f3ac4e084331737ffaab600c",
+        "bytes": 4102982
+      }
+    }
+  }
+}

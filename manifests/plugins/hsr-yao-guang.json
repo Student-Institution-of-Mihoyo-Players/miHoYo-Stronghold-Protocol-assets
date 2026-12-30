@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-yao-guang",
+  "version": "1.0.0",
+  "name": "HSR · Yao Guang",
+  "class": "script",
+  "mediaDigest": "f30cf117c129a64b351ec8b61fe4cbcf0e4075a4475315a7f1543cef87c09f50",
+  "formal": {
+    "count": 8,
+    "bytes": 2923284,
+    "files": {
+      "assets/art/yao-guang/avatar.png": {
+        "sha256": "0c873511e8ee94b391af81b06e81233f052cc7f7e8ba1acf11c5e3a4e8dc7963",
+        "bytes": 114256
+      },
+      "assets/art/yao-guang/illust.png": {
+        "sha256": "ba9a0a79fcce4fb486a09b9d6b9b3763251cb4a78c550256fdcd7b1f6a9adf8f",
+        "bytes": 1595973
+      },
+      "assets/art/yao-guang/portrait.png": {
+        "sha256": "ddddb2835c9c81064f63c46e443e6b6a6f93ce9c8f28b5d80039b6fda0388442",
+        "bytes": 445558
+      },
+      "assets/art/yao-guang/skill.png": {
+        "sha256": "5d639882e3fb7d9ed407c9bb26970767184fb8666ddc0590cb4e85223a261df2",
+        "bytes": 17717
+      },
+      "assets/spine/yao-guang/yao-guang.atlas": {
+        "sha256": "9f5d465461c2d26411f507c3a56a9b535ffa3bba8a8b292614fec1118da9bd18",
+        "bytes": 2623
+      },
+      "assets/spine/yao-guang/yao-guang.png": {
+        "sha256": "29ecf3b61d765f2c76173197abe3cf84e4daa7d756f15dda6ca7781176b3abae",
+        "bytes": 562933
+      },
+      "assets/spine/yao-guang/yao-guang.skel": {
+        "sha256": "f6c5f6501bffe07e7d6ada7ef496572a8e86d46b7cf2140990cff25622e12a51",
+        "bytes": 165920
+      },
+      "fx/hunt-eye.png": {
+        "sha256": "869a93127348592125f920579b40ddccdea6eeebb6db4fd89e6d0bfb5e11eebe",
+        "bytes": 18304
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

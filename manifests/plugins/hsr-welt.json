@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-welt",
+  "version": "1.0.5",
+  "name": "HSR · Welt Yang",
+  "class": "content",
+  "mediaDigest": "a9e45f1635a354a4bac390d864fe1624e3941e54c82438c94df09d8b6106324a",
+  "formal": {
+    "count": 17,
+    "bytes": 4630099,
+    "files": {
+      "assets/art/welt/avatar.png": {
+        "sha256": "c4bf4714e5fef67d917de77523b951775820994f1df460ec646ce70bbfb6df72",
+        "bytes": 102251
+      },
+      "assets/art/welt/illust.png": {
+        "sha256": "cf815648ad6fd0804ce3402e34dc00490741681aaf01f0f8ec20fd7f067d0634",
+        "bytes": 1513873
+      },
+      "assets/art/welt/portrait.png": {
+        "sha256": "7469c9e5d8b1059a202399177a96ffd168675e735b44b6a2f77749a37a0c4b25",
+        "bytes": 373836
+      },
+      "assets/art/welt/skill.png": {
+        "sha256": "ef421fd31f0f683fd21d5c2958da1684b6de8b61aa2fa0fce4dc8e0c51a33fb1",
+        "bytes": 15161
+      },
+      "assets/spine/welt/welt.atlas": {
+        "sha256": "dd6d880758b32e62d58005046efb256fab26ed9152f98e12d68642495c221a70",
+        "bytes": 6707
+      },
+      "assets/spine/welt/welt.png": {
+        "sha256": "104299d8bece367540622e28d1f3ea1d0d9a9059d049f2aa56afc347b104dffe",
+        "bytes": 1666196
+      },
+      "assets/spine/welt/welt.skel": {
+        "sha256": "aa40c59d1397fd0a34e86b3782b9a7bd562f21ff4e7fb436ef0df611ba1aed56",
+        "bytes": 161115
+      },
+      "voice/VO_ZH_Welt_Basic_ATK_01.ogg": {
+        "sha256": "8fb872bd9162f1a58d2e4469fe32e85aa76092c411826c69a0f39e6d6bf55876",
+        "bytes": 23564
+      },
+      "voice/VO_ZH_Welt_Basic_ATK_02.ogg": {
+        "sha256": "ea0737014fe531b41f8439d0b84dcd08fc516b0d435cbbc3bce8f918650410d9",
+        "bytes": 27927
+      },
+      "voice/VO_ZH_Welt_Battle_Begins_-_Danger_Alert_01.ogg": {
+        "sha256": "b728e7dc5ef59f5a31ca2139cd1d9bb40be3e2abd2863d2e8a4cedbc8f4d5bb8",
+        "bytes": 24818
+      },
+      "voice/VO_ZH_Welt_Battle_Won_01.ogg": {
+        "sha256": "0210532f693a7e6765e67710962ffb363d66bc8b2b0079f2ffba8e0a8d7460c8",
+        "bytes": 71218
+      },
+      "voice/VO_ZH_Welt_Return_to_Battle_01.ogg": {
+        "sha256": "3056400ae5fd41646986271e4dc9c3cb6ac742a99ab52e6c0a7bc1696b1e7483",
+        "bytes": 45007
+      },
+      "voice/VO_ZH_Welt_Turn_Begins_01.ogg": {
+        "sha256": "eda1130340d007a9070d220daf638b0bd10707f4a9c28c18ae6a0e10ced0b1af",
+        "bytes": 41743
+      },
+      "voice/VO_ZH_Welt_Ultimate_-_Activate_01.ogg": {
+        "sha256": "7707bedd723d74902db1cdb016f627aaefea5f872073dbe125451b9b5523615a",
+        "bytes": 83252
+      },
+      "voice/VO_ZH_Welt_Ultimate_-_Unleash_01.ogg": {
+        "sha256": "2cecff28db7be155d0d1e5b4fee190b2898bdfa5ae9aa85165eda8fcbe5c0820",
+        "bytes": 198100
+      },
+      "voice/VO_ZH_Welt_Ultimate_-_Unleash_01_2x.ogg": {
+        "sha256": "28eab5e430800a3f34d765ffd37c3ebc13c11d37fd08f5d567ef995c969fcb97",
+        "bytes": 148778
+      },
+      "voice/downed.mp3": {
+        "sha256": "ebbb0ba3e703ce505fdf98fc0de5f65d3e2a5e1b271a8efcf91d12294b9c192e",
+        "bytes": 126553
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

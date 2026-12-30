@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-trailblazer",
+  "version": "1.0.2",
+  "name": "HSR · Trailblazer",
+  "class": "script",
+  "mediaDigest": "1189b3df5bebc1a165b79ad9cae88785994cca2dd41bab4a75f9a8d5b075f968",
+  "formal": {
+    "count": 7,
+    "bytes": 3472915,
+    "files": {
+      "assets/art/trailblazer/avatar.png": {
+        "sha256": "c2f8e096dfd3c0369d245487ef7bb4ba27cc95dfe2ab1d4afc9c642dbfeb84ef",
+        "bytes": 95969
+      },
+      "assets/art/trailblazer/illust.png": {
+        "sha256": "9d753e7a2a3745605c9b7685760696e34f34d905ce300110a326955e2b3cd63d",
+        "bytes": 1596465
+      },
+      "assets/art/trailblazer/portrait.png": {
+        "sha256": "efb2638e27bfa5a11d2da712b40dfa0edd5bfad3172d7dfefcca933b36d6ebc0",
+        "bytes": 353559
+      },
+      "assets/art/trailblazer/skill.png": {
+        "sha256": "bd3c2b1da71b84b75e687739264d47f104d41c5b1a5ef2d4e777891404632e98",
+        "bytes": 16831
+      },
+      "assets/spine/trailblazer/trailblazer.atlas": {
+        "sha256": "d6e3ab927ddd87ec80e35f3e82d04868f5fa64af92320bf5095fdc404341e122",
+        "bytes": 5230
+      },
+      "assets/spine/trailblazer/trailblazer.png": {
+        "sha256": "4021c41e5815132f5c40894d0326c1b00ec8a0c076d532c6eb7baea40a226411",
+        "bytes": 1261613
+      },
+      "assets/spine/trailblazer/trailblazer.skel": {
+        "sha256": "34a5e052e570ab2a0f84caf3a1ce233145fc8e973bf41c9dadebb962e3de58e3",
+        "bytes": 143248
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

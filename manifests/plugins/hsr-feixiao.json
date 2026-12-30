@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-feixiao",
+  "version": "1.0.1",
+  "name": "HSR · Feixiao",
+  "class": "script",
+  "mediaDigest": "cc9c9401c2e57817ee2e387f674459a6e78bfc508a83cdd1c44c69da51695d23",
+  "formal": {
+    "count": 8,
+    "bytes": 5998943,
+    "files": {
+      "assets/art/feixiao/avatar.png": {
+        "sha256": "798aa5e9c215381760d882e3569d5fdd5ba211d8233f53fc4f94f2b340b2f5cf",
+        "bytes": 132904
+      },
+      "assets/art/feixiao/illust.png": {
+        "sha256": "d8da7efeced4329012cbfa23b7489153779d68db7492a4c5b7244a9782a561a4",
+        "bytes": 1584864
+      },
+      "assets/art/feixiao/portrait.png": {
+        "sha256": "cacaa055fd698939aa2e5e54bb9ad515102277a8551967d67da6b781190e21df",
+        "bytes": 564678
+      },
+      "assets/art/feixiao/skill.png": {
+        "sha256": "cabdb8c4291fb5e01de72e02f58c79274d7286cd92bc98ad173e4581bff5e8d2",
+        "bytes": 24969
+      },
+      "assets/spine/feixiao/feixiao.atlas": {
+        "sha256": "09bf5983766552bb395d454d8977d62eff5756a404976bf0155fc101bfd8c4b9",
+        "bytes": 10480
+      },
+      "assets/spine/feixiao/feixiao.png": {
+        "sha256": "d74fdabdb9eabed6bca9db55edb66d2f6283310fc1c87aa2c4bbf4a336601f71",
+        "bytes": 3109854
+      },
+      "assets/spine/feixiao/feixiao.skel": {
+        "sha256": "bae5bf3d4ab4a7e7630d1109f4385efa302a14ca245cec7f2555c676f34d80ea",
+        "bytes": 567039
+      },
+      "fx/wind-slash.png": {
+        "sha256": "1274a8ee5e9e602d8dc24f1c5909d4dc7d53c6684488b8e1f898674ed6cbd38d",
+        "bytes": 4155
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

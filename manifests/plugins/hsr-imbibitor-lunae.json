@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-imbibitor-lunae",
+  "version": "1.0.2",
+  "name": "HSR · Dan Heng • Imbibitor Lunae",
+  "class": "script",
+  "mediaDigest": "92428e52226715965e5e9646190f43b8e81fbf3661e7ac646898d63b3e6c326c",
+  "formal": {
+    "count": 12,
+    "bytes": 2788152,
+    "files": {
+      "assets/art/imbibitor-lunae/avatar.png": {
+        "sha256": "22ce16fab260660c226648efe1982fc4a2e2869536cecda237491ab04f60aed9",
+        "bytes": 104819
+      },
+      "assets/art/imbibitor-lunae/illust.png": {
+        "sha256": "415bb5f62a5253101662a1c94ab1f965e37dd6592bc309f2e8ed4921493dc1ac",
+        "bytes": 1367425
+      },
+      "assets/art/imbibitor-lunae/portrait.png": {
+        "sha256": "e17778100aed3ca8c4909a55086ff17219c37b25530171c52ff56b09232000d8",
+        "bytes": 352317
+      },
+      "assets/art/imbibitor-lunae/skill.png": {
+        "sha256": "2c45b49d9dbca841b59ed7b1f8f606db1262f8b42913c716bb51a133ea232969",
+        "bytes": 15466
+      },
+      "assets/art/terrae/avatar.png": {
+        "sha256": "a54212b7b890db4da8a68c764e593481ed81626373bb80dc33911374648482e8",
+        "bytes": 94742
+      },
+      "assets/spine/imbibitor-lunae/1213.atlas": {
+        "sha256": "0ff7bc1d0b8383267e6b31992332183345ba5007b559fe5ae441c81823e93caa",
+        "bytes": 2760
+      },
+      "assets/spine/imbibitor-lunae/1213.png": {
+        "sha256": "2297694a9e9c4617b1fce236026f95a23fa3d18e3e66d451c038b7237a7c1c67",
+        "bytes": 234840
+      },
+      "assets/spine/imbibitor-lunae/1213.skel": {
+        "sha256": "8d945f49bce3769e20cc9b22f06673f822fddc4df5f5c92e84742fe6b5cb1b4e",
+        "bytes": 85683
+      },
+      "assets/spine/imbibitor-lunae/terrae.atlas": {
+        "sha256": "0ff7bc1d0b8383267e6b31992332183345ba5007b559fe5ae441c81823e93caa",
+        "bytes": 2760
+      },
+      "assets/spine/imbibitor-lunae/terrae.skel": {
+        "sha256": "285cb99c896675712711e897d9f78554e781e9ebe782ed71e6893e0118e2f09d",
+        "bytes": 69889
+      },
+      "fx/bolt.png": {
+        "sha256": "ccd5c53923bfc21f6acc3cd9a34ce4804df7b4f2e43ac4db860fd58e89010e8b",
+        "bytes": 8621
+      },
+      "fx/dragon.png": {
+        "sha256": "d8f7c42def98bab5d0c092d745ad4289f19a1bee2d94aee2e5c9bdc51db1472c",
+        "bytes": 448830
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

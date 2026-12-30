@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-sunday",
+  "version": "1.0.2",
+  "name": "HSR · Sunday",
+  "class": "script",
+  "mediaDigest": "e8cab70e3ffb2c68302df3f4f4bb9ceffbe4a6aa9d26955e44f254beecbbf88a",
+  "formal": {
+    "count": 9,
+    "bytes": 5273093,
+    "files": {
+      "assets/art/sunday/avatar.png": {
+        "sha256": "99117f5d67995a79c25c3c56afaa46992f90c02e70451675da0bd7f5d724ec61",
+        "bytes": 137671
+      },
+      "assets/art/sunday/illust.png": {
+        "sha256": "6a7524dabdc520e90423a22d7b4b105f1f749dba0e99850f3dc95fd926827799",
+        "bytes": 1373062
+      },
+      "assets/art/sunday/portrait.png": {
+        "sha256": "dc05052237922b6aa9b693ac02dfd0b1a59e4ffe38eb198edbebec3281e23dd0",
+        "bytes": 496462
+      },
+      "assets/art/sunday/skill.png": {
+        "sha256": "b4538e93cecf8c5680e1a8042ab518e17a51e323ab04f1f9bdbd96526d1700cc",
+        "bytes": 15873
+      },
+      "assets/spine/sunday/sunday.atlas": {
+        "sha256": "5dbe7c73bbef36a879d70ee44d4e1db92cc0bf2973f4cc72392e3730aac20b2d",
+        "bytes": 6689
+      },
+      "assets/spine/sunday/sunday.png": {
+        "sha256": "0cce1aff36371ded52139b7d7ae5b219f5cfc65d20ed871a9ee652e22dc53839",
+        "bytes": 2623386
+      },
+      "assets/spine/sunday/sunday.skel": {
+        "sha256": "6e97becf4d2a13e010d2ae3a608fc43eb7f9a9335adec6af8b4cad1d106a3704",
+        "bytes": 609768
+      },
+      "fx/paper-doll.png": {
+        "sha256": "f7bca73154e6bc283986e28868a6ad225d1d2eef16a14ac11e6af5ea338e780c",
+        "bytes": 9341
+      },
+      "fx/paper-projectile.png": {
+        "sha256": "a80966aeca6cfbd838140cf24c66e22a7532bdf0db7377085c7ae28df5b2a62c",
+        "bytes": 841
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

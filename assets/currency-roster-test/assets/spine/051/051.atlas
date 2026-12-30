@@ -1,0 +1,174 @@
+051.png
+size:647,630
+filter:Linear,Linear
+h zong hair
+bounds:367,0,263,161
+offsets:0,0,263,161
+h head shi
+bounds:380,502,56,54
+offsets:0,0,59,54
+h dai
+bounds:67,502,26,65
+offsets:0,0,26,65
+h head hair
+bounds:0,0,174,235
+offsets:0,0,174,235
+R hair3
+bounds:34,237,62,135
+offsets:0,0,62,135
+hou bai
+bounds:95,502,81,63
+offsets:0,0,81,63
+L dai
+bounds:203,397,29,83
+offsets:0,0,29,83
+R dai
+bounds:516,397,60,68
+offsets:0,0,60,68
+L arm y2
+bounds:95,570,31,34
+offsets:0,0,31,34
+L arm
+bounds:527,570,19,18
+offsets:0,0,19,18
+L arm y
+bounds:336,502,42,55
+offsets:0,0,42,55
+L arm shi
+bounds:447,570,31,25
+offsets:0,0,31,25
+s body
+bounds:271,397,68,82
+offsets:0,0,68,82
+R arm
+bounds:40,570,22,50
+offsets:0,0,22,50
+R arm y2
+bounds:153,570,37,31
+offsets:0,0,37,31
+R hand1
+bounds:178,502,41,57
+offsets:0,0,41,57
+R arm y
+bounds:574,502,37,52
+offsets:0,0,37,52
+R arm shi
+bounds:336,570,32,27
+offsets:0,0,32,27
+R qun1
+bounds:578,397,65,66
+offsets:0,0,65,66
+L hand2
+bounds:480,570,45,24
+offsets:0,0,45,24
+L q hair
+bounds:341,397,33,81
+offsets:0,0,33,81
+R q hair
+bounds:61,397,58,89
+offsets:0,0,58,89
+L ear
+bounds:192,570,38,29
+offsets:0,0,38,29
+face
+bounds:238,237,178,114
+offsets:0,0,178,114
+R low2
+bounds:548,570,15,15
+offsets:0,0,15,15
+L low2
+bounds:565,570,22,10
+offsets:0,0,22,10
+R white
+bounds:370,570,31,27
+offsets:0,0,31,27
+R ball
+bounds:128,570,23,34
+offsets:0,0,23,34
+R lig
+bounds:89,623,5,5
+offsets:0,0,5,5
+L white
+bounds:292,570,42,27
+offsets:0,0,42,27
+L ball
+bounds:64,570,29,35
+offsets:0,0,29,35
+L lig
+bounds:81,623,6,5
+offsets:0,0,6,5
+R low
+bounds:104,623,4,4
+offsets:0,0,4,4
+L low
+bounds:96,623,6,4
+offsets:0,0,6,4
+R lid3
+bounds:610,570,15,8
+offsets:0,0,15,8
+L lid3
+bounds:589,570,19,9
+offsets:0,0,19,9
+hair sd
+bounds:438,502,134,53
+offsets:0,0,134,53
+L hair
+bounds:0,237,32,158
+offsets:0,0,32,158
+hair4
+bounds:221,502,113,57
+offsets:0,0,113,57
+hair3
+bounds:176,0,189,193
+offsets:0,0,189,193
+R hair2
+bounds:98,237,68,128
+offsets:0,0,68,128
+hair2
+bounds:418,237,133,105
+offsets:0,0,133,105
+hair1
+bounds:121,397,80,86
+offsets:0,0,80,86
+R hair
+bounds:168,237,68,125
+offsets:0,0,68,125
+daimao
+bounds:0,570,38,51
+offsets:0,0,38,51
+L hair shi
+bounds:234,397,35,82
+offsets:0,0,35,82
+R lid
+bounds:403,570,42,26
+offsets:0,0,42,26
+L lid
+bounds:232,570,58,28
+offsets:0,0,58,28
+mouth
+bounds:110,623,18,4
+offsets:0,0,18,4
+R brow
+bounds:45,623,34,7
+offsets:0,0,34,7
+L brow
+bounds:0,623,43,7
+offsets:0,0,43,7
+nose
+bounds:130,623,2,3
+offsets:0,0,2,3
+part-0-back thigh
+bounds:553,237,59,103
+offsets:16,13,91,129
+part-1-R leg
+bounds:376,397,68,72
+offsets:0,0,68,72
+part-2-front thigh
+bounds:0,397,59,103
+offsets:16,13,91,129
+part-3-R leg
+bounds:446,397,68,72
+offsets:0,0,68,72
+part-4-right skirt panel
+bounds:0,502,65,66
+offsets:0,0,65,66

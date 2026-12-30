@@ -1,0 +1,145 @@
+1105.png
+size: 1192,1767
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head
+  rotate: false
+  xy: 4,4
+  size: 768,723
+  orig: 768,723
+  offset: 0,0
+  index: -1
+weapon
+  rotate: false
+  xy: 4,735
+  size: 713,352
+  orig: 713,352
+  offset: 0,0
+  index: -1
+waist
+  rotate: true
+  xy: 4,1095
+  size: 460,470
+  orig: 460,470
+  offset: 0,0
+  index: -1
+ponytail
+  rotate: false
+  xy: 780,4
+  size: 408,457
+  orig: 408,457
+  offset: 0,0
+  index: -1
+coat
+  rotate: true
+  xy: 780,469
+  size: 318,340
+  orig: 318,340
+  offset: 0,0
+  index: -1
+torso
+  rotate: false
+  xy: 482,1095
+  size: 329,332
+  orig: 329,332
+  offset: 0,0
+  index: -1
+bootR
+  rotate: true
+  xy: 819,795
+  size: 150,331
+  orig: 150,331
+  offset: 0,0
+  index: -1
+chest
+  rotate: true
+  xy: 819,953
+  size: 279,309
+  orig: 279,309
+  offset: 0,0
+  index: -1
+bootL
+  rotate: false
+  xy: 819,1240
+  size: 189,296
+  orig: 189,296
+  offset: 0,0
+  index: -1
+bow
+  rotate: false
+  xy: 482,1544
+  size: 200,219
+  orig: 200,219
+  offset: 0,0
+  index: -1
+bear
+  rotate: false
+  xy: 690,1544
+  size: 140,209
+  orig: 140,209
+  offset: 0,0
+  index: -1
+ribbon
+  rotate: false
+  xy: 838,1544
+  size: 145,201
+  orig: 145,201
+  offset: 0,0
+  index: -1
+armpit
+  rotate: true
+  xy: 991,1544
+  size: 104,185
+  orig: 104,185
+  offset: 0,0
+  index: -1
+vial
+  rotate: false
+  xy: 4,1563
+  size: 111,176
+  orig: 111,176
+  offset: 0,0
+  index: -1
+sleeve
+  rotate: true
+  xy: 1016,1240
+  size: 136,160
+  orig: 136,160
+  offset: 0,0
+  index: -1
+forearm
+  rotate: false
+  xy: 1016,1384
+  size: 159,133
+  orig: 159,133
+  offset: 0,0
+  index: -1
+armFar
+  rotate: true
+  xy: 123,1563
+  size: 146,125
+  orig: 146,125
+  offset: 0,0
+  index: -1
+support
+  rotate: false
+  xy: 482,1435
+  size: 146,91
+  orig: 146,91
+  offset: 0,0
+  index: -1
+hand
+  rotate: true
+  xy: 636,1435
+  size: 95,90
+  orig: 95,90
+  offset: 0,0
+  index: -1
+loop
+  rotate: false
+  xy: 1128,469
+  size: 58,26
+  orig: 58,26
+  offset: 0,0
+  index: -1

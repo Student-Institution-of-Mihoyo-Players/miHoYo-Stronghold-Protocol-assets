@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-ruan-mei",
+  "version": "1.0.1",
+  "name": "HSR · Ruan Mei",
+  "class": "script",
+  "mediaDigest": "b02fe305b4004e0e54db64c9758c56a33e31413ca3bed2065e19da6c7b7e035a",
+  "formal": {
+    "count": 9,
+    "bytes": 5133940,
+    "files": {
+      "assets/art/ruan-mei/avatar.png": {
+        "sha256": "20af9da4d796370bface07cca46920b29ea4e0f9435f8cf838a53303ec283527",
+        "bytes": 101725
+      },
+      "assets/art/ruan-mei/illust.png": {
+        "sha256": "4bd02df43f3aa092b93b51f10f7abec9804b84d9eb8ba28d335638214d35e630",
+        "bytes": 1208892
+      },
+      "assets/art/ruan-mei/portrait.png": {
+        "sha256": "d27019b16d3d11c43524543009f480817390af42445ef1743090676db6d1bac7",
+        "bytes": 388832
+      },
+      "assets/art/ruan-mei/skill.png": {
+        "sha256": "20715bd62ed68722b8f73f8e8f00bd69579035dc8ef4a93f93d638674daf2181",
+        "bytes": 17628
+      },
+      "assets/spine/ruan-mei/ruan-mei.atlas": {
+        "sha256": "7b40f5a1156116ed0a73808a98d82438389085602a1f5d758e16e1c26c7fb882",
+        "bytes": 7528
+      },
+      "assets/spine/ruan-mei/ruan-mei.png": {
+        "sha256": "a3a388e2c0cd4a8a94a50e3ec4965be608f5e8b0382e6b25dc2426f5c297c757",
+        "bytes": 2662432
+      },
+      "assets/spine/ruan-mei/ruan-mei.skel": {
+        "sha256": "bed201bf52a10889809a44a12f8a570f036d7ca0b87eb2d9ef35341524e9531d",
+        "bytes": 727533
+      },
+      "fx/plum-field.png": {
+        "sha256": "f0c69159157b3cd4b03d1cb95a0cbdc64a7d304373b58a9246a204dba97eb37c",
+        "bytes": 18475
+      },
+      "fx/plum-projectile.png": {
+        "sha256": "9e2c32d04297fd89e0620cd7b3481807a288fc62376c25181829611049710477",
+        "bytes": 895
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

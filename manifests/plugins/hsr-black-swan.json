@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-black-swan",
+  "version": "1.0.1",
+  "name": "HSR · Black Swan",
+  "class": "script",
+  "mediaDigest": "a6db321bb077c1e190b76129a384bb77cf4ca9add949c224e8a65c218c3723e8",
+  "formal": {
+    "count": 9,
+    "bytes": 5084308,
+    "files": {
+      "assets/art/black-swan/avatar.png": {
+        "sha256": "9016fb2edffc0358b8fb5a82834a0eae418490496387ab1c19b4dd69749dc451",
+        "bytes": 121508
+      },
+      "assets/art/black-swan/illust.png": {
+        "sha256": "68ee04331f7a30c0513d7a257c50d264a907f14ea18ef78b7bb4d8a5b91dae45",
+        "bytes": 1219682
+      },
+      "assets/art/black-swan/portrait.png": {
+        "sha256": "2c76d4b378cbba4f35f8d64c0306a6405ea6015c3bc18ef301a7480521f60fb8",
+        "bytes": 441632
+      },
+      "assets/art/black-swan/skill.png": {
+        "sha256": "f5824cf323fc08a11f8386165f48aeebffebe69db3ebd80c5ac2c3da8d84ae21",
+        "bytes": 17956
+      },
+      "assets/spine/black-swan/black-swan.atlas": {
+        "sha256": "e54a09b299de254f77c9145d3aafc600221888e803015906508ddc4a5d231432",
+        "bytes": 21409
+      },
+      "assets/spine/black-swan/black-swan.png": {
+        "sha256": "0155788d735c7fd47d85e82d8c31ef14fcecf4689b8f269aefb7dc4833ce50c4",
+        "bytes": 2460758
+      },
+      "assets/spine/black-swan/black-swan.skel": {
+        "sha256": "08cf4174a89dd76255ec7b7884cc4b6ba541ed785612c5177d5944e252c28657",
+        "bytes": 781340
+      },
+      "fx/arcana-circle.png": {
+        "sha256": "4d6494a80180874f917822356f5001b265c14a8fa56c71fcee356e8fcce01b7b",
+        "bytes": 18837
+      },
+      "fx/tarot-projectile.png": {
+        "sha256": "b8fa22051fb1cb435379263be5233b5e09dc91168bfbea9378ebd1561bd3458c",
+        "bytes": 1186
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-firefly",
+  "version": "1.0.0",
+  "name": "HSR · Firefly",
+  "class": "script",
+  "mediaDigest": "bb3e9760bf9df821f9ec17775290f5470a84deb8fc43461d29055c372ebc103c",
+  "formal": {
+    "count": 7,
+    "bytes": 2516318,
+    "files": {
+      "assets/art/firefly/avatar.png": {
+        "sha256": "c7add54cd844c5f50b0fc60a3465a6bfc0d40ea26aa340c12ec1b636d2040218",
+        "bytes": 132318
+      },
+      "assets/art/firefly/illust.png": {
+        "sha256": "b068b4e4ab2c9525e71fcbebf6ea5f87edfaa4bd4ce4f6f34c1c0b256861a693",
+        "bytes": 1263161
+      },
+      "assets/art/firefly/portrait.png": {
+        "sha256": "351a999c0b64a1817ea163b01335c7a9d09d55c935676e974cd058facd0d12ff",
+        "bytes": 536576
+      },
+      "assets/art/firefly/skill.png": {
+        "sha256": "fbafdd2d86f8cc28bbef4dfad1eb31e96bfec2a8069bf93605b412b20978c75a",
+        "bytes": 20726
+      },
+      "assets/spine/firefly/firefly.atlas": {
+        "sha256": "56e695de77bcf647ea31f62d6ea48be5ccbf87043e7adccacdc3661e2d8a4784",
+        "bytes": 2412
+      },
+      "assets/spine/firefly/firefly.png": {
+        "sha256": "87d38eb66cde496281ad442c36765fb1110e7cce4dd3a50f44953a6212cf83b7",
+        "bytes": 439711
+      },
+      "assets/spine/firefly/firefly.skel": {
+        "sha256": "470df96f75ac1bd27e5185874cf64dee157510eee100049f475c5bb0b453503f",
+        "bytes": 121414
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

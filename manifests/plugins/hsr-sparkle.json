@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-sparkle",
+  "version": "1.0.0",
+  "name": "HSR · Sparkle",
+  "class": "script",
+  "mediaDigest": "9266db994793c832e7fd834f1afb177557c52dea395a7b0a23eca6053eb1e8a0",
+  "formal": {
+    "count": 7,
+    "bytes": 2600050,
+    "files": {
+      "assets/art/sparkle/avatar.png": {
+        "sha256": "80c8097de4cd4c7b255a5f6803c46d6615698d3b0c2a879b8b642467896cf68f",
+        "bytes": 122698
+      },
+      "assets/art/sparkle/illust.png": {
+        "sha256": "addaced5aaf70cad2420b90a0e0fd3040321449a85a06699a68f832709a9129e",
+        "bytes": 1280530
+      },
+      "assets/art/sparkle/portrait.png": {
+        "sha256": "69fe91cdb51966981be37b9faa59ab8157371f0508b8f3cad13dcc13f813b375",
+        "bytes": 426901
+      },
+      "assets/art/sparkle/skill.png": {
+        "sha256": "e359d8e59efb49567a77008659fde71364e9b91f60c63773dc20900905d65f88",
+        "bytes": 13745
+      },
+      "assets/spine/sparkle/sparkle.atlas": {
+        "sha256": "89a1556ce1c040062847a802e0c46ff0f14b5ce67c742cd9e6847ab270518677",
+        "bytes": 3306
+      },
+      "assets/spine/sparkle/sparkle.png": {
+        "sha256": "537de5b149200aba364ad93168bdc31da19f11cc0f652194c873400b49e8c67f",
+        "bytes": 578677
+      },
+      "assets/spine/sparkle/sparkle.skel": {
+        "sha256": "6d8ece69fb0bf599a94b95b93aec9db51f7fc82d7667f900f34a47ca9f8131e6",
+        "bytes": 174193
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

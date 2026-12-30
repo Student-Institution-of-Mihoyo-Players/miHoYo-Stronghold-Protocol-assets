@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-aventurine",
+  "version": "1.0.0",
+  "name": "HSR · Aventurine",
+  "class": "script",
+  "mediaDigest": "fe841c0b85e8496d3b1f59eac783f5bd45ffc0af8ef92b337187dfd6113855ff",
+  "formal": {
+    "count": 7,
+    "bytes": 2624499,
+    "files": {
+      "assets/art/aventurine/avatar.png": {
+        "sha256": "49cbff00567da25b9df0d9ff2eb107b0441e70b8e50f4293b63f267111983f1b",
+        "bytes": 109082
+      },
+      "assets/art/aventurine/illust.png": {
+        "sha256": "689ce0d6447b83ba597dc5f5ada7453f9db1bb303c24b075467403216fb7c358",
+        "bytes": 1428548
+      },
+      "assets/art/aventurine/portrait.png": {
+        "sha256": "a750ef706443435bf71859afd5b6a3c22c8594646d13d13014e11aec1eb13ebd",
+        "bytes": 428467
+      },
+      "assets/art/aventurine/skill.png": {
+        "sha256": "95e3ee0df562a3199dc9782a9fb6b4046f7f5b8f876b1c197ba45671dd05a884",
+        "bytes": 16190
+      },
+      "assets/spine/aventurine/aventurine.atlas": {
+        "sha256": "00932f6eccde9679a063a83e8419af832035fed103613e8070f9834f09de6fc3",
+        "bytes": 2575
+      },
+      "assets/spine/aventurine/aventurine.png": {
+        "sha256": "07457f7cf0eafafa084aa32ee4997e65e1b37afe584368d310d3f7e63ab4cea7",
+        "bytes": 502750
+      },
+      "assets/spine/aventurine/aventurine.skel": {
+        "sha256": "2effbcf81ca453834cd1d6a757a90d21954165c1bb433ffa72fb2c514d4f8c5a",
+        "bytes": 136887
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

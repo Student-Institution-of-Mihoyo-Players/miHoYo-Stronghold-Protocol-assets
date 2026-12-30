@@ -1,0 +1,19 @@
+{
+  "name": "mihoyo-stronghold-protocol-assets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "First-party plugin asset repository and deterministic V5 bundle builder for MiHoYo Stronghold Protocol",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "migrate": "node scripts/migrate.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "report": "node scripts/report.mjs",
+    "release": "node scripts/release.mjs",
+    "test": "node --test test/*.test.js"
+  }
+}
