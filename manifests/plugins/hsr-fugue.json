@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-fugue",
+  "version": "1.0.0",
+  "name": "HSR · Fugue",
+  "class": "script",
+  "mediaDigest": "8c84398acd31ce3c70f27b7bc7885d0905d0dc2be2f179c6e24ba7bdac29acb7",
+  "formal": {
+    "count": 7,
+    "bytes": 922589,
+    "files": {
+      "assets/art/fugue/avatar.webp": {
+        "sha256": "becac972b600455a3beb607712529a5e4eef8bb10d4239e1b98ef75f869bd60a",
+        "bytes": 15004
+      },
+      "assets/art/fugue/illust.webp": {
+        "sha256": "c2ea7248c230cd053f37ffa8033af900d0ed7f44a6a3daa9717dc23e91904d22",
+        "bytes": 228944
+      },
+      "assets/art/fugue/portrait.webp": {
+        "sha256": "15474fcb17e3d93c82f44affe06a7cd806f31ab95b2e0d0778b250d8737ab566",
+        "bytes": 96640
+      },
+      "assets/art/fugue/skill.png": {
+        "sha256": "ad5c2742a04aa529fd111f410f5c189615af801ab6ea7ed031f9206d3d93e3b0",
+        "bytes": 14912
+      },
+      "assets/spine/fugue/fugue.atlas": {
+        "sha256": "4f9a2e30edbc241d6262db525ed3c2375c11c3133b3c00114ded3d5bca33e87b",
+        "bytes": 3096
+      },
+      "assets/spine/fugue/fugue.png": {
+        "sha256": "cd7973ddfb7e1a891cbbb74f9d832e77e69963cbaab9b8e86763db4cdcf55c05",
+        "bytes": 339604
+      },
+      "assets/spine/fugue/fugue.skel": {
+        "sha256": "ba6676077c18862cc7f4781169cef1cdcb96e4db40c71a216c679563eabf4506",
+        "bytes": 224389
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

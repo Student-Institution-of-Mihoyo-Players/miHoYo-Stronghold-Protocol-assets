@@ -1,0 +1,626 @@
+jing-yuan.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.34
+A卷轴
+	bounds: 1727, 304, 39, 115
+	offsets: 32, 33, 103, 181
+	rotate: 90
+A发1
+	bounds: 1506, 417, 94, 137
+	offsets: 31, 31, 156, 199
+A发10
+	bounds: 563, 631, 192, 276
+	offsets: 30, 32, 253, 339
+A发11
+	bounds: 1602, 348, 88, 134
+	offsets: 32, 32, 151, 198
+	rotate: 90
+A发12
+	bounds: 1391, 122, 97, 134
+	offsets: 32, 32, 159, 198
+	rotate: 90
+A发13
+	bounds: 1789, 114, 68, 75
+	offsets: 33, 33, 134, 141
+A发14
+	bounds: 391, 1564, 379, 484
+	offsets: 26, 27, 434, 537
+A发2
+	bounds: 1814, 1761, 223, 287
+	offsets: 32, 31, 285, 348
+A发3
+	bounds: 1293, 397, 109, 235
+	offsets: 32, 31, 172, 297
+A发4
+	bounds: 1814, 1506, 129, 227
+	offsets: 32, 32, 193, 292
+	rotate: 90
+A发5
+	bounds: 1850, 1277, 54, 142
+	offsets: 32, 32, 119, 207
+	rotate: 90
+A发6
+	bounds: 1182, 1780, 322, 268
+	offsets: 27, 27, 379, 322
+A发7
+	bounds: 308, 207, 116, 301
+	offsets: 34, 32, 182, 365
+A发8
+	bounds: 1877, 524, 64, 143
+	offsets: 32, 32, 128, 208
+A发9
+	bounds: 1117, 634, 117, 229
+	offsets: 33, 33, 182, 293
+	rotate: 90
+A发带
+	bounds: 391, 909, 182, 334
+	offsets: 32, 31, 245, 395
+	rotate: 90
+A发影子
+	bounds: 1483, 1554, 261, 197
+	offsets: 30, 29, 320, 256
+A右腿
+	bounds: 1491, 1071, 87, 236
+	offsets: 32, 32, 151, 300
+	rotate: 90
+A右臂
+	bounds: 1746, 1567, 66, 184
+	offsets: 32, 32, 130, 248
+A后脑勺
+	bounds: 0, 213, 306, 295
+	offsets: 32, 33, 370, 360
+A嘴
+	bounds: 1729, 443, 36, 7
+	offsets: 33, 33, 102, 74
+	rotate: 90
+A左肩甲1
+	bounds: 1975, 831, 81, 72
+	offsets: 32, 33, 145, 137
+	rotate: 90
+A左肩甲2
+	bounds: 1859, 116, 75, 75
+	offsets: 34, 34, 142, 142
+A左腿
+	bounds: 824, 379, 122, 261
+	offsets: 33, 32, 188, 325
+A左臂
+	bounds: 1506, 556, 78, 192
+	offsets: 32, 32, 142, 257
+A带子1
+	bounds: 1774, 16, 20, 49
+	offsets: 34, 33, 87, 116
+	rotate: 90
+A带子2
+	bounds: 1999, 714, 16, 49
+	offsets: 33, 33, 83, 116
+	rotate: 90
+A流速
+	bounds: 1936, 861, 37, 148
+	offsets: 33, 33, 103, 213
+A痣
+	bounds: 1412, 0, 5, 5
+	offsets: 33, 33, 71, 72
+A眉毛
+	bounds: 1943, 531, 64, 16
+	offsets: 33, 33, 131, 83
+A眼珠
+	bounds: 581, 273, 36, 37
+	offsets: 33, 33, 102, 103
+A眼白
+	bounds: 714, 1501, 61, 41
+	offsets: 34, 34, 128, 108
+	rotate: 90
+A眼皮
+	bounds: 714, 1119, 35, 11
+	offsets: 33, 33, 101, 78
+	rotate: 90
+A眼角
+	bounds: 1995, 1424, 49, 34
+	offsets: 34, 34, 116, 101
+A睫毛
+	bounds: 2028, 143, 68, 20
+	offsets: 33, 33, 134, 87
+	rotate: 90
+A脸
+	bounds: 426, 312, 260, 197
+	offsets: 32, 32, 324, 262
+	rotate: 90
+A裙摆1
+	bounds: 1814, 1333, 84, 178
+	offsets: 33, 32, 151, 210
+	rotate: 90
+A裙摆2
+	bounds: 625, 273, 94, 219
+	offsets: 33, 33, 159, 286
+	rotate: 90
+A裙摆3
+	bounds: 1408, 754, 101, 217
+	offsets: 33, 32, 168, 283
+A裙摆4
+	bounds: 1072, 1472, 72, 261
+	offsets: 33, 33, 138, 327
+	rotate: 90
+A身体
+	bounds: 899, 1161, 169, 338
+	offsets: 31, 31, 230, 411
+B卷轴
+	bounds: 1609, 310, 36, 116
+	offsets: 33, 33, 102, 182
+	rotate: 90
+B卷轴带子1
+	bounds: 2001, 408, 35, 28
+	offsets: 28, 33, 97, 94
+B发1
+	bounds: 1602, 438, 125, 134
+	offsets: 32, 32, 189, 198
+B发10
+	bounds: 1329, 1095, 160, 171
+	offsets: 32, 33, 225, 237
+B发11
+	bounds: 1404, 459, 100, 174
+	offsets: 32, 33, 165, 237
+B发12
+	bounds: 1714, 974, 95, 134
+	offsets: 31, 32, 159, 198
+	rotate: 90
+B发13
+	bounds: 1738, 345, 88, 134
+	offsets: 30, 32, 151, 198
+B发14
+	bounds: 1519, 221, 68, 59
+	offsets: 34, 33, 135, 126
+B发15
+	bounds: 0, 510, 377, 482
+	offsets: 26, 28, 434, 537
+B发2
+	bounds: 0, 4, 207, 288
+	offsets: 29, 28, 266, 344
+	rotate: 90
+B发3
+	bounds: 595, 53, 110, 218
+	offsets: 33, 32, 175, 280
+B发4
+	bounds: 1489, 1361, 113, 244
+	offsets: 32, 33, 178, 309
+	rotate: 90
+B发5
+	bounds: 1491, 1160, 107, 227
+	offsets: 32, 32, 172, 291
+	rotate: 90
+B发6
+	bounds: 1404, 343, 72, 161
+	offsets: 32, 32, 137, 226
+	rotate: 90
+B发7
+	bounds: 727, 909, 216, 245
+	offsets: 30, 31, 276, 308
+B发8
+	bounds: 1325, 973, 120, 162
+	offsets: 33, 32, 185, 225
+	rotate: 90
+B发9
+	bounds: 1781, 663, 65, 156
+	offsets: 32, 32, 130, 221
+B发带子
+	bounds: 379, 574, 182, 333
+	offsets: 32, 31, 245, 395
+B发影子
+	bounds: 948, 376, 256, 188
+	offsets: 33, 34, 319, 253
+	rotate: 90
+B右腿
+	bounds: 1069, 971, 128, 254
+	offsets: 147, 32, 308, 318
+	rotate: 90
+B右臂
+	bounds: 520, 5, 73, 200
+	offsets: 32, 33, 137, 265
+B后脑勺
+	bounds: 1506, 1753, 306, 295
+	offsets: 32, 32, 370, 360
+B嘴
+	bounds: 379, 956, 36, 7
+	offsets: 33, 33, 102, 74
+	rotate: 90
+B头
+	bounds: 625, 369, 260, 197
+	offsets: 32, 33, 324, 262
+	rotate: 90
+B左肩甲
+	bounds: 1987, 306, 61, 82
+	offsets: 33, 34, 128, 149
+B左腿
+	bounds: 1489, 1269, 90, 235
+	offsets: 32, 32, 154, 299
+	rotate: 90
+B左臂
+	bounds: 1692, 789, 66, 183
+	offsets: 32, 32, 130, 248
+B带子1
+	bounds: 1692, 738, 16, 49
+	offsets: 34, 33, 83, 116
+B带子2
+	bounds: 1704, 7, 20, 49
+	offsets: 33, 33, 87, 116
+	rotate: 90
+B流速
+	bounds: 1994, 1259, 54, 158
+	offsets: 33, 33, 120, 223
+B痣
+	bounds: 948, 634, 6, 6
+	offsets: 33, 33, 72, 72
+B眉毛
+	bounds: 1851, 836, 88, 16
+	offsets: 34, 34, 155, 83
+B眼珠
+	bounds: 2001, 267, 47, 37
+	offsets: 33, 33, 114, 103
+B眼白
+	bounds: 1917, 257, 82, 44
+	offsets: 34, 33, 149, 110
+B眼皮
+	bounds: 757, 1515, 47, 13
+	offsets: 34, 33, 115, 80
+	rotate: 90
+B眼角
+	bounds: 1828, 345, 72, 34
+	offsets: 34, 34, 138, 101
+B睫毛
+	bounds: 557, 208, 102, 22
+	offsets: 34, 34, 170, 90
+	rotate: 90
+B裙摆1
+	bounds: 1814, 1419, 85, 179
+	offsets: 33, 31, 150, 210
+	rotate: 90
+B裙摆2
+	bounds: 1489, 974, 95, 223
+	offsets: 31, 30, 159, 286
+	rotate: 90
+B裙摆3
+	bounds: 1511, 750, 102, 222
+	offsets: 34, 30, 168, 283
+B裙摆4
+	bounds: 1483, 1476, 76, 267
+	offsets: 31, 30, 138, 327
+	rotate: 90
+B身体
+	bounds: 714, 1156, 183, 343
+	offsets: 21, 26, 230, 411
+F眉毛
+	bounds: 1567, 352, 63, 16
+	offsets: 13, 13, 90, 42
+	rotate: 90
+F眼珠
+	bounds: 2014, 213, 34, 52
+	offsets: 13, 13, 60, 78
+F眼珠2
+	bounds: 1936, 64, 60, 78
+	rotate: 90
+F眼珠3
+	bounds: 379, 520, 34, 52
+	offsets: 13, 13, 60, 78
+F眼白
+	bounds: 563, 575, 59, 54
+	offsets: 13, 13, 85, 80
+F眼皮
+	bounds: 2029, 675, 37, 17
+	offsets: 12, 10, 60, 37
+	rotate: 90
+F眼角
+	bounds: 1799, 481, 25, 34
+	offsets: 12, 12, 48, 60
+F睫毛
+	bounds: 2028, 75, 66, 20
+	offsets: 14, 13, 94, 47
+	rotate: 90
+F竖线
+	bounds: 944, 114, 138, 157
+	rotate: 90
+F脸
+	bounds: 1072, 1546, 265, 232
+	offsets: 9, 11, 284, 252
+F高亮
+	bounds: 824, 369, 12, 8
+	offsets: 13, 13, 38, 34
+H惊叹号
+	bounds: 1943, 549, 66, 118
+H无语
+	bounds: 1382, 221, 135, 59
+H汗滴（呆滞表情配件）
+	bounds: 1070, 1271, 259, 199
+	offsets: 12, 13, 282, 223
+H生气
+	bounds: 1291, 116, 103, 98
+	rotate: 90
+H竖线
+	bounds: 1735, 1345, 58, 72
+	rotate: 90
+H问号
+	bounds: 1291, 313, 82, 111
+	rotate: 90
+L举手左
+	bounds: 1726, 1221, 122, 110
+	offsets: 10, 10, 142, 130
+L伸拳左
+	bounds: 1828, 381, 134, 74
+	offsets: 11, 15, 155, 101
+	rotate: 90
+L唱歌抚胸
+	bounds: 848, 0, 137, 96
+	offsets: 101, 108, 340, 340
+L左臂手下垂
+	bounds: 1294, 0, 114, 116
+	offsets: 14, 15, 141, 145
+	rotate: 90
+L左臂比7
+	bounds: 1412, 7, 113, 128
+	offsets: 15, 14, 142, 156
+	rotate: 90
+L思考or锤手左
+	bounds: 1404, 282, 158, 59
+	offsets: 10, 11, 178, 81
+L思考左小臂
+	bounds: 1335, 1467, 146, 62
+	offsets: 32, 31, 210, 125
+L悄悄话左小臂
+	bounds: 1851, 854, 83, 155
+	offsets: 11, 9, 104, 174
+L扶额左小臂
+	bounds: 1799, 517, 144, 76
+	offsets: 32, 32, 207, 139
+	rotate: 90
+L抱臂左
+	bounds: 707, 0, 139, 82
+	offsets: 9, 11, 159, 104
+L拍手左
+	bounds: 1713, 630, 157, 66
+	offsets: 9, 8, 177, 83
+	rotate: 90
+L拍手手指
+	bounds: 1995, 1460, 53, 44
+L拿筷子左小臂
+	bounds: 1138, 343, 151, 66
+	offsets: 32, 30, 215, 127
+L撑手左
+	bounds: 1862, 1078, 114, 111
+	offsets: 11, 13, 135, 134
+L正常左
+	bounds: 1850, 1191, 139, 84
+	offsets: 11, 10, 161, 104
+L筷子1
+	bounds: 1404, 417, 40, 100
+	offsets: 32, 32, 104, 164
+	rotate: 90
+L筷子2
+	bounds: 1999, 732, 49, 97
+	offsets: 32, 32, 113, 161
+L香菜手
+	bounds: 1918, 713, 79, 116
+	offsets: 130, 112, 340, 340
+L香菜手1
+	bounds: 1729, 1071, 87, 131
+	offsets: 23, 21, 130, 173
+	rotate: 90
+L鼓掌左
+	bounds: 1103, 114, 120, 105
+	offsets: 9, 11, 139, 127
+R举手右
+	bounds: 1701, 208, 95, 94
+	offsets: 11, 11, 117, 114
+R伸拳右
+	bounds: 1542, 11, 110, 74
+	offsets: 12, 11, 133, 96
+	rotate: 90
+R右臂下垂
+	bounds: 1720, 1160, 59, 111
+	offsets: 15, 15, 89, 141
+	rotate: 90
+R右臂尴尬点点嘴
+	bounds: 1862, 1011, 65, 114
+	offsets: 15, 15, 95, 144
+	rotate: 90
+R唱歌手
+	bounds: 1618, 21, 103, 84
+	offsets: 117, 128, 340, 340
+	rotate: 90
+R思考右
+	bounds: 1145, 0, 77, 112
+	offsets: 12, 11, 101, 133
+R扶额右小臂
+	bounds: 1729, 481, 68, 147
+	offsets: 31, 30, 131, 208
+R抱臂右
+	bounds: 1978, 1080, 109, 70
+	offsets: 11, 11, 132, 91
+	rotate: 90
+R拍手右
+	bounds: 595, 0, 85, 51
+	offsets: 12, 12, 108, 74
+R指手右
+	bounds: 1609, 126, 89, 102
+	offsets: 12, 11, 112, 124
+R撑手右
+	bounds: 1846, 193, 55, 89
+	offsets: 12, 15, 78, 115
+	rotate: 90
+R正常右
+	bounds: 1917, 303, 68, 85
+	offsets: 11, 12, 90, 109
+R锤手右
+	bounds: 1937, 191, 75, 64
+	offsets: 12, 12, 100, 87
+R鼓掌右
+	bounds: 1700, 126, 80, 87
+	offsets: 10, 11, 101, 109
+	rotate: 90
+mO型
+	bounds: 1760, 798, 21, 19
+	offsets: 14, 13, 48, 46
+	rotate: 90
+mW嘴
+	bounds: 1069, 912, 46, 12
+	offsets: 11, 12, 69, 34
+m小笑
+	bounds: 2010, 673, 39, 17
+	offsets: 12, 12, 64, 41
+	rotate: 90
+m微笑
+	bounds: 1072, 1788, 36, 7
+	offsets: 13, 13, 62, 33
+m惊讶
+	bounds: 379, 510, 23, 8
+	offsets: 13, 14, 49, 36
+m笑
+	bounds: 682, 8, 43, 23
+	offsets: 11, 12, 66, 48
+	rotate: 90
+发1
+	bounds: 426, 207, 129, 103
+	offsets: 10, 11, 150, 124
+发10
+	bounds: 1117, 753, 190, 216
+	offsets: 0, 9, 199, 234
+发11
+	bounds: 1798, 191, 46, 111
+	offsets: 12, 11, 69, 132
+发12
+	bounds: 1848, 669, 68, 150
+	offsets: 10, 8, 87, 166
+发13
+	bounds: 1309, 754, 97, 215
+	offsets: 11, 10, 118, 236
+发14
+	bounds: 391, 1093, 469, 321
+	offsets: 11, 0, 480, 328
+	rotate: 90
+发15
+	bounds: 1760, 821, 89, 151
+	offsets: 11, 13, 110, 174
+发16
+	bounds: 844, 98, 98, 158
+	offsets: 10, 10, 118, 177
+发17
+	bounds: 0, 1522, 389, 526
+	offsets: 2, 1, 393, 527
+发2
+	bounds: 772, 1501, 294, 298
+	offsets: 4, 3, 303, 307
+	rotate: 90
+发3
+	bounds: 290, 1, 204, 228
+	offsets: 10, 11, 214, 249
+	rotate: 90
+发4
+	bounds: 987, 0, 112, 156
+	offsets: 11, 10, 132, 180
+	rotate: 90
+发5
+	bounds: 945, 912, 122, 247
+	offsets: 9, 10, 141, 264
+发6
+	bounds: 1339, 1531, 142, 247
+	offsets: 9, 9, 161, 266
+发7
+	bounds: 1752, 1405, 60, 160
+	offsets: 10, 8, 79, 176
+发8
+	bounds: 1138, 411, 153, 221
+	offsets: 9, 10, 172, 237
+发9
+	bounds: 1814, 1637, 122, 234
+	offsets: 9, 9, 139, 253
+	rotate: 90
+发影子
+	bounds: 1070, 1101, 257, 168
+	offsets: 20, 27, 282, 209
+右大臂
+	bounds: 1224, 0, 68, 112
+	offsets: 10, 10, 89, 133
+右小腿
+	bounds: 948, 254, 120, 158
+	offsets: 13, 11, 144, 180
+	rotate: 90
+吊坠
+	bounds: 1991, 1199, 58, 52
+	offsets: 12, 13, 82, 78
+	rotate: 90
+大腿
+	bounds: 1615, 735, 237, 75
+	offsets: 12, 12, 259, 100
+	rotate: 90
+小汗滴
+	bounds: 1918, 669, 42, 90
+	offsets: 16, 14, 72, 115
+	rotate: 90
+左大臂
+	bounds: 1266, 221, 90, 114
+	offsets: 12, 11, 114, 137
+	rotate: 90
+左小腿
+	bounds: 1586, 574, 159, 125
+	offsets: 11, 12, 183, 147
+	rotate: 90
+左肩甲
+	bounds: 1527, 123, 96, 80
+	offsets: 11, 8, 115, 97
+	rotate: 90
+左肩装饰
+	bounds: 1936, 126, 90, 63
+	offsets: 12, 11, 114, 85
+披风
+	bounds: 772, 1797, 408, 251
+	offsets: 9, 9, 426, 267
+星星
+	bounds: 1846, 250, 69, 93
+	offsets: 11, 13, 93, 121
+景元音符
+	bounds: 1704, 29, 95, 68
+	rotate: 90
+脸部暗影
+	bounds: 707, 84, 187, 135
+	offsets: 58, 31, 279, 199
+	rotate: 90
+裙摆
+	bounds: 991, 634, 276, 124
+	offsets: 10, 11, 297, 146
+	rotate: 90
+身体
+	bounds: 1331, 1268, 156, 197
+	offsets: 9, 8, 174, 213
+镜像_侧面流苏
+	bounds: 1904, 390, 95, 132
+镜像_卷轴
+	bounds: 2001, 438, 41, 91
+镜像_右大臂
+	bounds: 1225, 114, 64, 105
+镜像_右小腿
+	bounds: 1108, 221, 156, 120
+镜像_右小臂
+	bounds: 1774, 38, 79, 74
+镜像_右肩甲
+	bounds: 1975, 914, 67, 73
+	rotate: 90
+镜像_头
+	bounds: 757, 642, 265, 232
+	offsets: 29, 16, 324, 262
+	rotate: 90
+镜像_左大臂
+	bounds: 1589, 230, 78, 110
+	rotate: 90
+镜像_左小腿
+	bounds: 1348, 635, 117, 156
+	rotate: 90
+镜像_左小臂
+	bounds: 846, 258, 119, 100
+	rotate: 90
+镜像_左肩甲
+	bounds: 1069, 926, 46, 43
+镜像_马尾
+	bounds: 0, 994, 389, 526
+	offsets: 2, 1, 393, 527
+音符
+	bounds: 1978, 983, 95, 70
+	offsets: 30, 24, 177, 122
+	rotate: 90
