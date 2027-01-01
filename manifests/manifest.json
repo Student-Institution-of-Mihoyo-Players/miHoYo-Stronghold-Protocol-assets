@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "format": "stronghold-plugin-assets-index",
   "bundleFilename": "miHoYo-Stronghold-Protocol-assets.zip",
-  "bundleSha256": "9885d4ae73a66f8b6c38cc0ef255c6d4115ea14d874050920bd9b4170f5fea5f",
-  "bundleBytes": 144889434,
+  "bundleSha256": "39ec101cd163c8b35640909eff520d047dab737b6fe5979e6905120b36f1a6b8",
+  "bundleBytes": 144997818,
   "game": {
     "compatibleGameVersions": ">=0.4.0 <0.5.0",
     "minGameVersion": "0.4.0",
     "pluginApi": 3
   },
   "totals": {
-    "plugins": 31,
-    "formalFiles": 714,
-    "formalBytes": 151267555,
-    "archiveFiles": 648,
-    "archiveBytes": 204506309
+    "plugins": 38,
+    "formalFiles": 720,
+    "formalBytes": 151373637,
+    "archiveFiles": 690,
+    "archiveBytes": 209791608
   },
   "plugins": [
     {
@@ -31,15 +31,15 @@
     },
     {
       "id": "currency-roster-test",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "name": "Currency Protocol Roster Test",
       "manifest": "manifests/plugins/currency-roster-test.json",
-      "package": "currency-roster-test-1.3.1-assets.zip",
-      "formalFiles": 192,
-      "formalBytes": 26741341,
-      "archiveFiles": 18,
-      "archiveBytes": 2642821,
-      "mediaDigest": "b801584a9f1a89ee2b2ed1413c89c6e134a08b2b59707287eae0b9692d4d45fd"
+      "package": "currency-roster-test-1.4.0-assets.zip",
+      "formalFiles": 150,
+      "formalBytes": 21456042,
+      "archiveFiles": 60,
+      "archiveBytes": 7928120,
+      "mediaDigest": "2ab38b45e1ac905f07fb90abba16bdc84a287ba2ae296bfb1c392ef2fca08f94"
     },
     {
       "id": "hsr-aglaea",
@@ -54,6 +54,18 @@
       "mediaDigest": "a2bf6e637a7e4bf03f5739b4393cb62503c3bb38e9eb39dda8e97a7ec2abcfa0"
     },
     {
+      "id": "hsr-aha",
+      "version": "1.0.0",
+      "name": "HSR · Aeon ★ Aha",
+      "manifest": "manifests/plugins/hsr-aha.json",
+      "package": "hsr-aha-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 578952,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "2216242f51cb1a2af097b61798865ab628e9614b6b006a81f4687f56606b651a"
+    },
+    {
       "id": "hsr-anaxa-test",
       "version": "1.1.2",
       "name": "HSR · Anaxa",
@@ -64,6 +76,18 @@
       "archiveFiles": 2,
       "archiveBytes": 1374801,
       "mediaDigest": "0e76f26bea7ad1b14e39cefc04446a188a9814403150bbe5e4b53b5e2672b914"
+    },
+    {
+      "id": "hsr-ashveil",
+      "version": "1.0.0",
+      "name": "HSR · Ashveil",
+      "manifest": "manifests/plugins/hsr-ashveil.json",
+      "package": "hsr-ashveil-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 1219683,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "690c8495db7eb3ef43ec259e3eceb9438bc03e4b7b185cd0d0a20cfd228e2c9b"
     },
     {
       "id": "hsr-aventurine",
@@ -124,6 +148,18 @@
       "archiveFiles": 322,
       "archiveBytes": 90531820,
       "mediaDigest": "0e9c05511e31049c80707e306e8eed81db9ac6685d31a0592906b88eafeac217"
+    },
+    {
+      "id": "hsr-clara",
+      "version": "1.0.0",
+      "name": "HSR · Clara",
+      "manifest": "manifests/plugins/hsr-clara.json",
+      "package": "hsr-clara-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 374683,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "a0d611deb5470298a57443c39f091633ca23e5977678f86f172bd233cbcfcdf6"
     },
     {
       "id": "hsr-evernight-test",
@@ -222,6 +258,18 @@
       "mediaDigest": "92428e52226715965e5e9646190f43b8e81fbf3661e7ac646898d63b3e6c326c"
     },
     {
+      "id": "hsr-jade",
+      "version": "1.0.0",
+      "name": "HSR · Jade",
+      "manifest": "manifests/plugins/hsr-jade.json",
+      "package": "hsr-jade-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 1100144,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "c824aa7830739c1e7c360c48a0c5145fc1b8e96447f8a41d2bb2971900b1f669"
+    },
+    {
       "id": "hsr-jing-yuan",
       "version": "1.0.0",
       "name": "HSR · Jing Yuan",
@@ -280,6 +328,30 @@
       "archiveFiles": 2,
       "archiveBytes": 75655,
       "mediaDigest": "ee37b33d157ee59bdf662b5dd9c448e124aabf2aa0df3025f7feb758bf3fd3c0"
+    },
+    {
+      "id": "hsr-phainon",
+      "version": "1.0.0",
+      "name": "HSR · Phainon",
+      "manifest": "manifests/plugins/hsr-phainon.json",
+      "package": "hsr-phainon-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 858489,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "723ee3e846ccde525982f0f1cf49a4b1e6c661a0f9957422c104f982cc12121d"
+    },
+    {
+      "id": "hsr-pom-pom-king",
+      "version": "1.0.0",
+      "name": "HSR · Pom-Pom King",
+      "manifest": "manifests/plugins/hsr-pom-pom-king.json",
+      "package": "hsr-pom-pom-king-1.0.0-assets.zip",
+      "formalFiles": 6,
+      "formalBytes": 652354,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "2c088385d8aa523b45072da408dab70c3cb51987db6c6e130625c224b6c37b2a"
     },
     {
       "id": "hsr-ruan-mei",
@@ -376,6 +448,18 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "a9e45f1635a354a4bac390d864fe1624e3941e54c82438c94df09d8b6106324a"
+    },
+    {
+      "id": "hsr-xueyi",
+      "version": "1.0.0",
+      "name": "HSR · Xueyi",
+      "manifest": "manifests/plugins/hsr-xueyi.json",
+      "package": "hsr-xueyi-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 607076,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "c69253df734f457977281a0b99185bef30dd61edd72d44f4360a94707ac883b8"
     },
     {
       "id": "hsr-yao-guang",

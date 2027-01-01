@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-aha",
+  "version": "1.0.0",
+  "name": "HSR · Aeon ★ Aha",
+  "class": "script",
+  "mediaDigest": "2216242f51cb1a2af097b61798865ab628e9614b6b006a81f4687f56606b651a",
+  "formal": {
+    "count": 7,
+    "bytes": 578952,
+    "files": {
+      "assets/art/009/avatar.webp": {
+        "sha256": "651c9c0456ab094f98f989d043f1f7c91a272674ca5415228815984c52b91df9",
+        "bytes": 13488
+      },
+      "assets/art/009/illust.webp": {
+        "sha256": "2fb4c852d4fafb4602437d44e7cdbbe2bb63f32fe8a234ff60503ef17b083fb7",
+        "bytes": 266376
+      },
+      "assets/art/009/portrait.webp": {
+        "sha256": "6af6e82d8ca5334e6e26a99969562d7639b5d16b69581327c49d589b145937aa",
+        "bytes": 108010
+      },
+      "assets/art/009/skill.png": {
+        "sha256": "2712f79c0e87c0e8399d56cb665336c7a8da2c7eb98f8b8623663b57fcce7916",
+        "bytes": 17811
+      },
+      "assets/spine/009/009.atlas": {
+        "sha256": "e09540e72fc9852cef5e27aee27233be066e12709506e153ce35b89dde51e59b",
+        "bytes": 96
+      },
+      "assets/spine/009/009.png": {
+        "sha256": "8b73713ca02b5dfefc0ec90417501b217380f8d106de85de4827bbdc20e5732c",
+        "bytes": 162349
+      },
+      "assets/spine/009/009.skel": {
+        "sha256": "deee8d16beee034b7da30f282dcf757d58519b48691f8718f38a81c52c073f08",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

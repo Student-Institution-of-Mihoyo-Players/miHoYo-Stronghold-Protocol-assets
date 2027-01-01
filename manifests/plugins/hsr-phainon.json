@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-phainon",
+  "version": "1.0.0",
+  "name": "HSR · Phainon",
+  "class": "script",
+  "mediaDigest": "723ee3e846ccde525982f0f1cf49a4b1e6c661a0f9957422c104f982cc12121d",
+  "formal": {
+    "count": 7,
+    "bytes": 858489,
+    "files": {
+      "assets/art/007/avatar.webp": {
+        "sha256": "706efa946cb6d3ce9f6562ea8b6fe15d9b0457ef1bc119212c13aa54d94b53b4",
+        "bytes": 23332
+      },
+      "assets/art/007/illust.webp": {
+        "sha256": "3e63093b3157b13b325b469065c8817ae6746f77b18019fc8c8855cf382ced9c",
+        "bytes": 185984
+      },
+      "assets/art/007/portrait.webp": {
+        "sha256": "97de5bd71ef825c74639fc0859eee4895dc8186b0988ea2037db87ce93989013",
+        "bytes": 92552
+      },
+      "assets/art/007/skill.png": {
+        "sha256": "35be2c2a1153703daa222d834b4c4151301c5cbc33624ac05d560b59f9cd39bd",
+        "bytes": 18009
+      },
+      "assets/spine/007/007.atlas": {
+        "sha256": "597fb51e467bf4161d50e2a7d838c30bd1af88da1899122a5ac4cd59705ef892",
+        "bytes": 1753
+      },
+      "assets/spine/007/007.png": {
+        "sha256": "96d641b590ac83eee6b69abb57ae387fc066362948d4bc729986143a840af8e7",
+        "bytes": 261948
+      },
+      "assets/spine/007/007.skel": {
+        "sha256": "6b4c69339b86d5b77e5bcbd5f7bcbdc3ac6e0d5e536a01db074069688fa97a21",
+        "bytes": 274911
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

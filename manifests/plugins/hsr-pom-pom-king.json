@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-pom-pom-king",
+  "version": "1.0.0",
+  "name": "HSR · Pom-Pom King",
+  "class": "script",
+  "mediaDigest": "2c088385d8aa523b45072da408dab70c3cb51987db6c6e130625c224b6c37b2a",
+  "formal": {
+    "count": 6,
+    "bytes": 652354,
+    "files": {
+      "assets/art/010/avatar.webp": {
+        "sha256": "09628c813773e0248c4faa5563aabc9db9d557cc3af24a8b6a33087e4e20d898",
+        "bytes": 19070
+      },
+      "assets/art/010/illust.webp": {
+        "sha256": "284da0eed98f36b8ae0758326380245d97bc2d2728731852ca1237de1b15ad35",
+        "bytes": 69750
+      },
+      "assets/art/010/portrait.webp": {
+        "sha256": "81d40451151322dd1462f266e8b60effd2d0824ff2dc5d210c3c2e88c42e7081",
+        "bytes": 28252
+      },
+      "assets/spine/010/010.atlas": {
+        "sha256": "0c4ccab5c7638c4c9157df1d3a2c59579febe5fec87eb4280c590399abcbfb18",
+        "bytes": 97
+      },
+      "assets/spine/010/010.png": {
+        "sha256": "6c10094b21bf70571d11978257a2d1476728a8134cf2e96a8ad753a16ab64f7d",
+        "bytes": 524363
+      },
+      "assets/spine/010/010.skel": {
+        "sha256": "4f83d5fba859c50067b9d1306e6cf2698192592631602de6fe06c99e476a43c5",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

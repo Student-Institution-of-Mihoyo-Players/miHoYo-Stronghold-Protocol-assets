@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-clara",
+  "version": "1.0.0",
+  "name": "HSR · Clara",
+  "class": "script",
+  "mediaDigest": "a0d611deb5470298a57443c39f091633ca23e5977678f86f172bd233cbcfcdf6",
+  "formal": {
+    "count": 7,
+    "bytes": 374683,
+    "files": {
+      "assets/art/002/avatar.webp": {
+        "sha256": "0e5a9e1ad1c3cd22d055391f4d766694f31a205a6817ffa0125a205c21247a99",
+        "bytes": 18078
+      },
+      "assets/art/002/illust.webp": {
+        "sha256": "9f36301866985070d2c5b1e4899ddc62b6a6fb393893a2507df9a1ea23a6a44b",
+        "bytes": 106588
+      },
+      "assets/art/002/portrait.webp": {
+        "sha256": "f53b99be5165574d818271643898e492c176330869c51e6465b3f245ae03fb56",
+        "bytes": 79460
+      },
+      "assets/art/002/skill.png": {
+        "sha256": "6824d4b9b745f52a6372e40fae88308ad41a43cff32607a3795728dba5b8e1fd",
+        "bytes": 11997
+      },
+      "assets/spine/002/002.atlas": {
+        "sha256": "0b919ddccd3540c604809bbbe589a6fb0635543925117deb16972f51baf415f9",
+        "bytes": 96
+      },
+      "assets/spine/002/002.png": {
+        "sha256": "4302e031f0dc3a37f904cb7b0f74d6d58de6f8b4ddf5b14f206d46b895abcd06",
+        "bytes": 147642
+      },
+      "assets/spine/002/002.skel": {
+        "sha256": "a12509e027d0da20c1f5973b2f6614968c284feb80912467bf49f9af3af1015a",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

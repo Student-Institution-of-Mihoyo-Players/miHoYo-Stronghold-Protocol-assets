@@ -1,0 +1,150 @@
+008.png
+size:964,984
+filter:Linear,Linear
+1/1h hair
+bounds:0,0,384,289
+offsets:0,0,384,289
+1/1L x hair
+bounds:246,501,92,172
+offsets:0,0,93,172
+1/1L hair2
+bounds:0,850,67,97
+offsets:0,0,67,97
+坐姿_衣服后摆15
+bounds:0,685,131,163
+offsets:16,16,164,196
+坐姿_大臂11
+bounds:293,850,64,77
+offsets:16,15,94,108
+坐姿_小臂10
+bounds:632,850,66,50
+offsets:16,16,96,82
+坐姿_躯体09
+bounds:133,685,143,160
+offsets:15,16,172,192
+坐姿_右衣服07
+bounds:386,0,143,260
+offsets:16,16,175,292
+坐姿_右手05
+bounds:69,850,106,93
+offsets:16,15,138,123
+坐姿_披风04
+bounds:416,291,177,188
+offsets:16,16,208,217
+坐姿_拐杖 副本 203
+bounds:595,291,229,184
+offsets:15,16,260,215
+坐姿_右手02
+bounds:497,850,133,53
+offsets:16,16,165,85
+坐姿_左手01
+bounds:700,850,53,37
+offsets:15,17,84,69
+face s2
+bounds:359,850,27,71
+offsets:0,0,27,71
+face s
+bounds:481,850,14,59
+offsets:0,0,14,59
+1/1R hair4
+bounds:0,291,202,208
+offsets:0,0,202,208
+white
+bounds:755,850,171,36
+offsets:0,0,171,36
+R ball
+bounds:0,949,41,35
+offsets:0,0,41,35
+R ball2
+bounds:536,949,16,18
+offsets:0,0,16,18
+L ball
+bounds:43,949,32,34
+offsets:0,0,32,34
+L ball 2
+bounds:596,949,14,16
+offsets:0,0,14,16
+face
+bounds:0,501,244,182
+offsets:0,0,244,182
+face sd
+bounds:525,501,241,168
+offsets:1,8,243,176
+hairsd
+bounds:388,850,91,63
+offsets:0,1,91,64
+R low
+bounds:249,949,64,28
+offsets:0,0,64,28
+L low
+bounds:554,949,40,17
+offsets:0,0,40,17
+mouth
+bounds:766,949,36,6
+offsets:0,0,36,6
+R lid3
+bounds:487,949,47,19
+offsets:0,0,47,19
+L lid3
+bounds:682,949,38,13
+offsets:0,0,38,13
+R lid2
+bounds:315,949,102,26
+offsets:0,0,102,26
+L lid2
+bounds:177,949,70,30
+offsets:0,0,70,30
+R lid
+bounds:612,949,68,14
+offsets:0,0,68,14
+L lid
+bounds:722,949,42,12
+offsets:0,0,42,12
+R brow
+bounds:77,949,98,31
+offsets:0,0,98,31
+L brow
+bounds:419,949,66,23
+offsets:0,0,66,23
+1/1L hair3
+bounds:836,685,105,107
+offsets:0,0,105,107
+1/1L hair
+bounds:768,501,109,165
+offsets:0,0,109,167
+1/1R x hair
+bounds:510,685,102,130
+offsets:0,0,102,130
+nose
+bounds:804,949,3,6
+offsets:0,0,3,6
+hair
+bounds:429,501,94,170
+offsets:0,0,94,170
+1/1R hair2
+bounds:204,291,210,197
+offsets:0,0,210,197
+1/1R hair3
+bounds:177,850,114,81
+offsets:0,0,114,83
+1/1 mao
+bounds:531,0,420,243
+offsets:0,0,420,243
+mao s2
+bounds:340,501,87,172
+offsets:0,0,87,172
+mao s
+bounds:278,685,73,137
+offsets:0,0,73,137
+part-0-back thigh
+bounds:353,685,74,132
+offsets:12,9,99,151
+part-1-坐姿_右腿12
+bounds:614,685,109,126
+offsets:122,17,248,178
+part-2-front thigh
+bounds:429,685,79,132
+offsets:12,9,104,151
+part-3-坐姿_右腿12
+bounds:725,685,109,126
+offsets:122,17,248,178
