@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "format": "stronghold-plugin-assets-index",
   "bundleFilename": "miHoYo-Stronghold-Protocol-assets.zip",
-  "bundleSha256": "9885d4ae73a66f8b6c38cc0ef255c6d4115ea14d874050920bd9b4170f5fea5f",
-  "bundleBytes": 144889434,
+  "bundleSha256": "805f20cdb861b7085fbe87ac3a052dd68ec42f9d265e6067045ac274c8cd5635",
+  "bundleBytes": 147373785,
   "game": {
     "compatibleGameVersions": ">=0.4.0 <0.5.0",
     "minGameVersion": "0.4.0",
     "pluginApi": 3
   },
   "totals": {
-    "plugins": 31,
-    "formalFiles": 714,
-    "formalBytes": 151267555,
+    "plugins": 34,
+    "formalFiles": 735,
+    "formalBytes": 153990696,
     "archiveFiles": 648,
     "archiveBytes": 204506309
   },
@@ -31,10 +31,10 @@
     },
     {
       "id": "currency-roster-test",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "name": "Currency Protocol Roster Test",
       "manifest": "manifests/plugins/currency-roster-test.json",
-      "package": "currency-roster-test-1.3.1-assets.zip",
+      "package": "currency-roster-test-1.3.2-assets.zip",
       "formalFiles": 192,
       "formalBytes": 26741341,
       "archiveFiles": 18,
@@ -102,6 +102,18 @@
       "mediaDigest": "9b253bc2e91101006fcfac0d1edc2b06fe9805267aaa86dff908d2d02f21f43a"
     },
     {
+      "id": "hsr-boothill",
+      "version": "1.0.0",
+      "name": "HSR · Boothill",
+      "manifest": "manifests/plugins/hsr-boothill.json",
+      "package": "hsr-boothill-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 864575,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "6d07e438af5e310189a8c52281004741367eebe90bb6732f0be6f2a5ac1fdda7"
+    },
+    {
       "id": "hsr-castorice",
       "version": "1.0.1",
       "name": "HSR · Castorice",
@@ -112,6 +124,18 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "3496b32125af33f77f796033deb1969b81ca74198440cf0572b1a73bd1696fa7"
+    },
+    {
+      "id": "hsr-cerydra",
+      "version": "1.0.0",
+      "name": "HSR · Cerydra",
+      "manifest": "manifests/plugins/hsr-cerydra.json",
+      "package": "hsr-cerydra-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 1230585,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "65de9dc338edcea3a02c20cac129a2a8a96796c3f650a4b9a311fe528ed19aaa"
     },
     {
       "id": "hsr-cipher",
@@ -280,6 +304,18 @@
       "archiveFiles": 2,
       "archiveBytes": 75655,
       "mediaDigest": "ee37b33d157ee59bdf662b5dd9c448e124aabf2aa0df3025f7feb758bf3fd3c0"
+    },
+    {
+      "id": "hsr-pearl",
+      "version": "1.0.0",
+      "name": "HSR · Pearl",
+      "manifest": "manifests/plugins/hsr-pearl.json",
+      "package": "hsr-pearl-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 627981,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "c6590cbde582dc20c775e100451efa0f4da7c254b4be6d7538f11a127dba2d7d"
     },
     {
       "id": "hsr-ruan-mei",

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-boothill",
+  "version": "1.0.0",
+  "name": "HSR · Boothill",
+  "class": "script",
+  "mediaDigest": "6d07e438af5e310189a8c52281004741367eebe90bb6732f0be6f2a5ac1fdda7",
+  "formal": {
+    "count": 7,
+    "bytes": 864575,
+    "files": {
+      "assets/art/boothill/avatar.webp": {
+        "sha256": "5937754fb56403160d5ba280dbe9265f29f9f3a34ed1b035b81a78917a3cc3c0",
+        "bytes": 21866
+      },
+      "assets/art/boothill/illust.webp": {
+        "sha256": "78d93bf481f3262cee1bb19a086498fbf35fbfbdb879c8f84a27e51707e53afc",
+        "bytes": 240354
+      },
+      "assets/art/boothill/portrait.webp": {
+        "sha256": "4d6363599905662a1fa72cca4a5e888949133ab12b87d9f0b2cc858f361a0064",
+        "bytes": 90652
+      },
+      "assets/art/boothill/skill.png": {
+        "sha256": "2f3ab6da32f6798a4b449ba6c037d77f4b0b2a6fa0142cd39cbc79c96cfb32d0",
+        "bytes": 18872
+      },
+      "assets/spine/boothill/boothill.atlas": {
+        "sha256": "7c307a4b394e3ff709865c8015893b8258ebc16b0020f9f6b297d44467700a82",
+        "bytes": 2473
+      },
+      "assets/spine/boothill/boothill.png": {
+        "sha256": "bcdb68d6aaeccd8a6eb52440d32338d8ead7a3280f36123cbfd457e64bd44f35",
+        "bytes": 294091
+      },
+      "assets/spine/boothill/boothill.skel": {
+        "sha256": "3d384eeb3a780e4a49d3412268e9454cbfdab8738575f8aed8f3fb2b0d14ca34",
+        "bytes": 196267
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}
