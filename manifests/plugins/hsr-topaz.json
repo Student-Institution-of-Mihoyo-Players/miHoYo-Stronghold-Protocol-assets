@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-topaz",
+  "version": "1.0.0",
+  "name": "HSR · Topaz & Numby",
+  "class": "script",
+  "mediaDigest": "f77318a498bc5ff3abcccf4e78bccabe13c6740213c33965aeab144c79a5e13b",
+  "formal": {
+    "count": 10,
+    "bytes": 3214597,
+    "files": {
+      "assets/art/topaz/avatar.webp": {
+        "sha256": "a86f79d1b0f5f7cccedfed8d59078ab8de3e0122fdf54713a2f2a865d9a13337",
+        "bytes": 20678
+      },
+      "assets/art/topaz/illust.webp": {
+        "sha256": "13034dfbe12759996d255d58d1ff934d3babfa0d1d8e9c473a3ef4dfbe4879ae",
+        "bytes": 145912
+      },
+      "assets/art/topaz/portrait.webp": {
+        "sha256": "a3ce9f0db163e925cc78d2bd0ce651357d680624f2a6bd36ec4b5f12a0b4aa9d",
+        "bytes": 87092
+      },
+      "assets/art/topaz/skill.png": {
+        "sha256": "68f6cf8ba02d55ae4bc2948fec1239f0101a41e619681e345e4b5196b8e33227",
+        "bytes": 17756
+      },
+      "assets/spine/numby/numby.atlas": {
+        "sha256": "470ffa95877bcdaa9c7362025d4f4427b82c7a72e63c7540c3a16e227d634a0a",
+        "bytes": 717
+      },
+      "assets/spine/numby/numby.png": {
+        "sha256": "98b7d0403ac153cb0972fdee26b3bf43bd177e41c8011261044a59aa670cd789",
+        "bytes": 767115
+      },
+      "assets/spine/numby/numby.skel": {
+        "sha256": "5864e50932dfd55000fc166bfec062e74c60e2f9e6d6345e116777fc473acf43",
+        "bytes": 17901
+      },
+      "assets/spine/topaz/topaz.atlas": {
+        "sha256": "7ee11ab37227af8950a8b26f556e46511b2cc0f166f9606fca9ddd12b429d797",
+        "bytes": 8192
+      },
+      "assets/spine/topaz/topaz.png": {
+        "sha256": "1cc2c546aecab3b6036d4f2e93e9004ad674e62360495e16c2ba3526fc22c46b",
+        "bytes": 1941249
+      },
+      "assets/spine/topaz/topaz.skel": {
+        "sha256": "a78e40b3f2b25831cdd7397e925fdda11337b7b597e34f2696dc55e398885eaf",
+        "bytes": 207985
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

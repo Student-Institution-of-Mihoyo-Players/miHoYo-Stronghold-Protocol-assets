@@ -1,0 +1,433 @@
+topaz.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.512
+1/YB-CHAYAO
+	bounds: 1378, 68, 99, 103
+	rotate: 90
+1/YB-HUAN
+	bounds: 1599, 325, 112, 102
+	rotate: 90
+1/YB-PAI
+	bounds: 328, 993, 107, 115
+1/YB-SIKAO
+	bounds: 1689, 564, 97, 102
+	rotate: 90
+1/YB-TANGSHOU1
+	bounds: 1007, 145, 86, 119
+	offsets: 49, 0, 135, 119
+	rotate: 90
+1/YB-TANGSHOU2
+	bounds: 1924, 779, 52, 115
+1/YDB-CHAYAO
+	bounds: 1007, 233, 118, 136
+	offsets: 0, 0, 119, 136
+1/YDB-HUAN
+	bounds: 1502, 308, 95, 120
+1/YDB-PAI
+	bounds: 1616, 787, 77, 139
+1/YDB-SIKAO
+	bounds: 1446, 169, 80, 137
+1/YDB-TANGSHOU
+	bounds: 901, 27, 98, 135
+	offsets: 0, 0, 99, 135
+1/YS-CHAYAO
+	bounds: 1587, 439, 119, 105
+	offsets: 1, 0, 120, 105
+	rotate: 90
+1/YS-HUAN
+	bounds: 1278, 68, 98, 76
+	offsets: 1, 0, 100, 76
+1/YS-PAI
+	bounds: 496, 0, 66, 134
+	offsets: 4, 5, 70, 139
+1/YS-SIKAO
+	bounds: 1608, 193, 130, 76
+	rotate: 90
+1/YS-TANGSHOU
+	bounds: 675, 27, 130, 110
+	rotate: 90
+1/ZB-CHAYAO
+	bounds: 1978, 653, 68, 87
+	offsets: 0, 0, 68, 89
+1/ZB-CHENGTOU
+	bounds: 1686, 192, 68, 131
+1/ZB-DUIJINBI
+	bounds: 1703, 365, 95, 87
+	rotate: 90
+1/ZB-HUAN
+	bounds: 1594, 41, 114, 58
+	rotate: 90
+1/ZB-MO
+	bounds: 1793, 515, 93, 55
+	offsets: 0, 0, 94, 55
+1/ZB-PAI
+	bounds: 898, 534, 78, 107
+1/ZB-SIKAO
+	bounds: 1654, 2, 78, 115
+	offsets: 0, 0, 78, 117
+	rotate: 90
+1/ZB-ZHI
+	bounds: 1793, 572, 93, 89
+1/ZDB-CHENGTOU
+	bounds: 1654, 82, 108, 106
+	rotate: 90
+1/ZS-CHENGTOU
+	bounds: 1265, 0, 66, 67
+	rotate: 90
+1/ZS-DUIJINBI
+	bounds: 1969, 420, 79, 59
+1/ZS-HUAN
+	bounds: 1980, 485, 58, 40
+1/ZS-MO
+	bounds: 1334, 0, 66, 65
+	rotate: 90
+1/ZS-PAI
+	bounds: 1978, 742, 47, 70
+	offsets: 0, 0, 47, 72
+	rotate: 90
+1/ZS-SIKAO
+	bounds: 1962, 121, 59, 61
+1/ZS-ZHI
+	bounds: 1831, 159, 61, 73
+	offsets: 0, 0, 61, 74
+1/ZUI8
+	bounds: 1945, 1532, 51, 13
+BIZI
+	bounds: 835, 1133, 3, 4
+FA1
+	bounds: 328, 1110, 142, 420
+	offsets: 0, 1, 142, 422
+FA2
+	bounds: 455, 1542, 455, 506
+FA3
+	bounds: 1377, 1380, 395, 299
+	offsets: 0, 5, 395, 304
+FA4
+	bounds: 1018, 1145, 357, 396
+FA5
+	bounds: 912, 1758, 290, 527
+	rotate: 90
+FA6
+	bounds: 0, 1532, 453, 516
+FA7
+	bounds: 840, 1127, 413, 176
+	rotate: 90
+F惊叹号
+	bounds: 1125, 6, 60, 138
+	offsets: 25, 25, 110, 188
+	rotate: 90
+LIAN
+	bounds: 1377, 1098, 381, 280
+LIAN-YINYING
+	bounds: 708, 643, 348, 206
+	offsets: 0, 85, 349, 291
+	rotate: 90
+LIAN1
+	bounds: 303, 136, 381, 280
+	rotate: 90
+LIAN2
+	bounds: 325, 711, 381, 280
+MEI
+	bounds: 1344, 789, 270, 53
+	offsets: 0, 45, 270, 98
+S-SP-1
+	bounds: 1608, 163, 27, 28
+S-SP-2
+	bounds: 1377, 1686, 70, 62
+	rotate: 90
+S-SP-3
+	bounds: 835, 993, 33, 59
+	rotate: 90
+S-SP-4
+	bounds: 1904, 681, 72, 96
+S-SP-5
+	bounds: 977, 975, 51, 23
+	rotate: 90
+SP-1
+	bounds: 1888, 539, 92, 89
+SP-2
+	bounds: 1881, 390, 86, 89
+SS-H
+	bounds: 1774, 1319, 143, 360
+SS-H-ZUO
+	bounds: 1760, 1080, 270, 237
+SS-YILING1
+	bounds: 668, 370, 184, 162
+SS-ZUO
+	bounds: 977, 815, 197, 157
+	offsets: 0, 0, 197, 159
+T-HUDIE
+	bounds: 1401, 0, 66, 57
+	rotate: 90
+T-HUDIE1
+	bounds: 1829, 234, 64, 89
+	offsets: 0, 2, 64, 91
+T-HUDIEJ1
+	bounds: 1895, 190, 65, 57
+T-HUDIEJ2
+	bounds: 1888, 630, 49, 88
+	offsets: 0, 0, 50, 88
+	rotate: 90
+T-KOUZI
+	bounds: 1840, 42, 77, 49
+	rotate: 90
+T-SP-1
+	bounds: 1703, 325, 88, 38
+TE-GTH
+	bounds: 977, 718, 95, 195
+	rotate: 90
+TE-HAN1
+	bounds: 673, 689, 20, 33
+	rotate: 90
+TE-HONG
+	bounds: 325, 543, 346, 166
+TE-HX
+	bounds: 1337, 359, 67, 163
+	rotate: 90
+TE-SQ
+	bounds: 854, 371, 145, 161
+TE-XX
+	bounds: 1489, 430, 96, 125
+XS-ZUO
+	bounds: 978, 583, 189, 133
+Y-HUDIE
+	bounds: 1895, 77, 62, 52
+	offsets: 0, 1, 62, 53
+Y-HUDIE1
+	bounds: 1327, 1569, 48, 187
+	offsets: 0, 1, 48, 188
+YAN-BAI
+	bounds: 1344, 844, 270, 82
+YAN-GUANG
+	bounds: 325, 519, 184, 22
+YAN-JIEMAO
+	bounds: 916, 716, 310, 59
+	rotate: 90
+YAN-JIEMAO1
+	bounds: 1969, 1769, 279, 73
+	rotate: 90
+YAN-PI
+	bounds: 1919, 1532, 147, 24
+	rotate: 90
+YAN-QIU
+	bounds: 1695, 805, 227, 89
+YAN-QIU-1
+	bounds: 803, 143, 225, 90
+	rotate: 90
+YAN-YING
+	bounds: 1695, 896, 281, 54
+	offsets: 0, 2, 281, 56
+YAODAI-1
+	bounds: 1978, 791, 70, 63
+	offsets: 0, 1, 70, 64
+YAODAI-2
+	bounds: 1284, 169, 156, 49
+	offsets: 0, 0, 158, 49
+	rotate: 90
+YAODAI-ZUO
+	bounds: 1001, 371, 151, 71
+YB
+	bounds: 1338, 428, 127, 149
+	offsets: 0, 1, 127, 151
+	rotate: 90
+YB-1
+	bounds: 1460, 3, 54, 45
+YDB
+	bounds: 1771, 19, 67, 96
+	offsets: 0, 1, 67, 97
+YDT
+	bounds: 673, 534, 107, 223
+	offsets: 0, 2, 107, 225
+	rotate: 90
+YK
+	bounds: 1169, 553, 156, 137
+YS
+	bounds: 787, 20, 112, 121
+	offsets: 17, 0, 130, 121
+YS-ZUO
+	bounds: 1483, 50, 105, 109
+	offsets: 1, 0, 106, 109
+	rotate: 90
+YT
+	bounds: 1327, 557, 95, 191
+	rotate: 90
+YT-ZUO
+	bounds: 1357, 928, 336, 168
+ZB
+	bounds: 1520, 560, 82, 93
+	rotate: 90
+ZB-ZUO
+	bounds: 916, 643, 71, 58
+	rotate: 90
+ZDB
+	bounds: 1528, 157, 78, 149
+	offsets: 0, 1, 78, 150
+ZDB-ZUO
+	bounds: 1861, 1681, 82, 126
+ZDT
+	bounds: 835, 1028, 97, 181
+	offsets: 0, 2, 97, 183
+	rotate: 90
+ZDT-ZUO
+	bounds: 1128, 146, 154, 88
+ZK
+	bounds: 1335, 173, 109, 133
+ZS
+	bounds: 1891, 18, 60, 57
+ZS-DZH
+	bounds: 1615, 560, 68, 72
+	rotate: 90
+ZS-ZUO
+	bounds: 1982, 605, 66, 46
+ZT
+	bounds: 1919, 1319, 88, 211
+ZT-ZUO
+	bounds: 668, 159, 133, 209
+ZUI1
+	bounds: 1344, 928, 44, 9
+	rotate: 90
+ZUI2
+	bounds: 1516, 0, 48, 18
+	rotate: 90
+ZUI3
+	bounds: 1483, 157, 32, 10
+ZUI4
+	bounds: 437, 1055, 53, 30
+	rotate: 90
+ZUI5
+	bounds: 2018, 239, 30, 20
+ZUI6
+	bounds: 1460, 50, 21, 16
+ZUI7
+	bounds: 511, 521, 51, 20
+坐-两侧刘海
+	bounds: 0, 86, 431, 301
+	rotate: 90
+坐-刘海
+	bounds: 1695, 952, 126, 317
+	rotate: 90
+坐-发卡
+	bounds: 1792, 374, 93, 87
+	rotate: 90
+坐-发卡1
+	bounds: 1895, 249, 87, 87
+坐-右后发
+	bounds: 0, 1009, 326, 521
+坐-右大臂
+	bounds: 1978, 856, 70, 94
+坐-右腿
+	bounds: 1018, 974, 337, 169
+坐-右臂
+	bounds: 1551, 644, 143, 63
+	rotate: 90
+坐-右袖子1
+	bounds: 1616, 664, 121, 77
+	rotate: 90
+坐-右袖子2
+	bounds: 437, 993, 19, 60
+坐-右鬓发
+	bounds: 1441, 1809, 239, 526
+	rotate: 90
+坐-后发
+	bounds: 912, 1543, 413, 213
+坐-宝石
+	bounds: 1969, 351, 78, 67
+坐-宝石1
+	bounds: 1831, 121, 36, 62
+	rotate: 90
+坐-宝石2
+	bounds: 189, 7, 77, 102
+	rotate: 90
+坐-屁股
+	bounds: 303, 0, 191, 134
+坐-左后发
+	bounds: 472, 1139, 366, 401
+坐-左大腿
+	bounds: 1127, 236, 155, 89
+坐-左大臂
+	bounds: 1159, 381, 72, 176
+	rotate: 90
+坐-左手
+	bounds: 1788, 469, 91, 44
+坐-左腿
+	bounds: 1340, 654, 133, 209
+	rotate: 90
+坐-左臂
+	bounds: 1756, 217, 71, 106
+坐-左鬓发
+	bounds: 0, 519, 323, 488
+坐-碎发1
+	bounds: 1154, 327, 52, 181
+	rotate: 90
+坐-碎发2
+	bounds: 585, 160, 81, 381
+坐-红毛
+	bounds: 1441, 1681, 126, 418
+	rotate: 90
+坐-耳机
+	bounds: 1762, 117, 67, 98
+坐-耳机线
+	bounds: 1984, 261, 88, 55
+	rotate: 90
+坐-腰带
+	bounds: 1128, 68, 148, 76
+坐-链子
+	bounds: 1327, 1547, 48, 20
+	offsets: 0, 0, 49, 20
+坐-领子
+	bounds: 1176, 790, 182, 166
+	rotate: 90
+坐-飘带
+	bounds: 1959, 64, 62, 55
+站镜-YK
+	bounds: 1001, 444, 156, 137
+站镜-ZK
+	bounds: 564, 1, 109, 133
+站镜-右大腿
+	bounds: 1945, 1547, 103, 220
+站镜-右腿
+	bounds: 0, 0, 84, 187
+	rotate: 90
+站镜-右臂
+	bounds: 1001, 27, 116, 122
+	offsets: 0, 0, 131, 122
+	rotate: 90
+站镜-右袖子
+	bounds: 895, 164, 110, 205
+站镜-右飘1
+	bounds: 1962, 184, 63, 54
+	rotate: 90
+站镜-右飘2
+	bounds: 1695, 663, 45, 191
+	rotate: 90
+站镜-左大腿
+	bounds: 1159, 455, 96, 177
+	rotate: 90
+站镜-左大臂
+	bounds: 1174, 692, 96, 164
+	offsets: 3, 0, 103, 164
+	rotate: 90
+站镜-左手
+	bounds: 1982, 527, 65, 76
+站镜-左腿
+	bounds: 1695, 710, 93, 207
+	rotate: 90
+站镜-左臂
+	bounds: 1694, 462, 92, 100
+站镜-左臂饰
+	bounds: 1793, 325, 47, 40
+	rotate: 90
+站镜-披风
+	bounds: 472, 993, 144, 361
+	rotate: 90
+站镜-环扣
+	bounds: 1881, 338, 50, 80
+	rotate: 90
+站镜-腰带
+	bounds: 1337, 308, 155, 49
+站镜-腿饰1
+	bounds: 1895, 131, 65, 57
+站镜-腿饰2
+	bounds: 1888, 481, 56, 90
+	rotate: 90

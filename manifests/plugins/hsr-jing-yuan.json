@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-jing-yuan",
+  "version": "1.0.0",
+  "name": "HSR · Jing Yuan",
+  "class": "script",
+  "mediaDigest": "c70607c74300bc822a0ff438a2d2244be32e4d3cc282e6adbef2d6599350dc30",
+  "formal": {
+    "count": 7,
+    "bytes": 2455111,
+    "files": {
+      "assets/art/jing-yuan/avatar.webp": {
+        "sha256": "e164eea100f6527ba02ec04081862eac692edde45b6c36d6cd396dc32a966270",
+        "bytes": 20876
+      },
+      "assets/art/jing-yuan/illust.webp": {
+        "sha256": "3917433590749785793acbb1f57cc2f20e4b3c800107a890fedabddfe83a6dff",
+        "bytes": 153438
+      },
+      "assets/art/jing-yuan/portrait.webp": {
+        "sha256": "e6672cd6ade3cfc17740bc99fc8df4d14feebce0c1cf7effc0bf15e7b3874841",
+        "bytes": 100212
+      },
+      "assets/art/jing-yuan/skill.png": {
+        "sha256": "05753914121cb5ccf28ff40e82f6caa71d7a83dbae987cfabd92791b29b6b39e",
+        "bytes": 16261
+      },
+      "assets/spine/jing-yuan/jing-yuan.atlas": {
+        "sha256": "9aa9917c44999f7dd9d6a688f642133305659c6a7e165167d9ab18ee28e2b938",
+        "bytes": 13001
+      },
+      "assets/spine/jing-yuan/jing-yuan.png": {
+        "sha256": "2a335445e9ec3781e14ea7a5879e0276b4886f7e21bc973dbe0b99f71168d4d5",
+        "bytes": 2007619
+      },
+      "assets/spine/jing-yuan/jing-yuan.skel": {
+        "sha256": "8c34d8345af1949b53db7fabfb84efbbed71a721b8cecec6bd5b566a2bcff597",
+        "bytes": 143704
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}
