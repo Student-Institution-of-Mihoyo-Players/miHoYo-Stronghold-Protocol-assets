@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-mortenax-blade",
+  "version": "1.0.0",
+  "name": "HSR · Mortenax Blade",
+  "class": "script",
+  "mediaDigest": "e406d61e8eb11ceb432e1fc4de7aeb0b8467a670ed77374010cdd93679dfc4d4",
+  "formal": {
+    "count": 7,
+    "bytes": 606144,
+    "files": {
+      "assets/art/mortenax-blade/avatar.webp": {
+        "sha256": "fa0ba24f590caac5a6375c9d311325cd4a08b0867025b77ba75533f274279190",
+        "bytes": 21778
+      },
+      "assets/art/mortenax-blade/illust.webp": {
+        "sha256": "9b0984eea407e181af45b8ff89a38f16b6d85324ba4d3bc60182a166f7411966",
+        "bytes": 288010
+      },
+      "assets/art/mortenax-blade/portrait.webp": {
+        "sha256": "ce7a375bf53dee9017321e38060e028b0514da2652adb841ca0b1d8bf109ead5",
+        "bytes": 97196
+      },
+      "assets/art/mortenax-blade/skill.png": {
+        "sha256": "3c0671d38e995a857f4cbbb2e20813a107ac811fa49b5f6c29196deb58adca77",
+        "bytes": 15907
+      },
+      "assets/spine/mortenax-blade/mortenax-blade.atlas": {
+        "sha256": "127a659b8861ac5c7bc29bed61bcdb2b940d9c833263ac7187155da394740671",
+        "bytes": 107
+      },
+      "assets/spine/mortenax-blade/mortenax-blade.png": {
+        "sha256": "6c076e4315eb8a5c40586792c787814784845a0e87b569852317942140eddafc",
+        "bytes": 172324
+      },
+      "assets/spine/mortenax-blade/mortenax-blade.skel": {
+        "sha256": "ec1bd99915960f0c091ad630425d36a43527b9292c4ff898434e4cb894471bbf",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

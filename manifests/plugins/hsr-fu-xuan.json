@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-fu-xuan",
+  "version": "1.0.0",
+  "name": "HSR · Fu Xuan",
+  "class": "script",
+  "mediaDigest": "7d78c02907028cfa6de4fdace9848f3cd12da95f1d366c43d882a179ad7af55b",
+  "formal": {
+    "count": 7,
+    "bytes": 859636,
+    "files": {
+      "assets/art/fu-xuan/avatar.webp": {
+        "sha256": "822d628fe47d72f6fd1102b781468a15955389dd8d41e7bbfd61283fa9a23b39",
+        "bytes": 23460
+      },
+      "assets/art/fu-xuan/illust.webp": {
+        "sha256": "6445e6eaf2ecdd5665a0408c9d6039d8474e9e025a3b9e53c0b8d0d2b81894ee",
+        "bytes": 143900
+      },
+      "assets/art/fu-xuan/portrait.webp": {
+        "sha256": "917d49946a71695ab432642b50ba561513626aacfa5039eab38287488dc797d6",
+        "bytes": 104832
+      },
+      "assets/art/fu-xuan/skill.png": {
+        "sha256": "b748e9e844b7451c768b72a6102f8bbe640a2bdfca516c2e978862def4aff496",
+        "bytes": 20675
+      },
+      "assets/spine/fu-xuan/fu-xuan.atlas": {
+        "sha256": "4e89cfad6c3979b6f493e506378ef6c6f14724890995bd8420745f795854419d",
+        "bytes": 2349
+      },
+      "assets/spine/fu-xuan/fu-xuan.png": {
+        "sha256": "49c89985d047bcce27c75c9b4a127fe6dcbb272e62c7927185d35cf1cab37c57",
+        "bytes": 310512
+      },
+      "assets/spine/fu-xuan/fu-xuan.skel": {
+        "sha256": "86d21072db96a6dea8e940ed08f05292b7db88f4725d418d52c0e3e4343c2245",
+        "bytes": 253908
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

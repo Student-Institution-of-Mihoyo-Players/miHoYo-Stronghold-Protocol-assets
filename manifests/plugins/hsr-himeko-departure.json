@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-himeko-departure",
+  "version": "1.0.0",
+  "name": "HSR · Himeko • Nova",
+  "class": "script",
+  "mediaDigest": "b7c6d75664eb14977c9e311457fbca685439b02a5f73fb5d4c8a44e4d50bec6a",
+  "formal": {
+    "count": 7,
+    "bytes": 539616,
+    "files": {
+      "assets/art/himeko-departure/avatar.webp": {
+        "sha256": "96ce34923d7b2321f8b856fe37e2eacf9ca3affafe386c2632f8bb7e83483b5c",
+        "bytes": 21600
+      },
+      "assets/art/himeko-departure/illust.webp": {
+        "sha256": "31a0b8014c1db31d9a327269d5af8bab380e91198ad05f85a1281158f2e8612e",
+        "bytes": 210132
+      },
+      "assets/art/himeko-departure/portrait.webp": {
+        "sha256": "9d5a563673e21dd525e6bc83f8960b624eedf6a2c842e5d60a0eeb327ad4a7c0",
+        "bytes": 97114
+      },
+      "assets/art/himeko-departure/skill.png": {
+        "sha256": "d34a8b622ac69e53318ac679599a3b1ad0d2e5f0fe9547ba892b03a9b825c069",
+        "bytes": 18913
+      },
+      "assets/spine/himeko-departure/himeko-departure.atlas": {
+        "sha256": "db0338f50ce077a5a8a00291b50abf7cdae9b312a452afabe4aa99217e27601d",
+        "bytes": 109
+      },
+      "assets/spine/himeko-departure/himeko-departure.png": {
+        "sha256": "c9bf288e369473ad7e09ddff5aed9181b3d7ad8b2ca8532ae8344e5fa355cdeb",
+        "bytes": 180926
+      },
+      "assets/spine/himeko-departure/himeko-departure.skel": {
+        "sha256": "d7641a01ca98d4683fa0338af2380a1f63c7e97d3c837753381cb43e85d3adb2",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

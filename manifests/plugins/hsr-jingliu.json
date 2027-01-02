@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-jingliu",
+  "version": "1.0.0",
+  "name": "HSR · Jingliu",
+  "class": "script",
+  "mediaDigest": "425a6a92b88882d0451d17d56df8bb9f5b9e88d6105f4df0a894ca7fae592515",
+  "formal": {
+    "count": 7,
+    "bytes": 692618,
+    "files": {
+      "assets/art/jingliu/avatar.webp": {
+        "sha256": "624ea87ae5ed0dc805a8486267cc3e21f08b2c7314acc23ed54143635ade2d67",
+        "bytes": 22676
+      },
+      "assets/art/jingliu/illust.webp": {
+        "sha256": "9bb58414b79c961c65726fbf13b51359583a3c125cead0178ec4b248af94025b",
+        "bytes": 129992
+      },
+      "assets/art/jingliu/portrait.webp": {
+        "sha256": "859e87e5e8b7552945a635ce717945446b667f87ba3b5dcc72a4da1c7024da87",
+        "bytes": 99604
+      },
+      "assets/art/jingliu/skill.png": {
+        "sha256": "4588a89a6bcf99d97c09a6bd8974f4be874f859fbbbaf78dcbcaf93d5833ab79",
+        "bytes": 23458
+      },
+      "assets/spine/jingliu/jingliu.atlas": {
+        "sha256": "4ab76b2bc1aacf17439b8c8b068e396ef778a14dae797dcef0ed222b7f686909",
+        "bytes": 2356
+      },
+      "assets/spine/jingliu/jingliu.png": {
+        "sha256": "ff70d0e37e948501a384fa19152d67852202629e911a5e2d87d81ea382efe8c4",
+        "bytes": 229487
+      },
+      "assets/spine/jingliu/jingliu.skel": {
+        "sha256": "730501b03291c2a896dc5549a72ee78278abc14ff5d6b4b43e799ca5175946bc",
+        "bytes": 185045
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

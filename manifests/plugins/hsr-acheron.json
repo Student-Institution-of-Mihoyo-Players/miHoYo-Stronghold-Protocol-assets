@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-acheron",
+  "version": "1.0.0",
+  "name": "HSR · Acheron",
+  "class": "script",
+  "mediaDigest": "ef3d55e81409182ccab84f1b52bd81374f88381fca0159fe7e6468d0eabb0718",
+  "formal": {
+    "count": 7,
+    "bytes": 980527,
+    "files": {
+      "assets/art/acheron/avatar.webp": {
+        "sha256": "04dda3b131a6352c70e3608cfe8ee4f804823263d21ba6a38de30c7b3b24ff4b",
+        "bytes": 15100
+      },
+      "assets/art/acheron/illust.webp": {
+        "sha256": "3da0d1fe90b37dcf66b22999e3e8a635c5e40169741565e46f391b887ba257a2",
+        "bytes": 181494
+      },
+      "assets/art/acheron/portrait.webp": {
+        "sha256": "f20b5769d1d412195bd85d9b1c2e5a0d2fb0a7ebfa77d64c8b9d7fa7315818fb",
+        "bytes": 104582
+      },
+      "assets/art/acheron/skill.png": {
+        "sha256": "762f42741a219f4100d1b6043ab70e5463732c4d8f5004473c8274d65470e777",
+        "bytes": 17344
+      },
+      "assets/spine/acheron/acheron.atlas": {
+        "sha256": "cc7b4c17e26c597d6e35b6102f0974f0e435c11ae09d459b8b981055163ec529",
+        "bytes": 2491
+      },
+      "assets/spine/acheron/acheron.png": {
+        "sha256": "749aa237b3d38420231e4044df7069928092558f54bd682442dfcc4b72e401f8",
+        "bytes": 315494
+      },
+      "assets/spine/acheron/acheron.skel": {
+        "sha256": "e0cb194412bb0a4787b112d1588489e06b439b43ad7e9551f14b99b17cc85fbf",
+        "bytes": 344022
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

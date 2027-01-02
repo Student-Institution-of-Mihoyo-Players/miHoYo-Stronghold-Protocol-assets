@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-the-herta",
+  "version": "1.0.0",
+  "name": "HSR · The Herta",
+  "class": "script",
+  "mediaDigest": "55ae73592df8096d4711ebd9d441853a351d47fecd1fe58a920a1dbec795ea16",
+  "formal": {
+    "count": 7,
+    "bytes": 1153362,
+    "files": {
+      "assets/art/the-herta/avatar.webp": {
+        "sha256": "9554a621f451886f4337f3c794a6ade36ce4599bcd7d1b43a209b102eff262a3",
+        "bytes": 20256
+      },
+      "assets/art/the-herta/illust.webp": {
+        "sha256": "6f0c8178b6a0093111b4eb6064abbd8c300d4bbd23593002486319def3d528eb",
+        "bytes": 168002
+      },
+      "assets/art/the-herta/portrait.webp": {
+        "sha256": "1518d03b666121921359923a802d11859c9517563bde8b2a660bd0c836c351e3",
+        "bytes": 90844
+      },
+      "assets/art/the-herta/skill.png": {
+        "sha256": "6c03fbd73618175438760998f26005f62fb1b5d358c8ce6a9eca1183c5bedba2",
+        "bytes": 14941
+      },
+      "assets/spine/the-herta/the-herta.atlas": {
+        "sha256": "3e2aa067b69feda17b70397940a04003ea70b8ece2649c32024157be35a7e7eb",
+        "bytes": 3019
+      },
+      "assets/spine/the-herta/the-herta.png": {
+        "sha256": "a52b3f86acceda740e12ee9e5ec7d27daa357e59a1fdb09b413c6469c6516f1e",
+        "bytes": 460472
+      },
+      "assets/spine/the-herta/the-herta.skel": {
+        "sha256": "d037d67f678c5e0b05d4413ddfdfb7ac79e013b5f0606e1b0be17d3558e02739",
+        "bytes": 395828
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}
