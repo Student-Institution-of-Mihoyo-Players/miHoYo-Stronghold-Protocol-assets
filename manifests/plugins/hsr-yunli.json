@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-yunli",
+  "version": "1.0.0",
+  "name": "HSR · Yunli",
+  "class": "script",
+  "mediaDigest": "fbe94a78aad30e920d41b4514d7d40f761e46c00ceb46afb92e5f37da05fd156",
+  "formal": {
+    "count": 7,
+    "bytes": 980438,
+    "files": {
+      "assets/art/yunli/avatar.webp": {
+        "sha256": "0370d9d2b0c2111e6b540725385067054ad271c9ad83f6b3c2fcc288370dd3bc",
+        "bytes": 21524
+      },
+      "assets/art/yunli/illust.webp": {
+        "sha256": "89a27a897c1657bc6405002e110c2e27aadca5cb8c353bea41a2feaa8e47810d",
+        "bytes": 192772
+      },
+      "assets/art/yunli/portrait.webp": {
+        "sha256": "97d6e3943fb6d8258f1f2d14c8b9848c313c023e39243ea8d76203a844f1cbe4",
+        "bytes": 105744
+      },
+      "assets/art/yunli/skill.png": {
+        "sha256": "96baaa5533e375c5056a2c31b03b27f3f6d2de5577f8824c21f9a20dd2580534",
+        "bytes": 18721
+      },
+      "assets/spine/yunli/yunli.atlas": {
+        "sha256": "02973d279c88ef0dfe442db02ad780054e69269ac90569d75427b00a34c2c5ff",
+        "bytes": 2687
+      },
+      "assets/spine/yunli/yunli.png": {
+        "sha256": "16bfa6373ce4b98bbe81b931ccf209f4df1bc8b4229decdb2afa227631af950f",
+        "bytes": 333011
+      },
+      "assets/spine/yunli/yunli.skel": {
+        "sha256": "0ef2e027c653e27a667cf536b41ed44b3abc5e22f38f6bd2736d0d664da90963",
+        "bytes": 305979
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

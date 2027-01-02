@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-waveflair-aventurine",
+  "version": "1.0.0",
+  "name": "HSR · Aventurine • Waveflair",
+  "class": "script",
+  "mediaDigest": "3d8e270caa2d41ced9cd706637a448ec5e5b09305b69270c921fbd2d3e8ef05c",
+  "formal": {
+    "count": 7,
+    "bytes": 496382,
+    "files": {
+      "assets/art/waveflair-aventurine/avatar.webp": {
+        "sha256": "86f2259bf5f4d3c87eacda0bd6099026fb747e239bc245a465ae4e6989aa5003",
+        "bytes": 23996
+      },
+      "assets/art/waveflair-aventurine/illust.webp": {
+        "sha256": "6ce56298235ccebdaa5d288a9f7d026ac4146b3e1f2c0e0568ea1f183c19887b",
+        "bytes": 173272
+      },
+      "assets/art/waveflair-aventurine/portrait.webp": {
+        "sha256": "c24e869f8c9b8bc9496120ef53479bf3f0b4585e188d66380de887684fe71d12",
+        "bytes": 83948
+      },
+      "assets/art/waveflair-aventurine/skill.png": {
+        "sha256": "12cb70ef5bcb1d9864aa9fd9ade9b7cc21b9fa1517b9eb2d157f62ebdf1efd47",
+        "bytes": 15620
+      },
+      "assets/spine/waveflair-aventurine/waveflair-aventurine.atlas": {
+        "sha256": "a9366c5f52abaaaa4123bbb96707eae9767df6ce783f8f4c7e1f055fde2db867",
+        "bytes": 113
+      },
+      "assets/spine/waveflair-aventurine/waveflair-aventurine.png": {
+        "sha256": "77262faa53366c566e806fb56ff95fc3e0d7b95dfaedc0eb9dfc62f1e5c590bb",
+        "bytes": 188611
+      },
+      "assets/spine/waveflair-aventurine/waveflair-aventurine.skel": {
+        "sha256": "0321ebc2fc09bd845098eb5200e1a7a6c1ff1b8ddc6432b6fae65b8c129d2093",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "currency-roster-test",
-  "version": "1.4.0",
+  "version": "1.7.0",
   "name": "Currency Protocol Roster Test",
   "class": "content",
   "mediaDigest": "94bd62add3962c03009b5b07c10a51910d6984e978b07ea959ad58f4456c5f6f",

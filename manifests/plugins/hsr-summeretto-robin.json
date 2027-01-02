@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-summeretto-robin",
+  "version": "1.0.0",
+  "name": "HSR · Robin • Summeretto",
+  "class": "script",
+  "mediaDigest": "d1ee61142721c574c27070cdb5b4bf4ca9dfc180b0c8332aba01d5fac69c1811",
+  "formal": {
+    "count": 8,
+    "bytes": 553523,
+    "files": {
+      "assets/art/summeretto-robin/avatar.webp": {
+        "sha256": "787f8269fe543269cf2cd79345dcf8ec47116c1f140bd520aff04bb14ba1959e",
+        "bytes": 26908
+      },
+      "assets/art/summeretto-robin/illust.webp": {
+        "sha256": "12d1c5a9fd606b7e2f557e11c3f47214edb0e5eb420ee0388bb90b1fd8816f2c",
+        "bytes": 209900
+      },
+      "assets/art/summeretto-robin/musician.webp": {
+        "sha256": "bb378eb4178c5b9277bfcfaf3dcd163431820659e77295574fcfd36e7ea35b7b",
+        "bytes": 28688
+      },
+      "assets/art/summeretto-robin/portrait.webp": {
+        "sha256": "f4f853cb9f7e493210483a58a3aedba73b742806c3a392894d5e28efd2c2670c",
+        "bytes": 113386
+      },
+      "assets/art/summeretto-robin/skill.png": {
+        "sha256": "d0206ed326a993f96794475f1a8a540c86e0c70189b8861cfc1b66d70a66b75a",
+        "bytes": 16095
+      },
+      "assets/spine/summeretto-robin/summeretto-robin.atlas": {
+        "sha256": "b13fdf403cdf9b8e5156dd42ba037c1f7bd7fd83e1870a4d256b3ff508eca555",
+        "bytes": 109
+      },
+      "assets/spine/summeretto-robin/summeretto-robin.png": {
+        "sha256": "d0dfec76ff61d19c63d4d0245015c589e4620f2d5795b2dad968e45acca429d8",
+        "bytes": 147615
+      },
+      "assets/spine/summeretto-robin/summeretto-robin.skel": {
+        "sha256": "30fe6458e1e1a06e32a8f89486b8fd53d6fdc304301fd812064d51c2b9cc8817",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

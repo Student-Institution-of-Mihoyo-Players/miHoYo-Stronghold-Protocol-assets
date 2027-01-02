@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-serval",
+  "version": "1.0.0",
+  "name": "HSR · Serval",
+  "class": "script",
+  "mediaDigest": "bc4750b3711597dbf559d4b015dd89fcf5139426d6eae374a29595cfc3394183",
+  "formal": {
+    "count": 7,
+    "bytes": 921469,
+    "files": {
+      "assets/art/serval/avatar.webp": {
+        "sha256": "5ad7e2e54138e3a1c907923e201694ca67b653807d5053c2403f4588b3ae5bcf",
+        "bytes": 19812
+      },
+      "assets/art/serval/illust.webp": {
+        "sha256": "2d7ada970a8339aa58e6758d3c3d482c355a3f095cf5eff9e24a5199118774d2",
+        "bytes": 180314
+      },
+      "assets/art/serval/portrait.webp": {
+        "sha256": "a7e74f82f7d2ae1f1ead22e7667c51b57b0f4c690dc35a942c02d63f2afe0fdd",
+        "bytes": 80132
+      },
+      "assets/art/serval/skill.png": {
+        "sha256": "b856fe3cc22411efa3bb31105da345793aee37f3bc8f67df447af576486926f7",
+        "bytes": 13537
+      },
+      "assets/spine/serval/serval.atlas": {
+        "sha256": "1a86f1db89b08652f39f935cb04a664311b3ce64267ae0194257b302696cee48",
+        "bytes": 100
+      },
+      "assets/spine/serval/serval.png": {
+        "sha256": "f5afe8353f193e3e27bd4577d49d564714e8debadc6944e9f45bc54984c38d8c",
+        "bytes": 616752
+      },
+      "assets/spine/serval/serval.skel": {
+        "sha256": "d2e0057b669cc5a45870ff4f1be72d4a25e56f823ad621060ef553e0cb052ff9",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

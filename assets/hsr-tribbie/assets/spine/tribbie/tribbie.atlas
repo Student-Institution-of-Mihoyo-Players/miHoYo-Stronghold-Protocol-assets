@@ -1,0 +1,192 @@
+tribbie.png
+size:677,707
+filter:Linear,Linear
+1R chi
+bounds:530,553,47,58
+offsets:0,0,47,58
+1L chi
+bounds:304,553,83,66
+offsets:0,0,83,66
+1R arm
+bounds:610,553,31,54
+offsets:0,0,31,54
+1h hair
+bounds:0,0,261,219
+offsets:0,0,262,219
+1R bian
+bounds:494,431,67,73
+offsets:0,0,67,73
+1B hu2
+bounds:380,221,102,136
+offsets:0,0,102,136
+1B hu
+bounds:506,625,35,37
+offsets:0,0,35,37
+1R hand
+bounds:260,680,32,17
+offsets:0,0,32,17
+1R forearm
+bounds:133,625,41,50
+offsets:0,0,41,50
+1h qun
+bounds:0,625,131,53
+offsets:0,0,131,53
+追加/77body bo2
+bounds:415,680,10,10
+offsets:0,0,10,10
+1 body
+bounds:105,431,131,112
+offsets:0,0,131,112
+1L arm hu2
+bounds:0,680,30,27
+offsets:0,0,30,27
+1L arm
+bounds:579,553,29,56
+offsets:0,0,29,56
+1L forearm y2
+bounds:149,680,39,23
+offsets:0,0,39,23
+1L forearm
+bounds:209,680,32,18
+offsets:0,0,32,18
+1L forearm y
+bounds:389,553,50,62
+offsets:0,0,50,62
+追加/77suo
+bounds:631,625,28,33
+offsets:0,0,28,33
+追加/77R bo yi
+bounds:32,680,23,27
+offsets:0,0,23,27
+追加/77L bo yi
+bounds:571,625,58,33
+offsets:0,0,58,33
+追加/77R zhu
+bounds:427,680,7,9
+offsets:0,0,7,9
+追加/77L zhu
+bounds:340,680,10,14
+offsets:0,0,10,14
+追加/77body bo
+bounds:57,680,58,26
+offsets:1,0,59,26
+1L arm hu
+bounds:415,625,45,38
+offsets:0,0,45,38
+1R x hair
+bounds:563,431,30,73
+offsets:0,0,30,73
+1L x hair
+bounds:441,553,44,62
+offsets:0,0,44,62
+1R white
+bounds:380,625,33,39
+offsets:0,0,33,39
+1L white
+bounds:176,625,49,42
+offsets:0,0,49,42
+1R ball
+bounds:543,625,26,37
+offsets:0,0,26,37
+1L ball
+bounds:342,625,36,40
+offsets:0,0,36,40
+1R ball g
+bounds:484,680,6,5
+offsets:0,0,6,5
+1L ball g
+bounds:474,680,8,5
+offsets:0,0,8,5
+1R ball lig
+bounds:243,680,15,18
+offsets:0,0,15,18
+1L ball lig
+bounds:190,680,17,18
+offsets:0,0,17,18
+face2
+bounds:484,221,154,136
+offsets:0,0,154,145
+face sd
+bounds:118,221,154,140
+offsets:0,0,154,140
+ear
+bounds:227,625,48,42
+offsets:0,0,48,42
+1R di
+bounds:294,680,15,15
+offsets:1,0,16,15
+1L di
+bounds:311,680,27,14
+offsets:0,0,30,14
+1R low
+bounds:492,680,6,5
+offsets:0,0,6,5
+1L low
+bounds:500,680,7,4
+offsets:0,0,7,4
+1R lid2
+bounds:462,625,42,38
+offsets:0,0,42,38
+1L lid2
+bounds:277,625,63,41
+offsets:0,0,63,41
+1R lid
+bounds:436,680,13,8
+offsets:0,0,13,8
+1L lid
+bounds:451,680,21,7
+offsets:0,0,21,7
+1R brow
+bounds:352,680,26,11
+offsets:0,0,26,11
+1L brow
+bounds:380,680,33,10
+offsets:0,0,33,10
+1 mouth
+bounds:509,680,19,3
+offsets:0,0,19,3
+1nose
+bounds:530,680,2,3
+offsets:0,0,2,3
+1hair1
+bounds:274,221,104,137
+offsets:0,0,104,137
+1Lhair1
+bounds:263,0,178,214
+offsets:0,0,178,214
+1Rhair3
+bounds:0,431,103,120
+offsets:0,0,103,120
+tou/99R hair2
+bounds:443,0,120,213
+offsets:0,0,120,213
+1Rhair2
+bounds:0,221,116,208
+offsets:0,0,116,208
+1Rhair1
+bounds:361,431,64,104
+offsets:0,0,64,104
+1head shi
+bounds:0,553,181,70
+offsets:0,0,181,70
+1head flo
+bounds:238,431,121,112
+offsets:0,0,121,112
+part-0-1L leg2 shi
+bounds:117,680,14,24
+offsets:0,0,14,24
+part-1-1R leg2 shi
+bounds:133,680,14,24
+offsets:0,0,14,24
+part-2-back thigh
+bounds:183,553,63,68
+offsets:16,16,95,100
+part-3-1L leg2
+bounds:248,553,54,68
+offsets:0,0,54,73
+part-4-front thigh
+bounds:427,431,65,85
+offsets:16,16,97,117
+part-5-1R leg2
+bounds:487,553,41,60
+offsets:1,0,42,71

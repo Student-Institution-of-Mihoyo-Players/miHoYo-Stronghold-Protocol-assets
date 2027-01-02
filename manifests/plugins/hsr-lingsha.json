@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-lingsha",
+  "version": "1.0.0",
+  "name": "HSR · Lingsha",
+  "class": "script",
+  "mediaDigest": "a43615cacc4cf70476ead2bab3ed8c60dfd3c2f9c6df7681b414edfc7021741e",
+  "formal": {
+    "count": 8,
+    "bytes": 905427,
+    "files": {
+      "assets/art/lingsha/avatar.webp": {
+        "sha256": "8146a0ca0564c358b87b12cfb6029e504787642513cffee90a3295a563882472",
+        "bytes": 21030
+      },
+      "assets/art/lingsha/fuyuan.png": {
+        "sha256": "369ebbd4561b0da5f21eb2ecf87bb170d159a1396c0f5b8dbb6ff7b7eb4e9c29",
+        "bytes": 14045
+      },
+      "assets/art/lingsha/illust.webp": {
+        "sha256": "4bf00d0e92feeafbfadb3346bc77caa953fda536edeb9916f211b276b6a684f3",
+        "bytes": 164984
+      },
+      "assets/art/lingsha/portrait.webp": {
+        "sha256": "1a1aef639d9d4b19e501e94b25a6853da063ab53b58018d05320c09db05ccb49",
+        "bytes": 89408
+      },
+      "assets/art/lingsha/skill.png": {
+        "sha256": "87b2b35ec0d635f01638132bf597d14d004adf7ab2c1292d7edb4abe243c910d",
+        "bytes": 16631
+      },
+      "assets/spine/lingsha/lingsha.atlas": {
+        "sha256": "a7efaa23fee5c1a7b8628e3c53315302b6d976da307814be0dff5e2c76b4c986",
+        "bytes": 2722
+      },
+      "assets/spine/lingsha/lingsha.png": {
+        "sha256": "3744fe80913d8e5ab450037b842ec4b32d95c7b9de0f6df7e27acc948cb1854e",
+        "bytes": 289693
+      },
+      "assets/spine/lingsha/lingsha.skel": {
+        "sha256": "271316985545ffafab3678e8993c1f985590168a5ae64f0ef4b15cabdd4c04b7",
+        "bytes": 306914
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

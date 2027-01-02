@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-tribbie",
+  "version": "1.0.0",
+  "name": "HSR · Tribbie",
+  "class": "script",
+  "mediaDigest": "cd0da3cbdc574e529bd09fc483dfc68f56eeb9ad71a96c33b6c923a88477a76d",
+  "formal": {
+    "count": 7,
+    "bytes": 766507,
+    "files": {
+      "assets/art/tribbie/avatar.webp": {
+        "sha256": "59077ba96943d13b0602146a3360d11d50b3ee3e2145959f8c169cf7ebf6048d",
+        "bytes": 20384
+      },
+      "assets/art/tribbie/illust.webp": {
+        "sha256": "e23ef18138390413266c18293d73934e1a555c8d739203a7728412400ec3d436",
+        "bytes": 153560
+      },
+      "assets/art/tribbie/portrait.webp": {
+        "sha256": "6762577a5d0519c7f822b6156e5e4dc7e765a4ddfeb0d22890ebaf72ab4659de",
+        "bytes": 83022
+      },
+      "assets/art/tribbie/skill.png": {
+        "sha256": "26c093c921281ca608d42021d15ab0facdf03a5b8e30e61b0c42dfbcd8f47de7",
+        "bytes": 15137
+      },
+      "assets/spine/tribbie/tribbie.atlas": {
+        "sha256": "c339574b8ec58d2bac263c93074d0bc25309627112ba63b6f349a54e384e2fd8",
+        "bytes": 3150
+      },
+      "assets/spine/tribbie/tribbie.png": {
+        "sha256": "bb4478244449c4f78d9d745261e78424082501da3e2caae9aa4489a4648b10ec",
+        "bytes": 232074
+      },
+      "assets/spine/tribbie/tribbie.skel": {
+        "sha256": "f5fb67ec6c64c869e2d9b8a0c3d8d710315be37d14a7c2448e2e29b22fcb7a27",
+        "bytes": 259180
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

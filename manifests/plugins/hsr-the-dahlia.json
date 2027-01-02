@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-the-dahlia",
+  "version": "1.0.0",
+  "name": "HSR · The Dahlia",
+  "class": "script",
+  "mediaDigest": "9a22876172edfbdb1e7bdacadbd33a16b29bd7514317238aa79e3c9963819941",
+  "formal": {
+    "count": 7,
+    "bytes": 1435486,
+    "files": {
+      "assets/art/the-dahlia/avatar.webp": {
+        "sha256": "2d230b2f0623ed80435dac7531bdc6c8fedf57061580196c430e292d9abc2c3f",
+        "bytes": 20078
+      },
+      "assets/art/the-dahlia/illust.webp": {
+        "sha256": "4c4b589b92435e012ce1987b6415f7d62964685c9c25912d120eb5935dae31ff",
+        "bytes": 149176
+      },
+      "assets/art/the-dahlia/portrait.webp": {
+        "sha256": "78f0a2d01949f1575ca025f4dd7f2e4c2761b757697b1cb5ba8e9c5294fbbd6e",
+        "bytes": 96938
+      },
+      "assets/art/the-dahlia/skill.png": {
+        "sha256": "60da4fa3ea19ad13b6734c2e4395eb21dc64d3373d98fbf34b8889da69c9822c",
+        "bytes": 14852
+      },
+      "assets/spine/the-dahlia/the-dahlia.atlas": {
+        "sha256": "1e27d0ffd7749931e79a43bb0310015247bc59830433ae2ebd353720b2707f2d",
+        "bytes": 4925
+      },
+      "assets/spine/the-dahlia/the-dahlia.png": {
+        "sha256": "3d1c4665dafc9b1fdd2f0b94190868fc0bb7259ac5e015a8696f51cf13e2ff50",
+        "bytes": 586827
+      },
+      "assets/spine/the-dahlia/the-dahlia.skel": {
+        "sha256": "70ef453df735fff0968a52f3f4aac6a7e708ead6c06630c467e9be19489f40bd",
+        "bytes": 562690
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}
