@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-pearl",
+  "version": "1.0.0",
+  "name": "HSR · Pearl",
+  "class": "script",
+  "mediaDigest": "c6590cbde582dc20c775e100451efa0f4da7c254b4be6d7538f11a127dba2d7d",
+  "formal": {
+    "count": 7,
+    "bytes": 627981,
+    "files": {
+      "assets/art/pearl/avatar.webp": {
+        "sha256": "3941d4803bf4f55d2e4e5f39be31966f321d4099bde227bcf15c7f7031a2ea5b",
+        "bytes": 26234
+      },
+      "assets/art/pearl/illust.webp": {
+        "sha256": "9d5ee5e25cd1699b010764128d8c85e251bee1db520ace82c1205522084336f2",
+        "bytes": 298176
+      },
+      "assets/art/pearl/portrait.webp": {
+        "sha256": "65da0857dca1d7ab55fa258a56d589f283cb902d5304a83a7a4889d1f6217a0c",
+        "bytes": 114540
+      },
+      "assets/art/pearl/skill.png": {
+        "sha256": "d2d05e55632f48d112a67cf69d7aeff82093a066ee1a2357b7de89987ef2ed1b",
+        "bytes": 14561
+      },
+      "assets/spine/pearl/pearl.atlas": {
+        "sha256": "7f832aa7db03ff11102410952868e4830764b2fe0c6593b8a61c46b06f490eee",
+        "bytes": 98
+      },
+      "assets/spine/pearl/pearl.png": {
+        "sha256": "6d573353fa26060317462b94be10f5f105c9dcc255b3de63a034dd01c4ec413a",
+        "bytes": 163550
+      },
+      "assets/spine/pearl/pearl.skel": {
+        "sha256": "6a5433c3bfdabba509d987583b39bb5a44bf1b2f36389d4b2f187e0b4256a905",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}
