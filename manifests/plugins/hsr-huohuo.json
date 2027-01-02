@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-huohuo",
+  "version": "1.0.0",
+  "name": "HSR · Huohuo",
+  "class": "script",
+  "mediaDigest": "3953d4cf5b19f3c804989e87a72f83d0e366c9bf7e29c8292b3a499ff5895932",
+  "formal": {
+    "count": 7,
+    "bytes": 968565,
+    "files": {
+      "assets/art/huohuo/avatar.webp": {
+        "sha256": "7898d01ed0e9f5e309915310286ac00ef418523469b4cb04d55dca9a157d83cb",
+        "bytes": 18728
+      },
+      "assets/art/huohuo/illust.webp": {
+        "sha256": "097c93ba0baeac1ee6b800da29edcf53be8daa18fa730eb5ff881500d57765fa",
+        "bytes": 138476
+      },
+      "assets/art/huohuo/portrait.webp": {
+        "sha256": "f5337d89451a45b41cd8c61b031a573b30dfffd78464c7e316c6dd2117737b10",
+        "bytes": 84994
+      },
+      "assets/art/huohuo/skill.png": {
+        "sha256": "8a1c148777693cc2b7e088f9ecccf08144ec195f8657e77596b9a4582c5c054d",
+        "bytes": 15615
+      },
+      "assets/spine/huohuo/huohuo.atlas": {
+        "sha256": "9ece2d0510fcf93afad7f24bfafe6a4aca36ffbc0a0d9917633c58a79c35a7e8",
+        "bytes": 3008
+      },
+      "assets/spine/huohuo/huohuo.png": {
+        "sha256": "5930c070339d350e455d98b553e17a9c8b6f4c05fd2f05540b163ae025d46831",
+        "bytes": 346024
+      },
+      "assets/spine/huohuo/huohuo.skel": {
+        "sha256": "91ea7f827c93e22c28bba7b34280cfc6f11b03b995006882c5ad67530934be19",
+        "bytes": 361720
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-rappa",
+  "version": "1.0.0",
+  "name": "HSR · Rappa",
+  "class": "script",
+  "mediaDigest": "211dc80f54ec4afe3ca967a32a3119ac1dd761adf475ecf8cec985d0713453c6",
+  "formal": {
+    "count": 7,
+    "bytes": 885522,
+    "files": {
+      "assets/art/rappa/avatar.webp": {
+        "sha256": "f9e049514d1f85cac5642b3258daa9b1ad6c4c5af8a74da39881799f86c9983e",
+        "bytes": 20422
+      },
+      "assets/art/rappa/illust.webp": {
+        "sha256": "16ba7a97d0983b5b596d7076602ce387abab9743b2cff561a2702b9cd7c78c4f",
+        "bytes": 272278
+      },
+      "assets/art/rappa/portrait.webp": {
+        "sha256": "f1f91ef6901f71d7a08808f8cae050fec0503a0741716d318db2282fde67770a",
+        "bytes": 91810
+      },
+      "assets/art/rappa/skill.png": {
+        "sha256": "9cff0d72d73b350903138737d7ca03f3e4845323f96000d93c0b2ae6590ea682",
+        "bytes": 16999
+      },
+      "assets/spine/rappa/rappa.atlas": {
+        "sha256": "c9a3399a988cd85fb3f5f4d91f18eaa494d9b67a9eb2c4727483e768ffdd51c8",
+        "bytes": 2168
+      },
+      "assets/spine/rappa/rappa.png": {
+        "sha256": "6464b3cd66f5c683af7202c71a8b04fd459e47707b34883f9c8671a0d9f0465b",
+        "bytes": 245411
+      },
+      "assets/spine/rappa/rappa.skel": {
+        "sha256": "049a1bdac6608cdbee670f2b1d93ff731cf1805961c072f92710843105928d83",
+        "bytes": 236434
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

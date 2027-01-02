@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-cyrene",
+  "version": "1.0.0",
+  "name": "HSR · Cyrene",
+  "class": "script",
+  "mediaDigest": "d8cc4afbcf170191c7eec5d06fff0ddbe0f77cc7a96d1ea1155674ea20e4997f",
+  "formal": {
+    "count": 7,
+    "bytes": 1596992,
+    "files": {
+      "assets/art/cyrene/avatar.webp": {
+        "sha256": "d7b05df75d882c305e9d9bacb05661cc2a23b083be1ec277380e34f30bcc8bfc",
+        "bytes": 13416
+      },
+      "assets/art/cyrene/illust.webp": {
+        "sha256": "5c89e38abd71b333019a601b096c745d4026f59baf844240537227184df957f4",
+        "bytes": 237030
+      },
+      "assets/art/cyrene/portrait.webp": {
+        "sha256": "8a87fe42bdaff8750ac69aa75801d267c04590103cfde13e97bd16d5c62a8840",
+        "bytes": 114936
+      },
+      "assets/art/cyrene/skill.png": {
+        "sha256": "c9075719d93a8a935d39ac813560867d5d49db37894a22b46df206872e95d2f1",
+        "bytes": 15757
+      },
+      "assets/spine/cyrene/cyrene.atlas": {
+        "sha256": "291f244813ba600121ef8e795619eabdbf2ce9696c05d37cbc809c83ad857eb9",
+        "bytes": 4056
+      },
+      "assets/spine/cyrene/cyrene.png": {
+        "sha256": "3dad61560b2b91bbaaf904abcd3a02d45e6b92d6e84cd41cc3986fde3ec36903",
+        "bytes": 574546
+      },
+      "assets/spine/cyrene/cyrene.skel": {
+        "sha256": "9aef3e1aec610247b6661467c0ab587660744dafe0430927f40ff719fdccc1f6",
+        "bytes": 637251
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

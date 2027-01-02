@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "format": "stronghold-plugin-assets-index",
   "bundleFilename": "miHoYo-Stronghold-Protocol-assets.zip",
-  "bundleSha256": "805f20cdb861b7085fbe87ac3a052dd68ec42f9d265e6067045ac274c8cd5635",
-  "bundleBytes": 147373785,
+  "bundleSha256": "d823729c94e594142abb8785360b2d62ff5c521feecf4634052d1ba4858a1e02",
+  "bundleBytes": 164092415,
   "game": {
     "compatibleGameVersions": ">=0.4.0 <0.5.0",
     "minGameVersion": "0.4.0",
     "pluginApi": 3
   },
   "totals": {
-    "plugins": 34,
-    "formalFiles": 735,
-    "formalBytes": 153990696,
+    "plugins": 56,
+    "formalFiles": 891,
+    "formalBytes": 173147184,
     "archiveFiles": 648,
     "archiveBytes": 204506309
   },
@@ -31,15 +31,27 @@
     },
     {
       "id": "currency-roster-test",
-      "version": "1.3.2",
+      "version": "1.6.0",
       "name": "Currency Protocol Roster Test",
       "manifest": "manifests/plugins/currency-roster-test.json",
-      "package": "currency-roster-test-1.3.2-assets.zip",
+      "package": "currency-roster-test-1.6.0-assets.zip",
       "formalFiles": 192,
       "formalBytes": 26741341,
       "archiveFiles": 18,
       "archiveBytes": 2642821,
       "mediaDigest": "b801584a9f1a89ee2b2ed1413c89c6e134a08b2b59707287eae0b9692d4d45fd"
+    },
+    {
+      "id": "hsr-acheron",
+      "version": "1.0.0",
+      "name": "HSR · Acheron",
+      "manifest": "manifests/plugins/hsr-acheron.json",
+      "package": "hsr-acheron-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 980527,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "ef3d55e81409182ccab84f1b52bd81374f88381fca0159fe7e6468d0eabb0718"
     },
     {
       "id": "hsr-aglaea",
@@ -76,6 +88,18 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "fe841c0b85e8496d3b1f59eac783f5bd45ffc0af8ef92b337187dfd6113855ff"
+    },
+    {
+      "id": "hsr-bailu",
+      "version": "1.0.0",
+      "name": "HSR · Bailu",
+      "manifest": "manifests/plugins/hsr-bailu.json",
+      "package": "hsr-bailu-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 719010,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "8933f9fc8bb782964040ef09abd4794d60432510331f472eca438a3974b65137"
     },
     {
       "id": "hsr-black-swan",
@@ -150,6 +174,30 @@
       "mediaDigest": "0e9c05511e31049c80707e306e8eed81db9ac6685d31a0592906b88eafeac217"
     },
     {
+      "id": "hsr-cyrene",
+      "version": "1.0.0",
+      "name": "HSR · Cyrene",
+      "manifest": "manifests/plugins/hsr-cyrene.json",
+      "package": "hsr-cyrene-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 1596992,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "d8cc4afbcf170191c7eec5d06fff0ddbe0f77cc7a96d1ea1155674ea20e4997f"
+    },
+    {
+      "id": "hsr-evanescia",
+      "version": "1.0.0",
+      "name": "HSR · Evanescia",
+      "manifest": "manifests/plugins/hsr-evanescia.json",
+      "package": "hsr-evanescia-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 916255,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "b783394ee2e6c7d987b8761db4a65d979ce29a09e9f65e15c43558548dc769da"
+    },
+    {
       "id": "hsr-evernight-test",
       "version": "0.1.2",
       "name": "HSR · Evernight",
@@ -186,6 +234,18 @@
       "mediaDigest": "bb3e9760bf9df821f9ec17775290f5470a84deb8fc43461d29055c372ebc103c"
     },
     {
+      "id": "hsr-fu-xuan",
+      "version": "1.0.0",
+      "name": "HSR · Fu Xuan",
+      "manifest": "manifests/plugins/hsr-fu-xuan.json",
+      "package": "hsr-fu-xuan-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 859636,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "7d78c02907028cfa6de4fdace9848f3cd12da95f1d366c43d882a179ad7af55b"
+    },
+    {
       "id": "hsr-fugue",
       "version": "1.0.0",
       "name": "HSR · Fugue",
@@ -208,6 +268,42 @@
       "archiveFiles": 1,
       "archiveBytes": 72310,
       "mediaDigest": "7855a5c612d452c2ab6a8cd03b9501d330d5149f9ba7624160e9000808bb5092"
+    },
+    {
+      "id": "hsr-hanya",
+      "version": "1.0.0",
+      "name": "HSR · Hanya",
+      "manifest": "manifests/plugins/hsr-hanya.json",
+      "package": "hsr-hanya-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 611300,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "923dcc08f03a50081c588fa3327c5a8e09a1a33501075392a4bb043aafcd7bec"
+    },
+    {
+      "id": "hsr-himeko-departure",
+      "version": "1.0.0",
+      "name": "HSR · Himeko • Nova",
+      "manifest": "manifests/plugins/hsr-himeko-departure.json",
+      "package": "hsr-himeko-departure-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 539616,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "b7c6d75664eb14977c9e311457fbca685439b02a5f73fb5d4c8a44e4d50bec6a"
+    },
+    {
+      "id": "hsr-huohuo",
+      "version": "1.0.0",
+      "name": "HSR · Huohuo",
+      "manifest": "manifests/plugins/hsr-huohuo.json",
+      "package": "hsr-huohuo-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 968565,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "3953d4cf5b19f3c804989e87a72f83d0e366c9bf7e29c8292b3a499ff5895932"
     },
     {
       "id": "hsr-hyacine",
@@ -246,6 +342,18 @@
       "mediaDigest": "92428e52226715965e5e9646190f43b8e81fbf3661e7ac646898d63b3e6c326c"
     },
     {
+      "id": "hsr-jiaoqiu",
+      "version": "1.0.0",
+      "name": "HSR · Jiaoqiu",
+      "manifest": "manifests/plugins/hsr-jiaoqiu.json",
+      "package": "hsr-jiaoqiu-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 973794,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "481c2f9af5c13bbcdd34fe39cb74665517730c6ee50d61fc1c0dc684833a134f"
+    },
+    {
       "id": "hsr-jing-yuan",
       "version": "1.0.0",
       "name": "HSR · Jing Yuan",
@@ -256,6 +364,18 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "c70607c74300bc822a0ff438a2d2244be32e4d3cc282e6adbef2d6599350dc30"
+    },
+    {
+      "id": "hsr-jingliu",
+      "version": "1.0.0",
+      "name": "HSR · Jingliu",
+      "manifest": "manifests/plugins/hsr-jingliu.json",
+      "package": "hsr-jingliu-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 692618,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "425a6a92b88882d0451d17d56df8bb9f5b9e88d6105f4df0a894ca7fae592515"
     },
     {
       "id": "hsr-kafka",
@@ -270,6 +390,30 @@
       "mediaDigest": "7f0a82ac223b509e363e0e55de215b8854098f81985023ce067fa565252a2b4d"
     },
     {
+      "id": "hsr-lingsha",
+      "version": "1.0.0",
+      "name": "HSR · Lingsha",
+      "manifest": "manifests/plugins/hsr-lingsha.json",
+      "package": "hsr-lingsha-1.0.0-assets.zip",
+      "formalFiles": 8,
+      "formalBytes": 905427,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "a43615cacc4cf70476ead2bab3ed8c60dfd3c2f9c6df7681b414edfc7021741e"
+    },
+    {
+      "id": "hsr-luocha",
+      "version": "1.0.0",
+      "name": "HSR · Luocha",
+      "manifest": "manifests/plugins/hsr-luocha.json",
+      "package": "hsr-luocha-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 794032,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "752f93e75e7be79c9698875a26d750ed2794c715b40f7c0391d479a64c17aa1a"
+    },
+    {
       "id": "hsr-march-test",
       "version": "1.0.4",
       "name": "HSR · March 7th Test",
@@ -280,6 +424,18 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "ef5239ba9a61ef12738366aeb88deba568d2928160b79d14dc5be6679125374f"
+    },
+    {
+      "id": "hsr-mortenax-blade",
+      "version": "1.0.0",
+      "name": "HSR · Mortenax Blade",
+      "manifest": "manifests/plugins/hsr-mortenax-blade.json",
+      "package": "hsr-mortenax-blade-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 606144,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "e406d61e8eb11ceb432e1fc4de7aeb0b8467a670ed77374010cdd93679dfc4d4"
     },
     {
       "id": "hsr-mydei",
@@ -318,6 +474,30 @@
       "mediaDigest": "c6590cbde582dc20c775e100451efa0f4da7c254b4be6d7538f11a127dba2d7d"
     },
     {
+      "id": "hsr-rappa",
+      "version": "1.0.0",
+      "name": "HSR · Rappa",
+      "manifest": "manifests/plugins/hsr-rappa.json",
+      "package": "hsr-rappa-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 885522,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "211dc80f54ec4afe3ca967a32a3119ac1dd761adf475ecf8cec985d0713453c6"
+    },
+    {
+      "id": "hsr-robin",
+      "version": "1.0.0",
+      "name": "HSR · Robin",
+      "manifest": "manifests/plugins/hsr-robin.json",
+      "package": "hsr-robin-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 799883,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "7abf5c32e12499a860348c5a508b9c0973fa58cf93bba64d21ed629e0cfe7616"
+    },
+    {
       "id": "hsr-ruan-mei",
       "version": "1.0.1",
       "name": "HSR · Ruan Mei",
@@ -328,6 +508,18 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "b02fe305b4004e0e54db64c9758c56a33e31413ca3bed2065e19da6c7b7e035a"
+    },
+    {
+      "id": "hsr-serval",
+      "version": "1.0.0",
+      "name": "HSR · Serval",
+      "manifest": "manifests/plugins/hsr-serval.json",
+      "package": "hsr-serval-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 921469,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "bc4750b3711597dbf559d4b015dd89fcf5139426d6eae374a29595cfc3394183"
     },
     {
       "id": "hsr-silver-wolf-lv999",
@@ -366,6 +558,18 @@
       "mediaDigest": "06923e3b005387736f7ffad7508d1dd83986b7b4e3f43a3333019e08cbf5fd63"
     },
     {
+      "id": "hsr-summeretto-robin",
+      "version": "1.0.0",
+      "name": "HSR · Robin • Summeretto",
+      "manifest": "manifests/plugins/hsr-summeretto-robin.json",
+      "package": "hsr-summeretto-robin-1.0.0-assets.zip",
+      "formalFiles": 8,
+      "formalBytes": 553523,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "d1ee61142721c574c27070cdb5b4bf4ca9dfc180b0c8332aba01d5fac69c1811"
+    },
+    {
       "id": "hsr-sunday",
       "version": "1.0.2",
       "name": "HSR · Sunday",
@@ -376,6 +580,30 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "e8cab70e3ffb2c68302df3f4f4bb9ceffbe4a6aa9d26955e44f254beecbbf88a"
+    },
+    {
+      "id": "hsr-the-dahlia",
+      "version": "1.0.0",
+      "name": "HSR · The Dahlia",
+      "manifest": "manifests/plugins/hsr-the-dahlia.json",
+      "package": "hsr-the-dahlia-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 1435486,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "9a22876172edfbdb1e7bdacadbd33a16b29bd7514317238aa79e3c9963819941"
+    },
+    {
+      "id": "hsr-the-herta",
+      "version": "1.0.0",
+      "name": "HSR · The Herta",
+      "manifest": "manifests/plugins/hsr-the-herta.json",
+      "package": "hsr-the-herta-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 1153362,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "55ae73592df8096d4711ebd9d441853a351d47fecd1fe58a920a1dbec795ea16"
     },
     {
       "id": "hsr-topaz",
@@ -402,6 +630,30 @@
       "mediaDigest": "1189b3df5bebc1a165b79ad9cae88785994cca2dd41bab4a75f9a8d5b075f968"
     },
     {
+      "id": "hsr-tribbie",
+      "version": "1.0.0",
+      "name": "HSR · Tribbie",
+      "manifest": "manifests/plugins/hsr-tribbie.json",
+      "package": "hsr-tribbie-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 766507,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "cd0da3cbdc574e529bd09fc483dfc68f56eeb9ad71a96c33b6c923a88477a76d"
+    },
+    {
+      "id": "hsr-waveflair-aventurine",
+      "version": "1.0.0",
+      "name": "HSR · Aventurine • Waveflair",
+      "manifest": "manifests/plugins/hsr-waveflair-aventurine.json",
+      "package": "hsr-waveflair-aventurine-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 496382,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "3d8e270caa2d41ced9cd706637a448ec5e5b09305b69270c921fbd2d3e8ef05c"
+    },
+    {
       "id": "hsr-welt",
       "version": "1.0.5",
       "name": "HSR · Welt Yang",
@@ -424,6 +676,18 @@
       "archiveFiles": 0,
       "archiveBytes": 0,
       "mediaDigest": "f30cf117c129a64b351ec8b61fe4cbcf0e4075a4475315a7f1543cef87c09f50"
+    },
+    {
+      "id": "hsr-yunli",
+      "version": "1.0.0",
+      "name": "HSR · Yunli",
+      "manifest": "manifests/plugins/hsr-yunli.json",
+      "package": "hsr-yunli-1.0.0-assets.zip",
+      "formalFiles": 7,
+      "formalBytes": 980438,
+      "archiveFiles": 0,
+      "archiveBytes": 0,
+      "mediaDigest": "fbe94a78aad30e920d41b4514d7d40f761e46c00ceb46afb92e5f37da05fd156"
     }
   ]
 }

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-luocha",
+  "version": "1.0.0",
+  "name": "HSR · Luocha",
+  "class": "script",
+  "mediaDigest": "752f93e75e7be79c9698875a26d750ed2794c715b40f7c0391d479a64c17aa1a",
+  "formal": {
+    "count": 7,
+    "bytes": 794032,
+    "files": {
+      "assets/art/luocha/avatar.webp": {
+        "sha256": "d5388c5a5fa8bb46952b8ec478cc67a4586a57e64b766c30fce8d6dc1c279100",
+        "bytes": 18942
+      },
+      "assets/art/luocha/illust.webp": {
+        "sha256": "0553ee8ff7bf7778bb0de26fb3c88f1ad72af3430e26a175d3af1190c627fd3f",
+        "bytes": 148226
+      },
+      "assets/art/luocha/portrait.webp": {
+        "sha256": "c6ac8a4a15cbe112ceb8ba56e31c518d6c4a25c41356e9770d5811b93f615b09",
+        "bytes": 83130
+      },
+      "assets/art/luocha/skill.png": {
+        "sha256": "6d0b50a62d79b5fc52dc40008ce3984d1e19d6d285938dccf88ea90daf4e883a",
+        "bytes": 17592
+      },
+      "assets/spine/luocha/luocha.atlas": {
+        "sha256": "3b426311035e66c586d916ec61a93ea640a702ab68178a06b5029724608a5f65",
+        "bytes": 2102
+      },
+      "assets/spine/luocha/luocha.png": {
+        "sha256": "b9636afef156dfc07e663cbb02bdc8acf5dff91171f5c2fb73c6724789d1644e",
+        "bytes": 291968
+      },
+      "assets/spine/luocha/luocha.skel": {
+        "sha256": "57e8bbf8242f3b3a9c519d8e45e3b213a4e39d5ed99fe753b1b00e8f631da5c2",
+        "bytes": 232072
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}

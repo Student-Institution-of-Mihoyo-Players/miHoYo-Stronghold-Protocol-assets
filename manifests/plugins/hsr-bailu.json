@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-bailu",
+  "version": "1.0.0",
+  "name": "HSR · Bailu",
+  "class": "script",
+  "mediaDigest": "8933f9fc8bb782964040ef09abd4794d60432510331f472eca438a3974b65137",
+  "formal": {
+    "count": 7,
+    "bytes": 719010,
+    "files": {
+      "assets/art/bailu/avatar.webp": {
+        "sha256": "c11c11ff0fadf5628d31195f606341aac66d52b1905dc072f221587519f78777",
+        "bytes": 19932
+      },
+      "assets/art/bailu/illust.webp": {
+        "sha256": "791946b4471f2e15a5b8579fbd812187b75d0440970b87429d3729d1d0b05067",
+        "bytes": 95394
+      },
+      "assets/art/bailu/portrait.webp": {
+        "sha256": "c1c07d36e25b71c2e756df4479c124df72ebd2e14477e04adc7697919cd80598",
+        "bytes": 69170
+      },
+      "assets/art/bailu/skill.png": {
+        "sha256": "d5bb345148b3e67af28f7a9431b3fa66fc43a89217eb0b1ca8e7854b754d794b",
+        "bytes": 14640
+      },
+      "assets/spine/bailu/bailu.atlas": {
+        "sha256": "e8362b17dc9ae4cb627813c1ec0e2c78691a35f7b14c75f88fb46c79f7a4c53c",
+        "bytes": 98
+      },
+      "assets/spine/bailu/bailu.png": {
+        "sha256": "e892c490f2728cdb2a309fb2e0f97bdf1a3d1f043596bc9ef2db1e807b9ae5a9",
+        "bytes": 508954
+      },
+      "assets/spine/bailu/bailu.skel": {
+        "sha256": "0133e7111f569093834fb317b06d27adc4490fdf8bb1ec3786ee9324cc5b2adb",
+        "bytes": 10822
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}
