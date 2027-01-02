@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hsr-ashveil",
+  "version": "1.0.0",
+  "name": "HSR · Ashveil",
+  "class": "script",
+  "mediaDigest": "690c8495db7eb3ef43ec259e3eceb9438bc03e4b7b185cd0d0a20cfd228e2c9b",
+  "formal": {
+    "count": 7,
+    "bytes": 1219683,
+    "files": {
+      "assets/art/008/avatar.webp": {
+        "sha256": "321a49317861f22a0dce787c9b9a352b051268d6d44de8ff26c6d65ce24d8316",
+        "bytes": 18750
+      },
+      "assets/art/008/illust.webp": {
+        "sha256": "2e438dd7f05ab6263c36e7f3c82f42881d91c9260931a0fba097bb3f1a3b0c89",
+        "bytes": 177278
+      },
+      "assets/art/008/portrait.webp": {
+        "sha256": "6cc708f0bef4b803b6a3a262a269f2e2a07f7f1963a1b3d71bf8e66df3231a37",
+        "bytes": 86386
+      },
+      "assets/art/008/skill.png": {
+        "sha256": "3045c38e919464f3ba42c4a18a57248813f459d3233a36cba36ac774cf477b1f",
+        "bytes": 18337
+      },
+      "assets/spine/008/008.atlas": {
+        "sha256": "43ae4e5564f733e6b11d0314af5f6afa3f9f0fbd716f1c07792715c7bc3502d0",
+        "bytes": 2578
+      },
+      "assets/spine/008/008.png": {
+        "sha256": "00bb4017ed1aa19c8abb564262b338e72e8a43718ec0765dd056d66292cea439",
+        "bytes": 590040
+      },
+      "assets/spine/008/008.skel": {
+        "sha256": "bcc83c5e98bebb68a0125dc5d9fbea08923b373676b42b9ad5de302714bfb068",
+        "bytes": 326314
+      }
+    }
+  },
+  "archive": {
+    "count": 0,
+    "bytes": 0,
+    "files": {}
+  }
+}
